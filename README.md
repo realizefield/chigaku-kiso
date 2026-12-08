@@ -6,3 +6,5 @@
 
 - 第1講 太陽系の誕生としくみ（taiyoukei1.html）
 - 第2講 太陽のすがたと活動（taiyou1.html）
+- 第3講 恒星の明るさ・色と一生（ginga1.html）HR図はインタラクティブ
+- 第4講 宇宙の誕生と銀河（uchu1.html）

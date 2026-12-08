@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第4講 宇宙の誕生と銀河 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.tl-tbl td{vertical-align:top;}.tl-tbl td:first-child{white-space:nowrap;font-weight:bold;color:#3949AB;}.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}</style>
+</head>
+<body data-page="uchu1">
+
+<nav class="topnav">
+  <span class="brand">🌌 GAMBA 地学基礎 宇宙</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 宇宙の構成 / 第4講</div>
+  <h1>宇宙の誕生と銀河 <span class="stars">★★☆</span></h1>
+  <p class="sub">宇宙はいつ、どのように始まったのか。ビッグバンから最初の星が生まれるまでの歴史、私たちの銀河系のつくり、そして銀河が集まってできる宇宙の大きな構造を学びます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<!-- ================= 1 宇宙のはじまり ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>宇宙のはじまり</div>
+
+  <div class="stage challenge" data-ch-id="uc4-u1" data-target="#uc4-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="uc4-u1-readbox">
+      <h4>▶ ビッグバン</h4>
+      <p>宇宙は約<span class="kw-blank" data-a="138億">138億</span>年前に、超高温・超高密度の状態から始まったと考えられています。そのころの宇宙は、光と電子をはじめとするさまざまな粒子がまざり合った、火の玉のような状態でした。これを<span class="kw-blank" data-a="ビッグバン">ビッグバン</span>といいます。</p>
+      <p>その後、宇宙の空間は時間とともに<span class="kw-blank" data-a="膨張">膨張</span>し、温度がだんだん下がっていきました。温度が下がるにつれて、今の宇宙にあるいろいろなものがつくられていきました。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>宇宙の誕生 = 約<b>138億年前</b>(ビッグバン)</div>
+
+      <h4>▶ 宇宙の歴史</h4>
+      <div class="scroll-x">
+      <table class="tbl small tl-tbl">
+        <thead><tr><th>いつ</th><th>できごと</th></tr></thead>
+        <tbody>
+          <tr><td>約138億年前</td><td class="l"><b>宇宙の誕生(ビッグバン)</b><br>超高温・超高密度で、光と電子などの粒子がまざり合った火の玉の状態。</td></tr>
+          <tr><td>約10万分の1秒後</td><td class="l"><b>陽子と中性子の誕生</b><br>温度が約<span class="kw-blank" data-a="1兆">1兆</span>Kになり、<span class="kw-blank" data-a="陽子">陽子</span>(水素の原子核)や<span class="kw-blank" data-a="中性子">中性子</span>ができました。</td></tr>
+          <tr><td>約<span class="kw-blank" data-a="3分">3分</span>後</td><td class="l"><b>ヘリウムの原子核の誕生</b><br>温度が約10億Kに下がり、陽子と中性子が結びついて<span class="kw-blank" data-a="ヘリウム">ヘリウム</span>の原子核ができました。このころの宇宙の元素は、水素の原子核が約93%、ヘリウムの原子核が約7%でした。</td></tr>
+          <tr><td>約<span class="kw-blank" data-a="38万">38万</span>年後</td><td class="l"><b>原子の誕生・宇宙の晴れ上がり</b><br>温度が約<span class="kw-blank" data-a="3000K">3000K</span>になると、水素やヘリウムの原子核が<span class="kw-blank" data-a="電子">電子</span>をとらえて、水素原子やヘリウム原子になりました。それまで光は電子にぶつかってまっすぐ進めませんでしたが、まっすぐ進めるようになり、霧が晴れるように宇宙が見通せるようになりました。これを<span class="kw-blank" data-a="宇宙の晴れ上がり">宇宙の晴れ上がり</span>といいます。</td></tr>
+          <tr><td>約1〜3億年後</td><td class="l"><b>最初の恒星の誕生</b><br>ガスが集まって、核融合で輝く最初の<span class="kw-blank" data-a="恒星">恒星</span>が生まれました。その後、銀河や銀河団がつくられていきます。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="info-note"><span class="label">💡 なぜビッグバンは直接見えないの?</span>宇宙の晴れ上がりより前は、光がまっすぐ進めなかったので、望遠鏡でも見ることができません。私たちが見られるいちばん古い光は、宇宙の晴れ上がりのときの光です。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">宇宙の歴史(ビッグバンから現在まで)</div>
+        <div class="fig-ph-desc">ここに、ビッグバンから現在までの宇宙の歴史を、左から右への時間の流れで表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左端を細く、右に行くほど広がるラッパ(じょうご)の形で宇宙の広がりを描く。左が過去、右が現在。
+ラッパの中に、左から順に:光る火の玉 → 小さな粒(陽子・中性子)→ 粒がくっついたヘリウムの原子核 → 原子核が電子をつかまえた原子(このあたりから背景を暗い霧から透明な宇宙に変える)→ 最初の星々 → 渦巻きや楕円の銀河、を描く。
+下に時間の目盛り(138億年前・10万分の1秒後・3分後・38万年後・1〜3億年後・現在)を入れる。
+それぞれのできごとの上に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① ビッグバン(約138億年前)　② 陽子と中性子の誕生　③ ヘリウムの原子核の誕生　④ 宇宙の晴れ上がり(約38万年後)　⑤ 最初の恒星の誕生　⑥ 銀河の誕生</pre></details>
+      </div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-2　イラスト準備中</div>
+        <div class="fig-ph-title">宇宙の晴れ上がり</div>
+        <div class="fig-ph-desc">ここに、光が電子にぶつかって進めない状態から、まっすぐ進めるようになるまでを比べるイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左右2つの場面を並べる。
+左の場面:たくさんの電子(小さな粒)と原子核(大きめの粒)がばらばらに飛びまわり、光の矢印が電子にぶつかってジグザグに曲がっている。全体を白っぽい霧のように描く。
+右の場面:原子核が電子をつかまえて原子になり、光の矢印がまっすぐ遠くへのびている。背景は透明で、遠くまで見通せる。
+左右の間に、時間の流れを表す矢印を描く。
+電子、原子核、原子、まっすぐ進む光に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 電子　② 原子核　③ 原子(原子核が電子をとらえたもの)　④ まっすぐ進む光</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>宇宙の誕生は約<b>138億年前</b>のビッグバン</li>
+        <li>10万分の1秒後:陽子・中性子 → 3分後:ヘリウムの原子核(水素93%・ヘリウム7%)</li>
+        <li><b>38万年後</b>:原子ができ、光がまっすぐ進める = <b>宇宙の晴れ上がり</b>(約3000K)</li>
+        <li>1〜3億年後:最初の恒星が誕生</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　空欄に適語を記入せよ。</div>
+    <div class="gogun">【語群】宇宙の晴れ上がり　ビッグバン　水素　水素原子　ヘリウム原子核　電子　1〜3億年　ヘリウム原子　ヘリウム　3分　10万分の1秒　138億年　38万年　10億　光　3000　1兆</div>
+    <div class="passage">宇宙は今から約( ① )前に、超高温・超高密度状態の、光と電子をはじめとするさまざまな粒子のまざり合った状態から始まったとされる。この宇宙全体が火の玉のような状態を( ② )という。宇宙の空間は時間とともに膨張し、温度が下がっていったとされている。<br>
+    ②の( ③ )後、温度が約( ④ )Kになり、陽子(水素の原子核)や中性子が誕生した。②の( ⑤ )後、温度が約( ⑥ )Kになり、( ⑦ )がつくられた。このころの宇宙の元素は( ⑧ )が約93%、( ⑨ )が約7%であった。<br>
+    ②の( ⑩ )後、温度が約( ⑪ )Kになると、水素原子核やヘリウム原子核が( ⑫ )をとらえ、( ⑬ )や( ⑭ )になり、電子に衝突してまっすぐ進めなかった( ⑮ )がまっすぐ進めるようになった。このような現象を( ⑯ )という。恒星が誕生するのは( ⑰ )後である。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 138億年　② ビッグバン　③ 10万分の1秒　④ 1兆　⑤ 3分　⑥ 10億　⑦ ヘリウム原子核　⑧ 水素　⑨ ヘリウム<br>⑩ 38万年　⑪ 3000　⑫ 電子　⑬ 水素原子　⑭ ヘリウム原子　⑮ 光　⑯ 宇宙の晴れ上がり　⑰ 1〜3億年</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>宇宙が誕生したのは今から約何年前か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:46億年前</button>
+        <button class="q4-c" data-v="b">イ:100億年前</button>
+        <button class="q4-c" data-v="c">ウ:138億年前</button>
+        <button class="q4-c" data-v="d">エ:1000億年前</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。46億年前は太陽系の誕生です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>宇宙は誕生したときから、温度がだんだん上がってきた。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 宇宙は膨張しながら、温度がだんだん<b>下がって</b>きました。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問3</span>「宇宙の晴れ上がり」の説明として正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:最初の恒星が輝き、宇宙が明るくなった</button>
+        <button class="q4-c" data-v="b">イ:原子核が電子をとらえ、光がまっすぐ進めるようになった</button>
+        <button class="q4-c" data-v="c">ウ:ヘリウムより重い元素ができた</button>
+        <button class="q4-c" data-v="d">エ:宇宙の温度が上がり、明るくなった</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。ビッグバンから約38万年後のできごとです。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>ビッグバンから約3分後、陽子と中性子が結びついてヘリウムの原子核ができた。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問4</span>次のできごとを古い順に並べたものはどれか。<br>(A)最初の恒星の誕生 (B)陽子・中性子の誕生 (C)宇宙の晴れ上がり</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:B → C → A</button>
+        <button class="q4-c" data-v="b">イ:A → B → C</button>
+        <button class="q4-c" data-v="c">ウ:C → B → A</button>
+        <button class="q4-c" data-v="d">エ:B → A → C</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-uc4-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('uc4-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 2 銀河系の構造 ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>銀河系の構造</div>
+
+  <div class="stage challenge" data-ch-id="uc4-u2" data-target="#uc4-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="uc4-u2-readbox">
+      <p>私たちの太陽系がある銀河を<span class="kw-blank" data-a="銀河系">銀河系</span>(天の川銀河)といいます。銀河系には約<span class="kw-blank" data-a="2000億">2000億</span>個の恒星があり、円盤のような形で渦を巻いて回転しています。</p>
+      <ul class="term-list">
+        <li><span class="t">バルジ</span>「ふくらみ」という意味。銀河系の中心で恒星が密集してふくらんだ部分で、直径は約<span class="kw-blank" data-a="1万5千">1万5千</span>光年です。中心には超巨大な<span class="kw-blank" data-a="ブラックホール">ブラックホール</span>があると考えられています。</li>
+        <li><span class="t">円盤部(ディスク)</span>バルジのまわりに広がる、直径約<span class="kw-blank" data-a="10万">10万</span>光年の円盤状の部分です。比較的<span class="kw-blank" data-a="若い">若い</span>星や星雲、<span class="kw-blank" data-a="散開星団">散開星団</span>(数十〜数百個の若い星の集まり)があり、回転しています。</li>
+        <li><span class="t">ハロー</span>銀河系全体を球状に包む、直径約<span class="kw-blank" data-a="15万">15万</span>光年の領域です。年老いた星の集まりである<span class="kw-blank" data-a="球状星団">球状星団</span>(数万〜数百万個の星の集まり。星間物質はほとんどない)が、まばらに散らばっています。</li>
+      </ul>
+      <p>太陽系は、銀河系の中心から約<span class="kw-blank" data-a="2万8千">2万8千</span>光年はなれた、円盤部の中にあります。夏の夜空に見える<span class="kw-blank" data-a="天の川">天の川</span>の明るい部分は、銀河系の中心の方向です。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>銀河系:恒星 約<b>2000億個</b>、円盤部の直径 約<b>10万光年</b>、太陽系は中心から約<b>2万8千光年</b></div>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th></th><th>散開星団</th><th>球状星団</th></tr></thead>
+        <tbody>
+          <tr><th>星の数</th><td>数十〜数百個</td><td>数万〜数百万個</td></tr>
+          <tr><th>ある場所</th><td>円盤部(ディスク)</td><td>ハロー</td></tr>
+          <tr><th>星の年齢</th><td>若い(重元素が多い)</td><td>年老いている(重元素が少ない)</td></tr>
+          <tr><th>例</th><td>プレアデス星団(すばる)</td><td>M13(ヘルクレス座)</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">銀河系の構造</div>
+        <div class="fig-ph-desc">ここに、銀河系を横から見た図と上から見た図が入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に、銀河系を真横から見た図を描く:中央がふくらんだ細長い円盤、それを大きな球(うすい点線の円)が包み、球の中に小さな星の集まりが点々と散らばっている。
+円盤の中心から少しはなれたところに太陽の位置を星マークで示し、中心と太陽の間に距離の矢印を描く。円盤の端から端に直径の矢印、外側の球にも直径の矢印を描く。
+右に、銀河系を真上から見た渦巻きの図を描き、太陽の位置を同じ星マークで示す。
+ふくらんだ中心部、円盤、外側の球、点々とした星の集まり、太陽の位置、各矢印に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① バルジ　② 円盤部(ディスク)　③ ハロー　④ 球状星団　⑤ 太陽系　⑥ 約2万8千光年　⑦ 約10万光年　⑧ 約15万光年</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>銀河系:恒星 約2000億個</li>
+        <li><b>バルジ</b>(中心のふくらみ)・<b>円盤部</b>(直径約10万光年)・<b>ハロー</b>(直径約15万光年)</li>
+        <li>散開星団 = 円盤部・若い星　/　球状星団 = ハロー・古い星</li>
+        <li>太陽系は中心から約<b>2万8千光年</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 次の文の( )に適語を入れよ。
+    <div class="passage">私たちの太陽系が所属する銀河系は、約( ア )個の恒星からできている。銀河系は、中心部に恒星が密集してふくらんだ直径約1万5千光年の( イ )があり、そのまわりには渦巻き状に恒星が分布している直径約10万光年の( ウ )があり、それらを取り囲む直径約15万光年の球状の( エ )から構成されている。太陽系は、銀河系の中心から約( オ )光年はなれており、夏の夜空にみられる( カ )の明るい部分は、銀河系の中心方向である。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 2000億　イ バルジ　ウ ディスク(円盤部)　エ ハロー　オ 2万8000　カ 天の川</span></details></div>
+    <div class="rq">(2) 写真A・Bの天体について答えよ。
+    <div class="fig-real"><img src="img/t4_r1_ab.jpg" alt="写真A(左)と写真B(右)" style="max-height:220px;"><div class="caption">左:写真A　右:写真B</div></div>
+    A・Bの星団の名前と、それぞれの特徴(星の年齢、銀河系のどこにあるか、星間物質があるかどうか)を答えよ。<br>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A 球状星団:年老いた星の集まり。銀河系を球状に包むハロー(直径約15万光年)に分布している。星間物質はほとんどない。<br>B 散開星団:主系列星の若い星の集まり。円盤部(ディスク、直径約10万光年)に分布している。星間物質がある。</span></details></div>
+    <div class="rq">(3) 図は、太陽系が属する銀河の構造図である。
+    <div class="fig-real"><img src="img/t4_r1_ginga.jpg" alt="銀河の構造図" style="max-height:260px;"></div>
+    1) ア・イ・ウの名前を答えよ。　2) 太陽系が属する銀河を何というか。　3) 2)に最も近い銀河は何か。　4) 2)に含まれる恒星の数はどのくらいか。<br>
+    <details class="ans"><summary>答えを見る</summary><span class="a">1) ア ディスク(円盤部)　イ ハロー　ウ バルジ　2) 銀河系(天の川銀河)　3) 大マゼラン銀河　4) 約2000億個</span></details></div>
+    <div class="rq">(4) 写真a・bの星団の種類を答えよ。また、その星団の説明として、それぞれ適するものを①〜⑥からすべて選べ。
+    <div class="ab-row"><div class="fig-real"><img src="img/t4_r2_a.png" alt="写真a" style="max-height:170px;"><div class="caption">a</div></div><div class="fig-real"><img src="img/t4_r2_b.png" alt="写真b" style="max-height:170px;"><div class="caption">b</div></div></div>
+    ① 銀河系のハロー全体に分布している。　② 重元素が少なく年老いた星で構成されている。　③ 数十〜数百の星が集まっている。　④ 数万〜数百万の星が集まっている。　⑤ ほとんどが銀河系のディスクに分布している。　⑥ 重元素が多く比較的若い星で構成されている。<br>
+    <details class="ans"><summary>答えを見る</summary><span class="a">a 散開星団:③⑤⑥　b 球状星団:①②④</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>銀河系にある恒星の数は約何個か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:2000万個</button>
+        <button class="q4-c" data-v="b">イ:2000億個</button>
+        <button class="q4-c" data-v="c">ウ:2000兆個</button>
+        <button class="q4-c" data-v="d">エ:200個</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>太陽系は、銀河系の中心(バルジ)にある。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 太陽系は、中心から約2万8千光年はなれた円盤部にあります。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>銀河系を球状に包むハローに多く分布している天体はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:散開星団</button>
+        <button class="q4-c" data-v="b">イ:散光星雲</button>
+        <button class="q4-c" data-v="c">ウ:球状星団</button>
+        <button class="q4-c" data-v="d">エ:惑星状星雲</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>散開星団は、比較的若い星の集まりで、円盤部に分布している。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-uc4-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('uc4-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 3 宇宙の階層構造と膨張 ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>宇宙の階層構造と宇宙の膨張</div>
+
+  <div class="stage challenge" data-ch-id="uc4-u3" data-target="#uc4-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="uc4-u3-readbox">
+      <h4>▶ 銀河の集まり</h4>
+      <ul class="term-list">
+        <li><span class="t">銀河群</span>銀河はたがいに引き合い、数個〜数十個の銀河が集まります。これを<span class="kw-blank" data-a="銀河群">銀河群</span>といいます。</li>
+        <li><span class="t">局部銀河群</span>銀河系(天の川銀河)をふくむ銀河群を<span class="kw-blank" data-a="局部銀河群">局部銀河群</span>といいます。アンドロメダ銀河、大マゼラン銀河、小マゼラン銀河、さんかく座銀河など、数十個の銀河の集まりです。</li>
+        <li><span class="t">銀河団</span>数百〜数千個の銀河が集まったものを<span class="kw-blank" data-a="銀河団">銀河団</span>といいます(例:おとめ座銀河団)。</li>
+        <li><span class="t">超銀河団</span>銀河群や銀河団がいくつも集まって連なったものを<span class="kw-blank" data-a="超銀河団">超銀河団</span>といいます。</li>
+        <li><span class="t">宇宙の大規模構造</span>超銀河団は、泡の膜のように網目状に連なっています。銀河がほとんどない、泡の中のような空間(ボイド)もあります。これを<span class="kw-blank" data-a="泡構造">泡構造</span>(宇宙の大規模構造)といい、大きさは1億光年〜数十億光年です。</li>
+      </ul>
+      <p>銀河系から最も近い銀河は、約16万光年はなれた<span class="kw-blank" data-a="大マゼラン銀河">大マゼラン銀河</span>です。また、約<span class="kw-blank" data-a="250万">250万</span>光年はなれた<span class="kw-blank" data-a="アンドロメダ銀河">アンドロメダ銀河</span>は渦巻銀河で、肉眼でも見ることができます。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">宇宙の階層構造</div>
+        <div class="fig-ph-desc">ここに、太陽系から宇宙の大規模構造まで、だんだん大きな集まりになっていくようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左上から右下へ、5つの丸い窓(だんだん大きなスケール)を並べ、それぞれを拡大の線でつなぐ。
+1つ目:太陽と惑星。2つ目:渦巻きの銀河(太陽の位置に小さな印)。3つ目:渦巻き銀河を中心に数十個の銀河が集まったようす。4つ目:たくさんの銀河が密集した大きな集まり。5つ目:銀河の集まりが泡の膜のように網目状に連なったようす。
+それぞれの窓の下に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 太陽系　② 銀河系　③ 局部銀河群(銀河群)　④ 銀河団　⑤ 宇宙の大規模構造(泡構造)</pre></details>
+      </div>
+
+      <h4>▶ 銀河の形</h4>
+      <p>銀河は形によって、次の3つに分けられます。</p>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="楕円">楕円</span>銀河</span>だ円形をした銀河。年老いた星が多い。</li>
+        <li><span class="t"><span class="kw-blank" data-a="渦巻">渦巻</span>銀河</span>渦を巻いた円盤をもつ銀河。銀河系やアンドロメダ銀河。中心部が棒のようにのびたものを棒渦巻銀河といいます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="不規則">不規則</span>銀河</span>決まった形をもたない銀河。小マゼラン銀河など。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-2　イラスト準備中</div>
+        <div class="fig-ph-title">銀河の3つの形</div>
+        <div class="fig-ph-desc">ここに、楕円銀河・渦巻銀河・不規則銀河を並べたイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+黒い宇宙を背景に、左から順に3つの銀河を並べる。
+左:なめらかなだ円形にぼんやり光る銀河。中央:渦を巻いた腕をもつ円盤の銀河。右:決まった形のない、星がまだらに集まった銀河。
+それぞれの銀河の下に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 楕円銀河　② 渦巻銀河　③ 不規則銀河</pre></details>
+      </div>
+
+      <h4>▶ 宇宙は膨張している</h4>
+      <p>1929年、アメリカの天文学者<span class="kw-blank" data-a="ハッブル">ハッブル</span>は、遠くの銀河ほど速い速さで私たちから遠ざかっていることを発見しました。これは、宇宙全体が<span class="kw-blank" data-a="膨張">膨張</span>していることを表しています。宇宙が膨張しているなら、時間をさかのぼると宇宙は小さな一点に集まっていたことになります。ここから、ビッグバンの考えが生まれました。</p>
+      <div class="info-note"><span class="label">💡 宇宙に中心はない</span>宇宙の膨張は、ふくらむ風船の表面にかいた点どうしが、たがいに遠ざかっていくようなものです。どの銀河から見ても、まわりの銀河はすべて遠ざかって見えます。宇宙に特別な中心はありません。</div>
+      <p>また、遠くの天体を見ることは、昔の宇宙の姿を見ることでもあります。例えば、約250万光年はなれたアンドロメダ銀河の光は、約250万年前に出た光です。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-3　イラスト準備中</div>
+        <div class="fig-ph-title">宇宙の膨張</div>
+        <div class="fig-ph-desc">ここに、風船がふくらむと表面の点どうしが遠ざかるようすで、宇宙の膨張を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に小さな風船、右に大きくふくらんだ風船を描き、間に「時間がたつ」ことを表す矢印を描く。
+風船の表面に、渦巻きの銀河の小さな絵をいくつか同じ配置でかき、右の風船では銀河どうしの間隔が広がっている。
+右の風船で、1つの銀河からまわりの銀河へ向かって、外向きの矢印を何本か描く(近い銀河へは短い矢印、遠い銀河へは長い矢印)。
+銀河、近い銀河への矢印、遠い銀河への矢印に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 銀河　② ゆっくり遠ざかる(近い銀河)　③ 速く遠ざかる(遠い銀河)</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>銀河群(数個〜数十個)→ 銀河団(数百〜数千個)→ 超銀河団 → <b>宇宙の大規模構造(泡構造)</b></li>
+        <li>銀河系をふくむ銀河群 = <b>局部銀河群</b></li>
+        <li>最も近い銀河 = 大マゼラン銀河(約16万光年)、アンドロメダ銀河は約250万光年</li>
+        <li>銀河の形:楕円銀河・渦巻銀河・不規則銀河</li>
+        <li>ハッブル:遠い銀河ほど速く遠ざかる → <b>宇宙は膨張している</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 銀河の階層構造について答えよ。<br>1) 数十個程度までの銀河の集団を何というか。　2) 銀河系が属する1)の名称を答えよ。　3) 数百〜数千個程度の銀河の集団を何というか。　4) 数億光年にわたって1)と3)が連なる構造をもつ集合体を何というか。　5) 4)がつくる網目状の構造を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">1) 銀河群　2) 局部銀河群　3) 銀河団　4) 超銀河団　5) 泡構造(宇宙の大規模構造)</span></details></div>
+    <div class="rq">(2) 1)〜5)の説明文に最もあてはまるものを、語群から選べ。
+    <div class="gogun">【語群】超銀河団　太陽系　局部銀河群　宇宙の大規模構造　銀河系</div>
+    1) 直径約15万光年で、バルジ・ディスク・ハローなどからなる。<br>2) 銀河系、うみへび座銀河団、おとめ座銀河団をふくむ集団。<br>3) 太陽・地球・月・小惑星・彗星などをふくむ集団。<br>4) 銀河系・アンドロメダ銀河・大マゼラン銀河をふくむ集団。<br>5) 数十億光年規模で、網目状の構造をしている。<br>
+    <details class="ans"><summary>答えを見る</summary><span class="a">1) 銀河系　2) 超銀河団　3) 太陽系　4) 局部銀河群　5) 宇宙の大規模構造</span></details></div>
+    <div class="rq">(3) 次の文の( )に最も適する語句を答えよ。
+    <div class="passage">われわれの銀河系に最も近い銀河は、約16万光年はなれたところにある( ア )銀河である。また、約250万光年はなれたところにある( イ )銀河は( ウ )銀河である。銀河系は、これら数十個の銀河とともに、( エ )と呼ばれる集団をつくっている。また、数百から数千個の銀河が集まると( オ )を、さらにいくつかの( オ )や銀河群が集まると( カ )を形成することがある。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 大マゼラン　イ アンドロメダ　ウ 渦巻　エ 局部銀河群　オ 銀河団　カ 超銀河団</span></details></div>
+    <div class="rq">(4) 宇宙の始まりについて、次の表の空欄に適する語句・数値を書きなさい。
+    <div class="scroll-x"><table class="tbl small tl-tbl"><thead><tr><th>時間</th><th>できごと</th></tr></thead><tbody>
+      <tr><td>( ア )年前</td><td class="l">宇宙の誕生:超高温・超高密度で、さまざまな粒子と( イ )が入りまじった「火の玉」( ウ )の状態であった。</td></tr>
+      <tr><td>誕生から( エ )秒後</td><td class="l">( オ )や中性子の誕生:宇宙が膨張し、温度が( カ )となり、( オ )や中性子ができた。</td></tr>
+      <tr><td>誕生から( キ )分後</td><td class="l">( ク )原子核の誕生:温度が10億Kとなり、陽子と中性子から( ク )原子核ができた。</td></tr>
+      <tr><td>誕生から( ケ )万年後</td><td class="l">原子の誕生:温度が( コ )Kとなると、原子核が( サ )をとらえ、水素原子やヘリウム原子ができた。<br>( シ ):電子と衝突して直進できなかった( ス )が直進できるようになった。</td></tr>
+    </tbody></table></div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 138億　イ 光　ウ ビッグバン　エ 10万分の1　オ 陽子　カ 1兆K　キ 3　ク ヘリウム　ケ 38　コ 3000　サ 電子　シ 宇宙の晴れ上がり　ス 光</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>銀河系をふくむ銀河の集まりを何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:局部銀河群</button>
+        <button class="q4-c" data-v="b">イ:おとめ座銀河団</button>
+        <button class="q4-c" data-v="c">ウ:球状星団</button>
+        <button class="q4-c" data-v="d">エ:太陽系</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問2</span>銀河系から最も近い銀河はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:アンドロメダ銀河</button>
+        <button class="q4-c" data-v="b">イ:さんかく座銀河</button>
+        <button class="q4-c" data-v="c">ウ:おとめ座銀河団</button>
+        <button class="q4-c" data-v="d">エ:大マゼラン銀河</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。約16万光年です。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>遠くの銀河ほど速い速さで遠ざかっていることから、宇宙は膨張していると考えられる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。ハッブルが1929年に発見しました。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>銀河は宇宙の中に一様(どこでも同じように)に散らばっている。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 銀河は銀河群・銀河団・超銀河団をつくり、泡のような網目状の構造(宇宙の大規模構造)をしています。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問5</span>アンドロメダ銀河の形はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:楕円銀河</button>
+        <button class="q4-c" data-v="b">イ:渦巻銀河</button>
+        <button class="q4-c" data-v="c">ウ:不規則銀河</button>
+        <button class="q4-c" data-v="d">エ:球状星団</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-uc4-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('uc4-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(センター試験・大学入試)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">【実戦問題1】は選択肢をタップすると、すぐに正解と解説が出ます。【実戦問題2】は「答えを見る」で確認しましょう。</p>
+
+  <h4>【実戦問題1】</h4>
+  <p style="font-size:14.5px;"><b>1.</b> 次の文章を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">図1は宇宙の誕生から現在までの歴史を示した模式図である。宇宙は、今から約 ア 年前に物質・空間・時間さえもない無の状態から突然誕生したと考えられている。誕生したばかりの宇宙は、極めて短時間に急激な膨張を起こし、超高温・超高密度の火の玉宇宙が形成された。これを イ という。その後、宇宙空間は時間とともに膨張し、密度や温度が低下するとともに、今見ることができる様々なものがつくられてきた。宇宙誕生の1/10<sup>5</sup>秒後には、水素の原子核である ウ や中性子がつくられ、数分後にはそれらから エ の原子核がつくられた。さらに、宇宙誕生の38万年後には温度が3000Kまで低下し、原子がつくられた。その後も宇宙は膨張とともに冷えていき、物質分布に差が生まれた。そして、宇宙誕生の数億年後には、密度が高くなったところで<u>(a)最初の恒星が生まれた</u>。その後、銀河や銀河団が次々と形成され、現在の宇宙の大規模構造がつくられたと考えられている。</div>
+  <div class="fig-real"><img src="img/t4_j1_1b.png" alt="図1 宇宙の誕生から現在までの歴史を示した模式図" style="max-height:300px;"></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>文中の ア にあてはまる数値として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 20億</button>
+        <button class="q4-c" data-v="b">② 35億</button>
+        <button class="q4-c" data-v="c">③ 46億</button>
+        <button class="q4-c" data-v="d">④ 138億</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>文中の イ に入る語句として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① フレア</button>
+        <button class="q4-c" data-v="b">② ビッグバン</button>
+        <button class="q4-c" data-v="c">③ ジャイアント・インパクト</button>
+        <button class="q4-c" data-v="d">④ プロミネンス</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>文中の ウ と エ に入る語句の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ウ 電子　エ ヘリウム</button>
+        <button class="q4-c" data-v="b">② ウ 電子　エ 酸素</button>
+        <button class="q4-c" data-v="c">③ ウ 陽子　エ ヘリウム</button>
+        <button class="q4-c" data-v="d">④ ウ 陽子　エ 酸素</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;">(4) 下線部(a)について、恒星は星間物質が周囲より密に分布する星間雲で生まれる。若い恒星が誕生しつつある星間雲として<b>誤っているもの</b>を、次の写真①〜④から選べ。</p>
+  <div class="fig-real"><img src="img/t4_j1_1c.png" alt="①こと座環状星雲 ②オリオン大星雲 ③オリオン座馬頭星雲 ④バラ星雲" style="max-height:300px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>(4)の答えを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① こと座環状星雲(惑星状星雲)</button>
+        <button class="q4-c" data-v="b">② オリオン大星雲(散光星雲)</button>
+        <button class="q4-c" data-v="c">③ オリオン座馬頭星雲(暗黒星雲)</button>
+        <button class="q4-c" data-v="d">④ バラ星雲(散光星雲)</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。惑星状星雲は、星が一生の終わりに放出したガスです。星が生まれる場所ではありません。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> 次の文章を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">惑星の中で太陽から一番遠い海王星の軌道の直径は約60天文単位で、光年で表すと<u>(a)約0.001光年</u>となる。また、太陽から非常に離れた範囲まで、彗星の源となる天体が広がっていると考えられており、オールトの雲と呼ばれる。オールトの雲を含めた太陽系の直径は、彗星の軌道計算から<u>(b)3光年ほど</u>と考えられており、海王星の軌道に比べてかなり大きい(図1)。<br>太陽系は、約2000億個の恒星や星間物質の集合体である銀河系の中にある。図2は銀河系の構造を模式的に示したものである。大部分の恒星はアとイに集中しているが、ウにも球状星団と呼ばれる数10万個の恒星の集団があり、その分布から銀河系の中心の位置が求められた。銀河系のイの直径は<u>(c)10万光年</u>もあり、非常に広大なことが分かる。<br>銀河系のような天体は宇宙に無数に存在する。銀河系とアンドロメダ銀河は、その周辺の約 A 個の銀河を含めて一つの集まりをつくっており、局部 B と呼ばれている。地球から<u>(d)アンドロメダ銀河までの距離は約250万光年</u>であり、銀河系やアンドロメダ銀河の大きさに対して、銀河どうしの距離は近いと言える。</div>
+  <div class="ab-row"><div class="fig-real"><img src="img/t4_j1_2c.png" alt="図1 太陽系の天体の広がり" style="max-height:260px;"></div><div class="fig-real"><img src="img/t4_j1_2b.png" alt="図2 銀河系の構造" style="max-height:260px;"></div></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2-(1)</span>下線部(a)(b)(c)について、海王星の軌道の直径を1mとしたとき、オールトの雲を含めた太陽系の直径は X 、銀河系のイ(円盤部)の直径は Y となる。X と Y の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① X 3km　Y 10000km</button>
+        <button class="q4-c" data-v="b">② X 3km　Y 100000km</button>
+        <button class="q4-c" data-v="c">③ X 30km　Y 10000km</button>
+        <button class="q4-c" data-v="d">④ X 30km　Y 100000km</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。X:0.001光年 : 1m = 3光年 : x より、x = 3÷0.001 = 3000m = 3km。Y:0.001光年 : 1m = 10万光年 : y より、y = 100000÷0.001 = 1億m = 100000km。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">2-(2)</span>図2のア〜ウの名称の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ア 円盤部　イ ハロー　ウ バルジ</button>
+        <button class="q4-c" data-v="b">② ア 円盤部　イ バルジ　ウ ハロー</button>
+        <button class="q4-c" data-v="c">③ ア バルジ　イ 円盤部　ウ ハロー</button>
+        <button class="q4-c" data-v="d">④ ア ハロー　イ バルジ　ウ 円盤部</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(3)</span>文中の A と B に入る語句の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① A 数十　B 銀河群</button>
+        <button class="q4-c" data-v="b">② A 数十　B 銀河団</button>
+        <button class="q4-c" data-v="c">③ A 数百　B 銀河群</button>
+        <button class="q4-c" data-v="d">④ A 数百　B 銀河団</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2-(4)</span>下線部(d)について、私たちが見ているアンドロメダ銀河の姿は、いつ頃発せられた光か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 新生代第四紀の一番新しい氷期(最終氷期)が終わった頃</button>
+        <button class="q4-c" data-v="b">② 新生代第四紀の原人(原始的なホモ属)が出現した頃</button>
+        <button class="q4-c" data-v="c">③ 中生代白亜紀末の恐竜が絶滅した頃</button>
+        <button class="q4-c" data-v="d">④ 中生代三畳紀の恐竜が出現した頃</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。約250万年前は、氷河時代で原人が出現したころです。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 次の先生と生徒の会話文を読み、各問いに答えよ。</p>
+  <div class="fig-real"><img src="img/t4_j1_3b.png" alt="図1 ハッブル宇宙望遠鏡が撮影した銀河" style="max-height:220px;"></div>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">先生:この写真(図1)はハッブル宇宙望遠鏡が撮影した、観測史上地球から最も遠く離れた銀河です。<br>生徒:地上にも大きな望遠鏡はありますが、地上で観測するよりも宇宙に望遠鏡を打ち上げた方が良いのはなぜですか。<br>先生:宇宙で観測すると A からです。ところで、この写真は134億年前の銀河の姿をとらえています。このように、<u>(a)遠くの天体を観測することは、過去の宇宙の姿を見ること</u>になります。<br>生徒:それだと、次にNASAが打ち上げる予定のジェームズ・ウェッブ宇宙望遠鏡は、ビッグバンの写真も撮影できるかもしれないですね。<br>先生:いいえ、それは難しいです。天体観測は光などの電磁波を主に観測しますが、ビッグバンは、<u>(b)宇宙の晴れ上がりという現象</u>より前なので、ビッグバンの様子は観測しにくいと考えられています。<br>生徒:それは残念ですね。観測できないのにビッグバンはどのように考え出されたのですか。<br>先生:1929年に望遠鏡の名前の由来となったハッブルは、私たちの住んでいる地球と図1のような遠方の銀河との距離は B ことを発見しました。このことから宇宙は C していると考えられています。そこからビッグバンの理論が提唱されました。</div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(1)</span>文中の A に当てはまるものとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 光などの電磁波を吸収する大気が存在しない</button>
+        <button class="q4-c" data-v="b">② 常に夜の状態のため、1日中観測できる</button>
+        <button class="q4-c" data-v="c">③ 月の引力によって、宇宙望遠鏡を決まった位置に固定することができる</button>
+        <button class="q4-c" data-v="d">④ 恒星までの距離が近くなる</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(2)</span>下線部(a)に関して最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 過去も現在も銀河の分布は一様である。</button>
+        <button class="q4-c" data-v="b">② 1000億年以上過去の銀河を観測できる。</button>
+        <button class="q4-c" data-v="c">③ 遠い銀河ほど放射する光が弱い。</button>
+        <button class="q4-c" data-v="d">④ 遠い銀河から地球へ光が届くのに時間がかかる。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(3)</span>下線部(b)宇宙の晴れ上がりについて述べた文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 電子が原子核に捕らわれて、光が直進できるようになった現象。</button>
+        <button class="q4-c" data-v="b">② ヘリウムより重い原子核がつくられ、光が直進できるようになった現象。</button>
+        <button class="q4-c" data-v="c">③ 多くの恒星が形成され、宇宙が明るくなった現象。</button>
+        <button class="q4-c" data-v="d">④ 宇宙の温度が徐々に上昇し、宇宙が明るくなった現象。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">3-(4)</span>文中の B と C に当てはまるものの組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① B 近づいている　C 膨張</button>
+        <button class="q4-c" data-v="b">② B 遠ざかっている　C 膨張</button>
+        <button class="q4-c" data-v="c">③ B 近づいている　C 収縮</button>
+        <button class="q4-c" data-v="d">④ B 遠ざかっている　C 収縮</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+
+  <h4 style="margin-top:26px;">【実戦問題2】</h4>
+  <div class="renshu">
+    <div class="renshu-title">1. 以下の文章を読み、各問いに答えよ。<span class="src">センター</span></div>
+    <div class="passage">宇宙で最初の恒星が形成されたときに存在していた元素は、水素や( ア )などの質量数の小さい元素だけであった。一方、地球には、( ア )より質量数の大きい元素(重元素)が多量に存在する。重元素は、恒星の内部で起こる( イ )で合成され、その後、星の外層の流出などによって星間空間へ放出される。多くの恒星から重元素が放出されることにより、星間物質に含まれる重元素の量が増えていく。このような星間物質から太陽や地球が誕生した。</div>
+    <div class="rq">(1) 空欄( ア )・( イ )に入れる語句の組合せとして最も適当なものを選べ。<br>① ア ケイ素 イ 重力による収縮　② ア ケイ素 イ 核融合　③ ア ヘリウム イ 重力による収縮　④ ア ヘリウム イ 核融合<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+    <div class="rq">(2) 空欄( イ )は、どのような状態のときに起こるか。<br>① 低温・低密度　② 低温・高密度　③ 高温・低密度　④ 高温・高密度<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">2. 次の文章を読み、各問いに答えよ。<span class="src">センター</span></div>
+    <div class="passage">次の図は渦巻銀河の写真である。多くの渦巻銀河では中心部(バルジ)は明るく黄色いのに対して、円盤部はバルジより暗く青白い。それらの明るさは銀河を形づくる恒星の密集する度合いを、色は平均的な表面温度を反映している。また、<u>円盤部の腕に沿って暗黒星雲や散光星雲が点在している</u>。銀河系にあるオリオン大星雲は、代表的な散光星雲である。</div>
+    <div class="fig-real"><img src="img/t4_j2_2.png" alt="渦巻銀河M81の写真" style="max-height:280px;"></div>
+    <div class="rq">(1) 銀河について述べた文として最も適当なものを選べ。<br>① バルジは、恒星がより密集しているので円盤部より明るい。<br>② 銀河を包むハローには恒星は存在せず、星間ガスで満ちている。<br>③ 円盤部は、恒星が生まれないのでバルジより暗い。<br>④ 円盤部は、老齢な星団が多いため青白い。<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+    <div class="rq">(2) 下線部に関連して、暗黒星雲や散光星雲について述べた文として最も適当なものを選べ。<br>① 暗黒星雲は、星間物質の密度が高い領域で、星間塵(宇宙塵)に富む。<br>② 暗黒星雲では、密度が高いためガスが収縮できず、恒星が生まれにくい。<br>③ 暗黒星雲は温度が低いので、その内部で分子は形成されない。<br>④ 散光星雲は、恒星の爆発に伴ってできた高温の星間ガスである。<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+    <div class="fig-real"><img src="img/t4_j2_2b.png" alt="銀河系の断面の模式図" style="max-height:240px;"></div>
+    <div class="rq">(3) 太陽は銀河系のどのあたりに位置しているか。上の図に示されている位置の中で最も適当なものを選べ。<br>① ア　② イ　③ ウ　④ エ<br><details class="ans"><summary>答えを見る</summary><span class="a">②<span class="k">太陽系は、銀河系の中心から約2万8千光年(約2.8万光年)はなれた円盤部の中にあります。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">3. 次の文章を読み、下の問いに答えよ。<span class="src">センター改題</span></div>
+    <div class="passage">最近の研究によると、宇宙は約 ア 年前に<u>イ きわめて高温・高密度の火の玉のような状態から、爆発的膨張で誕生した</u>と推定されている。<u>ウ 生まれた直後の宇宙には、現在の地球に見られるような重い元素は存在しなかった。</u>したがって、地球が生まれたのは、<u>エ 重い元素が合成され、銀河系内に広く分布</u>したのちであると考えられている。</div>
+    <div class="rq">(1) ア にあてはまる数値として最も適当なものを選べ。<br>① 13億　② 45億　③ 98億　④ 140億　⑤ 270億<br><details class="ans"><summary>答えを見る</summary><span class="a">④<span class="k">今は約138億年とされています。選択肢の中では140億が最も近い値です。</span></span></details></div>
+    <div class="rq">(2) 下線部イのできごとを何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">ビッグバン</span></details></div>
+    <div class="rq">(3) 下線部イについて、宇宙に始まりがあったと推測される理由を述べた文として最も適当なものを選べ。<br>① 銀河は遠いものほど遠ざかる速度が大きい。　② 銀河は遠いものほど天球上での動きが遅い。　③ 銀河は遠いものほど見かけの明るさが暗い。　④ 銀河は遠いものほど見かけの大きさが小さい。<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+    <div class="rq">(4) 下線部ウについて、(オ)生まれた直後の宇宙、(カ)地球の地殻 に存在する主要な元素の組合せとして最も適当なものを、それぞれ選べ。<br>① 窒素とケイ素　② 酸素とケイ素　③ 炭素と酸素　④ 水素と酸素　⑤ 水素とヘリウム<br><details class="ans"><summary>答えを見る</summary><span class="a">(オ) ⑤　(カ) ②</span></details></div>
+    <div class="rq">(5) 下線部エについて、重い元素が合成され銀河系内に広く分布するしくみを簡潔に説明せよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">恒星内部の核融合反応と超新星爆発によって重元素がつくられ、宇宙空間にまき散らされて広がった。</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">4. 恒星の誕生と宇宙の進化に関する、高校生のムサシさんと大学院生のサクラさんの会話文を読み、各問いに答えよ。</div>
+    <div class="passage">ムサシ:この前、ハワイに行ったんだって?<br>サクラ:ハワイ島にある天文台で、星の誕生現場を観測してきたんだ。<br>ムサシ:星は生まれたり死んだりするんだね。太陽はどうやって誕生したの?<br>サクラ: ア 中の密度が特に高い場所で イ 、原始星として誕生したんだよ。<br>ムサシ:その後どうなったの?<br>サクラ:やがて今の太陽のように安定した状態になったのだけど、今から約 ウ 年後には寿命が尽きるの。寿命が尽きるまでに<u>(a)いろいろな元素がつくられる</u>わ。<u>(b)宇宙誕生から今まで、星や元素の誕生がくり返されている</u>んだよ。<br>ムサシ:いつか、ハワイの天文台で観測して、元素の起源について調べてみたいなあ。</div>
+    <div class="rq">(1) ア 〜 ウ に入れる語句の組合せとして最も適当なものを選べ。<br>① 惑星状星雲・微惑星が互いの重力で衝突・合体し・5000万<br>② 惑星状星雲・ガスが自分の重力で収縮し・5億<br>③ 惑星状星雲・微惑星が互いの重力で衝突・合体し・50億<br>④ 星間雲・ガスが自分の重力で収縮し・5000万<br>⑤ 星間雲・微惑星が互いの重力で衝突・合体し・5億<br>⑥ 星間雲・ガスが自分の重力で収縮し・50億<br><details class="ans"><summary>答えを見る</summary><span class="a">⑥</span></details></div>
+    <div class="rq">(2) 下線部(a)に関連して、元素の起源について述べた次の文a・bの正誤の組合せとして最も適当なものを選べ。<br>a ヘリウムは、すべてビッグバンの直後につくられた。<br>b 太陽が赤色巨星となった後、その中心部では核融合により炭素がつくられる。<br>① a 正 b 正　② a 正 b 誤　③ a 誤 b 正　④ a 誤 b 誤<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">a:ヘリウムは、ビッグバンの直後だけでなく、太陽などの恒星の中の核融合でも今もつくられています。b:正しい。</span></span></details></div>
+    <div class="rq">(3) 下線部(b)に関連して、宇宙が誕生してから現在までに起こった現象について述べた文として最も適当なものを選べ。<br>① 宇宙誕生の数分後には、陽子や中性子は存在していた。<br>② 宇宙誕生の数日後に、宇宙の晴れ上がりが起きた。<br>③ 宇宙誕生の数十億年後に、最初の恒星が誕生した。<br>④ 宇宙誕生の約50億年後に、太陽系が誕生した。<br><details class="ans"><summary>答えを見る</summary><span class="a">①<span class="k">陽子と中性子は誕生の約10万分の1秒後にできています。② 晴れ上がりは約38万年後、③ 最初の恒星は数億年後、④ 太陽系は約92億年後(138億−46億)です。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">5. 次の文章を読み、各問いに答えよ。</div>
+    <div class="passage">宇宙はおよそ140億年前に誕生し、膨張を続けながら<u>ア 銀河や銀河群、銀河団などの大規模な構造</u>をもつようになった。<u>イ 銀河の中の星間物質から恒星が生まれ、その星々がつくりだした重元素は星間物質に戻される。</u>この過程が繰り返されることで宇宙全体の重元素量は増大してきた。そのために、若い星ほど重元素量が多いという傾向がある。<br>宇宙の膨張はほぼ一様で、宇宙には特別な点や中心はない。そのために、遠方の銀河までの距離とその遠ざかる速度(後退速度)は比例関係にある。したがって、天球上のほぼ同じ方向にある二つの銀河AとBの後退速度がそれぞれ4000km/sと6000km/sであった場合、銀河Bにいる観測者が銀河Aを観測すると速度 ウ km/sで エ ように見える。また、天球上で60°離れた二つの銀河CとDがあり、その後退速度がそれぞれ2000km/sと4000km/sであった場合、CとDの間の距離は約 オ 億光年である。</div>
+    <div class="rq">(1) 下線部アに関連して、銀河系とその周辺の構造(局部銀河群)について述べた文として最も適当なものを選べ。<br>① 銀河系ハローにある球状星団も、銀河と同様に遠いものほど後退速度が大きい。<br>② 大マゼラン雲(大マゼラン銀河)は、楕円銀河に分類されている。<br>③ アンドロメダ銀河は、銀河系と同様に渦巻銀河に分類されている。<br>④ 銀河系は、千個以上もの銀河からなる巨大銀河団の中心に存在している。<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">② 大マゼラン雲は楕円銀河ではありません(不規則銀河、または棒渦巻銀河に分類されます)。④ 銀河系は数十個の銀河の集まり(局部銀河群)に属しています。</span></span></details></div>
+    <div class="rq">(2) 下線部イについて、赤色巨星から白色矮星に至る過程で、拡散するガスが中心に残された白色矮星に照らされてリング状に輝いて見える天体を何というか。<br>① 超新星　② 惑星状星雲　③ 散光星雲　④ 球状星団<br><details class="ans"><summary>答えを見る</summary><span class="a">②</span></details></div>
+    <div class="rq">(3) ウ・エに入れる数値と語の組合せとして最も適当なものを選べ。<br>① 2000・近づく　② 2000・遠ざかる　③ 10000・近づく　④ 10000・遠ざかる<br><details class="ans"><summary>答えを見る</summary><span class="a">②<span class="k">銀河Bから見ると、6000−4000 = 2000km/s。宇宙は一様に膨張しているので、どの銀河から見てもほかの銀河は遠ざかって見えます。</span></span></details></div>
+    <div class="rq">(4) オに入れる数値として最も適当なものを選べ。ただし、1億光年の距離にある銀河はおよそ2000km/sで遠ざかっているものとする。<br>① 1.0　② 1.4　③ 1.7　④ 2.0<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">後退速度は距離に比例するので、Cまでの距離は1億光年、Dまでの距離は2億光年。観測者をOとすると、∠COD = 60°、OC : OD = 1 : 2 なので、三角形CODは∠OCD = 90°の直角三角形。CD = √3 ≒ 1.73 → 約1.7億光年。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">6. 図は銀河系の構造を模式的に示したものである。次の文章を読み、図を参考に以下の問いに答えよ。<span class="src">広島大</span></div>
+    <div class="passage">銀河系のおよそ( ア )個の恒星は、主に直径2万光年の球状の( イ )と直径約10万光年の円盤部に分布している。また、およそ200個の( ウ )星団は、銀河系全体を取り囲む直径約15万光年の球状の領域である( エ )に分布している。太陽系は、銀河系の中心から約2.8万光年に位置し、速さ約220km/sで公転している。このことから銀河系の中心の周りを一周するのに約( オ )億年かかることがわかる。</div>
+    <div class="fig-real"><img src="img/t4_j2_6.png" alt="銀河系の構造の模式図" style="max-height:300px;"></div>
+    <div class="rq">(1) 空欄( ア )〜( エ )に入る最も適当な語または数値を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア 2000億　イ バルジ(中心核)　ウ 球状　エ ハロー</span></details></div>
+    <div class="rq">(2) 太陽系が銀河系の中心のまわりを一定の速さで円運動していると仮定して、( オ )を有効数字2桁で求めよ。ただし、光の速さ = 30万km/s、π = 3.14 とし、途中の計算式も答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">約2.4(億年)<span class="k">① 1光年 = 30万km/s × 1年(秒)。半径2.8万光年の円周の長さは 2π × 28000 × 300000 × (1年の秒数) km。<br>② 1年に進む距離は 220 × (1年の秒数) km。<br>③ 周期 = ① ÷ ② = 2 × 3.14 × 28000 × 300000 ÷ 220 年(「1年の秒数」は約分で消える)≒ 2.4×10<sup>8</sup>年 = 約2.4億年</span></span></details></div>
+    <div class="rq">(3) 太陽系の年齢を46億歳とし、太陽系が誕生してから現在までに銀河系の中心のまわりを約何周したかを有効数字2桁で求めよ。太陽系の軌道は変化しなかったと仮定する。途中の計算式も答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">約19周<span class="k">46億年 ÷ 2.4億年 ≒ 19周</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">7. 次の文章を読み、各問いに答えよ。<span class="src">宮城教育大</span></div>
+    <div class="passage">星団は、星団を構成する恒星の空間分布の特徴や形成年代によって、2つの種類に分けられる。プレアデス星団やヒヤデス星団のように、100〜1000個の恒星が不規則に集まっている星団を( A )といい、濃い( B )を伴うことが多い。一方、10万〜1000万個の恒星が、中心に向かって密集して分布している星団を( C )という。我々の太陽系を含む銀河系では、ほとんどの恒星、( A )や( B )は、半径約5万光年の凸レンズ状に広がる( D )と、その中央部の( E )と呼ばれるふくらみに存在している。一方、( C )は( D )や( E )を半径約7.5万光年の球状に取り巻く( F )と呼ばれる領域に広く分布している。<br>各星団に属する恒星を調べてみると、( A )は重元素の量が多い恒星で構成されており、( C )は重元素の量が少ない恒星からなる星団である。<u>これらの特徴は、2種類の星団に属する恒星の形成年代が大きく異なることを示している。</u></div>
+    <div class="rq">(1) ( A )〜( F )にあてはまる語を選べ。<br>① バルジ　② ディスク　③ ハロー　④ ビッグバン　⑤ 散開星団　⑥ 球状星団　⑦ 星間雲　⑧ 主系列星<br><details class="ans"><summary>答えを見る</summary><span class="a">A ⑤　B ⑦　C ⑥　D ②　E ①　F ③</span></details></div>
+    <div class="rq">(2) 下線部について、重元素が含まれる量の違いと、恒星の形成年代の関係を、30字以内で簡潔に答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">重元素を多く含む恒星ほど若く、少ない恒星ほど古い。<span class="k">重元素は、恒星内部の核融合や超新星爆発によって少しずつ増えてきました。そのため、後から生まれた若い星ほど重元素を多く含みます。宇宙の初めごろに生まれた古い星は、重元素をほとんど含みません。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">8. 次の各問いに答えよ。</div>
+    <div class="rq">(1) 宇宙と太陽の進化について述べた文として最も適当なものを選べ。<br>① 生命と関係の深い炭素は、ビッグバンで宇宙が誕生するときにつくられた。<br>② 宇宙空間を漂う塵が恒星に取り込まれたため、宇宙の晴れ上がりが起きた。<br>③ 宇宙が誕生してから約46億年後に太陽が誕生した。<br>④ 太陽は進化の末期に白色矮星になる。<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+    <div class="rq">(2) 次の文章中の ア ・ イ に入れる数値の組合せとして適当なものを選べ。<br>銀河系は、約2000億個の恒星を含み、円盤部とバルジ、ハローから構成される。円盤部の直径は約 ア 光年である。宇宙には多くの銀河があるが、その分布は一様ではなく、銀河群、銀河団、超銀河団などを構成し、全体として泡構造(網目状構造)を形成している。この泡構造の典型的な大きさは イ 光年である。<br>① ア 1万・イ 百万〜数千万　② ア 1万・イ 1億〜数十億　③ ア 10万・イ 百万〜数千万　④ ア 10万・イ 1億〜数十億<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">9. 次の各問いに答えよ。</div>
+    <p style="font-size:14.5px;">(1) 次の図は、宇宙が膨張するようすを模式的に表したものである。図の左に示すように等間隔に並んだ銀河の間隔aが、宇宙の膨張によって右図に示すように2倍に広がったとする(それぞれの図で示される領域の外側にも同様に銀河が分布するものとする)。この図から分かることを述べた文ア・イの正誤の組合せとして最も適当なものを選べ。</p>
+    <div class="fig-real"><img src="img/t4_j2_9.png" alt="宇宙が膨張するようすの模式図" style="max-height:220px;"></div>
+    <div class="rq">ア 銀河Aに対して、銀河Bの遠ざかる速さと、銀河Cの遠ざかる速さは同じである。<br>イ どの銀河を基準にした場合でも、その銀河に対して周りのすべての銀河は遠ざかる。<br>① ア 正 イ 正　② ア 正 イ 誤　③ ア 誤 イ 正　④ ア 誤 イ 誤<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">同じ時間で、AからBまでの距離はa→2a(aだけ増加)、AからCまでは2a→4a(2aだけ増加)。遠いCの方が速く遠ざかるので、アは誤りです。</span></span></details></div>
+    <div class="rq">(2) 宇宙の階層構造に関して述べた文として<b>誤っているもの</b>を選べ。<br>① 銀河系は、数千兆個の恒星の集団である。<br>② 銀河群は、数個から数十個の銀河の集団である。<br>③ 銀河団は、数百個から数千個の銀河の集団である。<br>④ 宇宙の大規模構造は、銀河の集団が連なった泡状(網目状)の構造である。<br><details class="ans"><summary>答えを見る</summary><span class="a">①<span class="k">銀河系の恒星は約2000億個です。</span></span></details></div>
+    <div class="rq">(3) 宇宙誕生後に起こった次のできごとウ〜オを、古いものから順に並べたものとして最も適当なものを選べ。<br>ウ 最初の恒星の誕生　エ 最初の水素原子核の誕生　オ 宇宙の晴れ上がり<br>① ウ→エ→オ　② ウ→オ→エ　③ エ→ウ→オ　④ エ→オ→ウ　⑤ オ→ウ→エ　⑥ オ→エ→ウ<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+  </div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第4講、おつかれさま!</h3>
+  <p>宇宙の誕生(ビッグバン)から最初の恒星まで、銀河系のつくり、宇宙の階層構造と膨張を学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="ginga1.html">◀ 第3講 恒星へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="ginga1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第3講 恒星の明るさ・色と一生</span>
+  </a>
+  <a href="index.html" class="next">
+    <span class="label">単元表 ▶</span>
+    <span class="title">全単元一覧へ</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第3講 恒星の明るさと一生 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>
+.hr-app{background:#F7F9FF;border:2px solid #C5CAE9;border-radius:14px;padding:12px;margin:14px 0;}
+.hr-mass{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:8px;}
+.hr-mass-btn{border:2px solid #7986CB;background:#fff;color:#3949AB;border-radius:20px;padding:7px 14px;font-size:14px;font-weight:bold;cursor:pointer;}
+.hr-mass-btn.active{background:#3949AB;color:#fff;}
+.hr-wrap svg{width:100%;height:auto;display:block;}
+.hr-rlabel{font-size:15px;font-weight:bold;pointer-events:none;}
+.hr-region{cursor:pointer;}
+.hr-region:hover{fill-opacity:.38;}
+#hr-star{transition:fill .3s;filter:drop-shadow(0 0 6px #fff);}
+.hr-panel{background:#fff;border-radius:10px;border:1px solid #C5CAE9;padding:10px 14px;margin-top:8px;min-height:130px;}
+.hr-step-no{font-size:12px;color:#7986CB;font-weight:bold;}
+.hr-stage{font-size:18px;font-weight:bold;color:#283593;margin:2px 0 4px;}
+.hr-text{font-size:15px;line-height:1.8;}
+.hr-core{font-size:13.5px;color:#5D4037;background:#FFF8E1;border-radius:6px;padding:4px 8px;margin-top:6px;display:inline-block;}
+.hr-ctrl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px;}
+.hr-ctrl button{border:2px solid #FF8C42;background:#fff;color:#E67838;border-radius:20px;padding:8px 16px;font-size:14px;font-weight:bold;cursor:pointer;}
+.hr-ctrl button.primary{background:#FF8C42;color:#fff;}
+.hr-hint{font-size:13px;color:#607D8B;text-align:center;margin-top:8px;}
+.sp-tbl td,.sp-tbl th{text-align:center;}
+.sw{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:middle;margin-right:4px;border:1px solid #ccc;}
+</style>
+</head>
+<body data-page="ginga1">
+
+<nav class="topnav">
+  <span class="brand">🌟 GAMBA 地学基礎 恒星</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 宇宙の構成 / 第3講</div>
+  <h1>恒星の明るさ・色と一生 <span class="stars">★★☆</span></h1>
+  <p class="sub">夜空の星(恒星)の明るさの表し方(等級)、色と表面温度の関係、そして恒星が生まれてから一生を終えるまでを学びます。最後に、星の一生を動かして確かめられる「HR図」もあります。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<!-- ================= 1 恒星の明るさ ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>恒星の明るさ(等級)</div>
+
+  <div class="stage challenge" data-ch-id="gk3-u1" data-target="#gk3-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="gk3-u1-readbox">
+      <h4>▶ 見かけの等級(視等級)</h4>
+      <p>古代ギリシアの天文学者ヒッパルコスは、2000年以上前に、最も明るく見える20個あまりの星を<span class="kw-blank" data-a="1等星">1等星</span>とし、肉眼でかろうじて見える星を<span class="kw-blank" data-a="6等星">6等星</span>としました。星の明るさは<span class="kw-blank" data-a="等級">等級</span>で表し、等級の数字が大きいほど<span class="kw-blank" data-a="暗く">暗く</span>なります。</p>
+      <p>1等星は6等星の<span class="kw-blank" data-a="100倍">100倍</span>の明るさです。等級が1つ小さくなると(例えば1等級から0等級になると)、約<span class="kw-blank" data-a="2.5">2.5</span>倍明るくなります。0等級より明るい星は、−1等級、−2等級…とマイナスで表します。</p>
+      <p>このように、地球から見たときの天体の明るさを<span class="kw-blank" data-a="見かけの等級">見かけの等級</span>(視等級)といいます。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>2.5<sup>5</sup> = 97.6 ≒ 100　→　<b>5等級の差で100倍</b>の明るさのちがい</div>
+      <div class="info-note"><span class="label">💡 例題 ― −7等級の星は3等級の星の何倍明るい?</span>3 −(−7)= 10等級の差。10等級 = 5等級 + 5等級 なので、100倍 × 100倍 = 10<sup>4</sup>倍(1万倍)明るい。</div>
+      <p>太陽をのぞくと、地球から見て最も明るい恒星は、<span class="kw-blank" data-a="おおいぬ座">おおいぬ座</span>の<span class="kw-blank" data-a="シリウス">シリウス</span>で、−1.5等級です。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">等級と明るさの関係</div>
+        <div class="fig-ph-desc">ここに、1等星〜6等星の明るさのちがいと「5等級差で100倍」を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左から右へ、明るい星から暗い星へと6つの星を並べる(星の大きさと輝きで明るさを表す)。
+左端の星の上に、右端の星の上に四角を置く。
+左端と右端の星を大きな弧の矢印でつなぎ、その矢印の上に四角を置く。
+隣どうしの星の間に小さな弧の矢印を描き、そのうち1つの上に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 1等星　② 6等星　③ 100倍(5等級の差)　④ 約2.5倍(1等級の差)</pre></details>
+      </div>
+
+      <h4>▶ 絶対等級</h4>
+      <p>見かけの等級は、恒星そのものの明るさではありません。同じ明るさの星でも、遠くにあれば暗く、近くにあれば明るく見えるからです。</p>
+      <p>そこで、恒星の本当の明るさを比べるために、すべての恒星を<span class="kw-blank" data-a="32.6光年">32.6光年</span>(10パーセク)の距離に置いたと考えて明るさを表します。これを<span class="kw-blank" data-a="絶対等級">絶対等級</span>といいます。</p>
+      <ul class="term-list">
+        <li><span class="t">パーセク</span>年周視差(地球が太陽のまわりを回ることで、星の見える方向が少しずれる角度)が1″(1秒角 = 1°の3600分の1)になる距離。1パーセク ≒ 3.26光年。</li>
+        <li><span class="t">光年</span>光が1年間に進む距離。1光年 = 9.46×10<sup>12</sup>km = 約<span class="kw-blank" data-a="9兆4600億">9兆4600億</span>km。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-2　イラスト準備中</div>
+        <div class="fig-ph-title">見かけの等級と絶対等級</div>
+        <div class="fig-ph-desc">ここに、地球からの距離によって見え方が変わることと、32.6光年に置きなおして比べることを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に地球。右方向に、近くにある暗めの星と、遠くにある明るい星を描く(遠い星の方が実は大きく明るい)。
+地球から見ると2つが同じくらいの明るさに見えるようすを、上段に描く。
+下段に、2つの星を地球から同じ距離の線の上に並べなおしたようすを描き、その距離の線に四角を置く。
+上段に「地球から見た明るさ」、下段に「同じ距離で比べた明るさ」を表す四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 見かけの等級　② 絶対等級　③ 32.6光年(10パーセク)</pre></details>
+      </div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-3　イラスト準備中</div>
+        <div class="fig-ph-title">年周視差とパーセク</div>
+        <div class="fig-ph-desc">ここに、地球の公転によって近くの星が少しずれて見える(年周視差)イラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+中央に太陽、そのまわりを回る地球の軌道を楕円で描き、軌道上の左右2か所(半年ちがい)に地球を描く。
+上の方に近くの恒星を1つ、さらに遠くに背景の星々を描く。
+地球の2つの位置から近くの恒星に線を引き、恒星のところにできる小さな角度に四角を置く。
+太陽と恒星を結ぶ距離の線に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 年周視差　② 1パーセク(約3.26光年)</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>等級は数字が<b>小さいほど明るい</b>(マイナスもある)</li>
+        <li>1等級差 ≒ 2.5倍、<b>5等級差 = 100倍</b></li>
+        <li>見かけの等級 = 地球から見た明るさ</li>
+        <li>絶対等級 = <b>32.6光年(10パーセク)</b>に置きなおした本当の明るさ</li>
+        <li>最も明るい恒星(太陽以外)= おおいぬ座のシリウス(−1.5等級)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 恒星の明るさを表す等級について答えよ。<br>1) 1等級と6等級はどちらが明るいか。<br>2) 1等級の恒星は6等級の恒星の何倍の明るさか。<br>3) 1等級小さくなるごとに約何倍明るくなるか。<br>4) −7等級の恒星は3等級の恒星の何倍明るいか。<br><details class="ans"><summary>答えを見る</summary><span class="a">1) 1等級　2) 100倍　3) 約2.5倍　4) 10<sup>4</sup>倍<span class="k">4) 3−(−7)=10等級差 = 5等級差が2つ → 10<sup>2</sup>×10<sup>2</sup>=10<sup>4</sup></span></span></details></div>
+    <div class="rq">(2) 見かけの等級で、太陽は−26.7等級、おおいぬ座α星(シリウス)は−1.46等級である。太陽はおおいぬ座α星の何倍明るいか。<br>① 10<sup>2</sup>　② 10<sup>8</sup>　③ 10<sup>10</sup>　④ 10<sup>12</sup><br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">−1.46−(−26.7)= 25.24 ≒ 25等級差。25等級 = 5等級差が5つ → 100×100×100×100×100 = 10<sup>2</sup>×10<sup>2</sup>×10<sup>2</sup>×10<sup>2</sup>×10<sup>2</sup> = 10<sup>10</sup>倍</span></span></details></div>
+    <div class="rq">(3) 見かけの等級−26.7等級の太陽の明るさは、しし座のある恒星(見かけの等級3.3等級)の何倍の明るさか。<br>① 10<sup>6</sup>　② 10<sup>8</sup>　③ 10<sup>10</sup>　④ 10<sup>12</sup><br><details class="ans"><summary>答えを見る</summary><span class="a">④<span class="k">3.3−(−26.7)= 30等級差。5等級差が6つ → (10<sup>2</sup>)<sup>6</sup> = 10<sup>12</sup>倍</span></span></details></div>
+    <div class="rq">(4) 恒星の本当の明るさを比較するため、( P )光年離れたところにすべての恒星を置いて明るさを考える等級を( Q )という。P・Qを答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">P 32.6(光年)　Q 絶対等級</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問1</span>等級の数字が大きい星ほど明るい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 等級の数字が<b>小さい</b>ほど明るい星です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問2</span>1等星の明るさは、6等星の約何倍か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:2.5倍</button>
+        <button class="q4-c" data-v="b">イ:10倍</button>
+        <button class="q4-c" data-v="c">ウ:100倍</button>
+        <button class="q4-c" data-v="d">エ:1000倍</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。5等級の差で100倍です。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>絶対等級は、すべての恒星を32.6光年(10パーセク)の距離に置いたときの明るさである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問4</span>2等級の星と−3等級の星では、明るさは約何倍ちがうか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:5倍</button>
+        <button class="q4-c" data-v="b">イ:100倍</button>
+        <button class="q4-c" data-v="c">ウ:250倍</button>
+        <button class="q4-c" data-v="d">エ:10000倍</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。2−(−3)=5等級差なので100倍です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問5</span>太陽をのぞき、地球から見て最も明るい恒星はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:ベテルギウス</button>
+        <button class="q4-c" data-v="b">イ:北極星</button>
+        <button class="q4-c" data-v="c">ウ:ベガ</button>
+        <button class="q4-c" data-v="d">エ:シリウス</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。おおいぬ座のシリウス(−1.5等級)です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-gk3-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('gk3-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 2 恒星の色とスペクトル ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>恒星の色とスペクトル</div>
+
+  <div class="stage challenge" data-ch-id="gk3-u2" data-target="#gk3-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="gk3-u2-readbox">
+      <h4>▶ 恒星の色と表面温度</h4>
+      <p>恒星の<span class="kw-blank" data-a="色">色</span>から、その星の<span class="kw-blank" data-a="表面温度">表面温度</span>がわかります。青白い星ほど温度が高く、赤い星ほど温度が低い星です。</p>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>表面温度(℃)</th><th>色</th><th>主な恒星</th></tr></thead>
+        <tbody>
+          <tr><td>9600℃〜</td><td><span class="sw" style="background:#9BB0FF"></span>青白</td><td class="l">リゲル(約15000℃)、スピカ(約12000℃)</td></tr>
+          <tr><td>7200〜9600℃</td><td><span class="sw" style="background:#F8F7FF"></span>白</td><td class="l">シリウス、ベガ</td></tr>
+          <tr><td>6000〜7200℃</td><td><span class="sw" style="background:#FFF4D6"></span>淡黄</td><td class="l">プロキオン、北極星</td></tr>
+          <tr><td>約6000℃</td><td><span class="sw" style="background:#FFF176"></span>黄</td><td class="l">太陽、カペラ</td></tr>
+          <tr><td>3900〜6000℃</td><td><span class="sw" style="background:#FFB74D"></span>橙</td><td class="l">ポルックス、アークトゥルス</td></tr>
+          <tr><td>2000〜3900℃</td><td><span class="sw" style="background:#FF7043"></span>赤</td><td class="l">アンタレス(約3500℃)、ベテルギウス(約3500℃)</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>恒星の色と温度の目安　赤色 約<span class="kw-blank" data-a="3500">3500</span>℃　黄色 約<span class="kw-blank" data-a="6000">6000</span>℃　青白色 約<span class="kw-blank" data-a="15000">15000</span>℃</div>
+
+      <h4>▶ スペクトルと暗線</h4>
+      <p>恒星の光をスリットからプリズムに通すと、光の色(波長)によって曲がる角度がちがうため、虹のような光の帯が現れます。これを<span class="kw-blank" data-a="スペクトル">スペクトル</span>といいます。色がとぎれずに続いているので、<span class="kw-blank" data-a="連続スペクトル">連続スペクトル</span>ともいいます。</p>
+      <p>恒星のスペクトルをよく見ると、ところどころに暗い縦の線があります。これを<span class="kw-blank" data-a="暗線">暗線</span>(フラウンホーファー線)といいます。</p>
+      <div class="info-note"><span class="label">💡 暗線ができるわけ</span>植物の葉が緑色に見えるのは、赤い光を吸収して緑の光をはね返しているからです。同じように、暗線は「星の大気にある特定の物質が、その色の光を吸収した」あとです。太陽のスペクトルの暗線から、鉄(Fe)・マグネシウム(Mg)・ナトリウム(Na)・水素(H)などがあることがわかります。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">プリズムとスペクトル・暗線</div>
+        <div class="fig-ph-desc">ここに、星の光がプリズムを通って虹色の帯になり、その中に暗い線が見えるイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に光る恒星(または太陽)、その光がスリット(細いすき間)を通り、中央の三角形のプリズムに入るようすを描く。
+プリズムから右へ、赤〜紫の虹色の帯が広がって出ていく。
+右側に、虹色の帯を横長の長方形として大きく描き、その中に何本かの黒い縦線を入れる。
+スリット、プリズム、虹色の帯、黒い縦線のそれぞれに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① スリット　② プリズム　③ 連続スペクトル　④ 暗線(フラウンホーファー線)</pre></details>
+      </div>
+
+      <h4>▶ スペクトル型</h4>
+      <p>恒星は、スペクトルの特徴(=表面温度)によって、O・B・A・F・G・K・M の<span class="kw-blank" data-a="スペクトル型">スペクトル型</span>に分けられます。Oが最も高温で青白く、Mが最も低温で赤い星です。太陽は<span class="kw-blank" data-a="G">G</span>型です。</p>
+      <div class="scroll-x">
+      <table class="tbl small sp-tbl">
+        <thead><tr><th>型</th><th>表面温度(K)</th><th>色</th><th>例</th></tr></thead>
+        <tbody>
+          <tr><td>O</td><td>25000以上</td><td>青</td><td class="l">オリオン座の三つ星</td></tr>
+          <tr><td>B</td><td>11000〜25000</td><td>青白</td><td class="l">スピカ、レグルス、リゲル</td></tr>
+          <tr><td>A</td><td>7800〜11000</td><td>白</td><td class="l">シリウス、ベガ</td></tr>
+          <tr><td>F</td><td>6300〜7800</td><td>薄黄</td><td class="l">北極星、プロキオン</td></tr>
+          <tr><td>G</td><td>5300〜6300</td><td>黄</td><td class="l">太陽、カペラ</td></tr>
+          <tr><td>K</td><td>4000〜5300</td><td>橙</td><td class="l">アルデバラン</td></tr>
+          <tr><td>M</td><td>3000〜4000</td><td>赤</td><td class="l">ベテルギウス、アンタレス</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="info-note"><span class="label">💡 覚え方</span><b>O</b>h <b>B</b>e <b>A</b> <b>F</b>ine <b>G</b>irl, <b>K</b>iss <b>M</b>e.(OBAFGKM の順)</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>青白い星ほど高温、赤い星ほど低温</li>
+        <li><b>赤 約3500℃・黄 約6000℃・青白 約15000℃</b></li>
+        <li>スペクトルの暗い線 = <b>暗線(フラウンホーファー線)</b> → 星にある元素がわかる</li>
+        <li>スペクトル型 <b>O B A F G K M</b>(高温 → 低温)。太陽はG型</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　以下の問いに答えなさい。</div>
+    <div class="rq">(1) オリオン座のリゲルは青白色、ベテルギウスは赤色に見える。どちらが表面温度が高いか。<br><details class="ans"><summary>答えを見る</summary><span class="a">リゲル(青白い星の方が高温)</span></details></div>
+    <div class="rq">(2) 恒星のスペクトルの中に見られる暗い縦の線を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">暗線(フラウンホーファー線)</span></details></div>
+    <div class="rq">(3) 太陽をのぞき、地球から見た見かけの等級が最も明るい恒星と、その星座を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">おおいぬ座のシリウス(−1.5等級)</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問1</span>赤い星は、青白い星より表面温度が低い。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。赤は約3500℃、青白は約15000℃が目安です。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問2</span>表面温度が約6000℃の、黄色い恒星はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:ベテルギウス</button>
+        <button class="q4-c" data-v="b">イ:太陽</button>
+        <button class="q4-c" data-v="c">ウ:リゲル</button>
+        <button class="q4-c" data-v="d">エ:シリウス</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>スペクトルの暗線は、星の光が強すぎて見えなくなった部分である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 暗線は、星の大気にある元素が特定の色の光を<b>吸収</b>したあとです。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問4</span>スペクトル型を高温のものから順に並べたものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:O B A F G K M</button>
+        <button class="q4-c" data-v="b">イ:M K G F A B O</button>
+        <button class="q4-c" data-v="c">ウ:A B F G K M O</button>
+        <button class="q4-c" data-v="d">エ:G K M O B A F</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。Oh Be A Fine Girl, Kiss Me.</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-gk3-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('gk3-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 3 恒星の誕生から終わりまで ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>恒星の誕生から終わりまで</div>
+
+  <div class="stage challenge" data-ch-id="gk3-u3" data-target="#gk3-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="gk3-u3-readbox">
+      <h4>▶ 恒星のもと ― 星間物質・星間雲・分子雲</h4>
+      <ul class="term-list">
+        <li><span class="t">星間物質</span>星と星の間にある、水素やヘリウムなどのガスと固体の塵(ちり)をまとめて<span class="kw-blank" data-a="星間物質">星間物質</span>といいます。</li>
+        <li><span class="t">星間雲</span>星間物質が多く集まっているところを<span class="kw-blank" data-a="星間雲">星間雲</span>といいます。</li>
+        <li><span class="t">分子雲</span>星間雲の中でも、温度が低く、ガスが分子として存在している特に密度の高いところを<span class="kw-blank" data-a="分子雲">分子雲</span>といいます。恒星は分子雲から生まれます。</li>
+        <li><span class="t">散光星雲</span>星間雲が近くの明るい恒星の光に照らされて、明るく光って見えるものを<span class="kw-blank" data-a="散光星雲">散光星雲</span>といいます(例:オリオン大星雲)。</li>
+        <li><span class="t">暗黒星雲</span>うしろにある星や散光星雲の光をさえぎって、黒く見える星間雲を<span class="kw-blank" data-a="暗黒星雲">暗黒星雲</span>といいます(例:馬頭星雲)。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">散光星雲と暗黒星雲</div>
+        <div class="fig-ph-desc">ここに、明るく光る星雲と、その手前で光をさえぎる黒い雲のイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+夜空を背景に、中央に明るい恒星を数個描き、そのまわりのガスがピンクや青に明るく光っているようす(散光星雲)を描く。
+その光る星雲の手前に、黒いガスと塵のかたまりが光をさえぎっているようす(暗黒星雲)を描く。
+左下の離れたところに、まだ光っていない、うすいガスと塵の雲を描く。
+うすい雲、光る星雲、黒い雲のそれぞれに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 星間雲(星間物質の集まり)　② 散光星雲　③ 暗黒星雲</pre></details>
+      </div>
+
+      <h4>▶ 太陽くらいの恒星の一生</h4>
+      <ol class="step-list">
+        <li><span class="sn">1</span>星間雲(分子雲)の中で、水素とヘリウムのガスが濃い部分ができます。密度が高い部分は自分の重力で<span class="kw-blank" data-a="収縮">収縮</span>を始めます。</li>
+        <li><span class="sn">2</span>収縮によって中心が高温になり、赤外線を出して輝く<span class="kw-blank" data-a="原始星">原始星</span>になります。まだ核融合は起きていません。</li>
+        <li><span class="sn">3</span>中心の温度が約1000万Kをこえると、水素(H)が<span class="kw-blank" data-a="核融合反応">核融合反応</span>を起こしてヘリウム(He)ができ、安定して輝きます。この時期の星を<span class="kw-blank" data-a="主系列星">主系列星</span>といいます。<b>太陽は今、主系列星の段階です。</b></li>
+        <li><span class="sn">4</span>約50億年後、中心の水素がなくなると、「燃えかす」のヘリウムの中心核が重力で縮んで高温になります。すると、中心核のまわりの薄い水素の層で核融合が始まります。この層を<span class="kw-blank" data-a="水素燃焼殻">水素燃焼殻</span>といいます。</li>
+        <li><span class="sn">5</span>水素燃焼殻の熱で外側のガスが大きく膨張します。表面温度が下がって赤く見える、大きな星になります。これが<span class="kw-blank" data-a="赤色巨星">赤色巨星</span>です。</li>
+        <li><span class="sn">6</span>中心核のヘリウムが核融合を起こし、<span class="kw-blank" data-a="炭素">炭素</span>(C)と<span class="kw-blank" data-a="酸素">酸素</span>(O)ができます。</li>
+        <li><span class="sn">7</span>やがて外側のガスを少しずつ宇宙に放出し、<span class="kw-blank" data-a="惑星状星雲">惑星状星雲</span>ができます。中心には、核融合を終えて余熱で白く輝く小さな星<span class="kw-blank" data-a="白色矮星">白色矮星</span>(はくしょくわいせい)が残り、あとは冷えていきます。</li>
+      </ol>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-2　イラスト準備中</div>
+        <div class="fig-ph-title">赤色巨星の内部のつくり</div>
+        <div class="fig-ph-desc">ここに、赤色巨星の中心部の層のつくりを表す断面図が入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+大きな赤い星を半分に切った断面図を描く。
+中心に小さなヘリウムの核、そのまわりに薄い光る殻(水素が核融合している層)、さらに外側に大きく膨らんだ水素のガスの層を描く。
+外側の層から外向きに、膨張を表す矢印を何本か描く。
+中心の核、薄い殻、外側の層に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① ヘリウムの中心核　② 水素燃焼殻　③ 膨張した水素の層</pre></details>
+      </div>
+
+      <h4>▶ 重い恒星の一生</h4>
+      <p>太陽の質量の8倍未満の恒星は、ガスを放出して白色矮星になります。一方、太陽の質量の8倍以上の重い恒星は、中心で炭素・酸素からさらに重い元素がつくられ、最後には鉄(Fe)やニッケル(Ni)ができます。鉄はそれ以上核融合してもエネルギーを出さないので、中心がつぶれ、その反動で星全体が大爆発します。これを<span class="kw-blank" data-a="超新星爆発">超新星爆発</span>といいます。</p>
+      <ul class="term-list">
+        <li><span class="t">太陽の約8〜30倍の星</span>爆発のあと、電子が陽子に入りこんで<span class="kw-blank" data-a="中性子星">中性子星</span>ができます。中性子星は高速で回転し、X線や光・電波を規則正しく出す<span class="kw-blank" data-a="パルサー">パルサー</span>として観測されます。</li>
+        <li><span class="t">太陽の約30倍以上の星</span>中心がさらに縮み、光さえ出られない<span class="kw-blank" data-a="ブラックホール">ブラックホール</span>になります。</li>
+        <li><span class="t">太陽の8%以下の星</span>質量が小さすぎて水素の核融合が起こらず、そのまま冷えていく星を<span class="kw-blank" data-a="褐色矮星">褐色矮星</span>といいます。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-3　イラスト準備中</div>
+        <div class="fig-ph-title">恒星の一生の分かれ道</div>
+        <div class="fig-ph-desc">ここに、星の質量によって一生の終わり方が分かれることを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左上に星間雲、その右に原始星、さらに右に主系列星を描き、矢印でつなぐ。
+主系列星から道が上下2本に分かれる。
+上の道(太陽くらいの星):赤色巨星 → 惑星状星雲 → 白色矮星 を矢印でつなぐ。
+下の道(太陽の8倍以上の重い星):赤色超巨星 → 超新星爆発 → さらに2本に分かれて中性子星とブラックホール を描く。
+それぞれの天体の下に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 星間雲　② 原始星　③ 主系列星　④ 赤色巨星　⑤ 惑星状星雲　⑥ 白色矮星　⑦ 赤色超巨星　⑧ 超新星爆発　⑨ 中性子星　⑩ ブラックホール</pre></details>
+      </div>
+
+      <h4>▶ 太陽の一生</h4>
+      <p>太陽の寿命は約<span class="kw-blank" data-a="100億">100億</span>年で、誕生してから現在まで約<span class="kw-blank" data-a="46億">46億</span>年たっています。これから約50億年後には赤色巨星となり、太陽の半径は今の約<span class="kw-blank" data-a="200">200</span>倍にもなります。そのとき、<span class="kw-blank" data-a="水星">水星</span>と<span class="kw-blank" data-a="金星">金星</span>は飲み込まれてしまいますが、地球にはかろうじて届かないと考えられています。その後、惑星状星雲を放出し、白色矮星となって一生を終えます。</p>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>星間物質 → 星間雲 → <b>分子雲</b> から恒星が生まれる</li>
+        <li>原始星 → <b>主系列星</b>(Hの核融合・今の太陽)→ <b>赤色巨星</b> → 惑星状星雲 + <b>白色矮星</b></li>
+        <li>太陽の8倍以上の星 → <b>超新星爆発</b> → 中性子星(パルサー)またはブラックホール</li>
+        <li>太陽の寿命は約100億年、現在約46億年。約50億年後に赤色巨星になる</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　以下の問いに答えなさい。</div>
+    <div class="rq">(1) H<sub>2</sub>とHeが主成分で、固体の塵などもふくむ、星と星の間の物質を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">星間物質</span></details></div>
+    <div class="rq">(2) 星間物質が集まり、濃い雲となっているガスのかたまりを何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">星間雲</span></details></div>
+    <div class="rq">(3) (2)が近くの恒星によって照らされているものを何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">散光星雲</span></details></div>
+    <div class="rq">(4) 近くの恒星の手前で光をさえぎり、黒く見える星間雲を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">暗黒星雲</span></details></div>
+    <div class="rq">(5) 恒星の誕生から終末までをまとめた次の文の A〜E と ㋐〜㋒ に入る語を【語群】から選べ。
+    <div class="gogun">【語群】核融合　原始星　ヘリウム　赤色巨星　膨張　収縮　上がる　下がる　主系列星　増やし　減らし</div>
+    <div class="passage">星間雲の中に、まわりに比べて密度の高いところがある。<br>
+    ① 自分の重力によって収縮を始め、重力による位置エネルギーを放出して内部温度が上昇し、( A )がつくられる。<br>
+    ↓<br>
+    ② 中心部分で約1000万Kをこえると( B )反応が起こり、HからHeが生じる。恒星の収縮はおさまり、安定な天体( C )になる。<br>
+    ↓<br>
+    ③ 水素の核融合反応により中心に( D )がたまる。中心の水素がなくなると中心核は収縮して高温になり、それに接するHが核融合反応を起こして、その熱が外側のHを膨張させる。恒星は光度を( ㋐ )ながら( ㋑ )する。表面積が広くなるため、表面温度は( ㋒ )。このように変化した恒星を( E )という。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A 原始星　B 核融合　C 主系列星　D ヘリウム　E 赤色巨星<br>㋐ 増やし　㋑ 膨張　㋒ 下がる<span class="k">表面温度は下がりますが、星が大きくなって表面積がとても広くなるので、全体の明るさ(光度)は増えます。</span></span></details></div>
+    <div class="rq">(6) 次の文の空欄に入る語を答えよ。
+    <div class="passage">・質量が太陽の8%以下の星は、Hの核融合反応が起こらず、温度が下がって褐色矮星となる。<br>
+    ・質量が太陽の8倍未満の星は、中心核でH→Heの( ア )を続け、安定した状態となる。これを( イ )という。<br>
+    ・約50億年後、中心核のHがHeになる核融合反応が止まると、中心核のHeが重力で収縮して熱を出す。Heのまわりを囲む( ウ )が核融合反応を起こし、球形の薄い層( エ )をつくる。( エ )の熱がその外側のHガスを膨張させる。膨張すると表面積が広くなり、温度の低い赤い巨星になる。これを( オ )という。<br>
+    ・8倍未満の星では、中心核のHeが収縮して約1億Kをこえると核融合し、中心核には( カ )と( キ )が生じる。やがて外側のガスを引きとめておくことができずに放出し、中心には核融合を終えた中心核が残って余熱を出す。これを( ク )といい、恒星の最後のすがたとなる。<br>
+    ・質量が太陽の8倍以上の重い星は、CとOもさらに核融合し、FeやNiがつくられる。FeやNiは核融合してもエネルギーを出さない。中心は自分の重力でつぶれ、約40億Kになると鉄の原子核はヘリウムと中性子に分解する。このとき、ばく大なエネルギーを吸収して中心部がつぶれ、その反動で星が爆発する。これを( ケ )という。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 核融合反応　イ 主系列星　ウ 水素(H)　エ 水素燃焼殻　オ 赤色巨星　カ・キ 炭素・酸素　ク 白色矮星　ケ 超新星爆発</span></details></div>
+    <div class="rq">(7) 超新星爆発の後について、A〜Cを答えよ。<br>① 星の質量が太陽の約8〜30倍のとき:電子が陽子に入りこみ( A )ができる。( A )は高速で回転するため、X線や光、電波を規則的に出す( B )となる。<br>② 星の質量が太陽の約30倍以上のとき:中性子星がさらに収縮し、( C )となる。<br><details class="ans"><summary>答えを見る</summary><span class="a">A 中性子星　B パルサー　C ブラックホール</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>恒星が生まれる、温度が低く密度の特に高いガスの雲を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:散光星雲</button>
+        <button class="q4-c" data-v="b">イ:惑星状星雲</button>
+        <button class="q4-c" data-v="c">ウ:分子雲</button>
+        <button class="q4-c" data-v="d">エ:球状星団</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>原始星は、中心で水素の核融合が起こって輝いている。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 原始星は、重力で収縮するときのエネルギーで輝いています。核融合が始まると主系列星になります。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問3</span>太陽はこれから約50億年後、どの段階になると考えられているか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:原始星</button>
+        <button class="q4-c" data-v="b">イ:赤色巨星</button>
+        <button class="q4-c" data-v="c">ウ:中性子星</button>
+        <button class="q4-c" data-v="d">エ:ブラックホール</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>太陽の8倍以上の重い星は、一生の最後に超新星爆発を起こす。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問5</span>太陽くらいの星が一生の最後に残す、小さくて白く輝く星はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:白色矮星</button>
+        <button class="q4-c" data-v="b">イ:褐色矮星</button>
+        <button class="q4-c" data-v="c">ウ:赤色巨星</button>
+        <button class="q4-c" data-v="d">エ:パルサー</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-gk3-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('gk3-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 4 HR図 ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">4</span>HR図(ヘルツシュプルング・ラッセル図)</div>
+
+  <div class="stage challenge" data-ch-id="gk3-u4" data-target="#gk3-u4-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="gk3-u4-readbox">
+      <p>横軸に恒星の<span class="kw-blank" data-a="スペクトル型">スペクトル型</span>(表面温度)、縦軸に<span class="kw-blank" data-a="絶対等級">絶対等級</span>(本当の明るさ)をとって、たくさんの恒星を点で表した図を<span class="kw-blank" data-a="HR図">HR図</span>(ヘルツシュプルング・ラッセル図)といいます。左ほど高温、上ほど明るい星です。</p>
+      <ul class="term-list">
+        <li><span class="t">主系列星</span>左上から右下へななめにのびる帯に並ぶ星。恒星の約9割がここにあります。</li>
+        <li><span class="t">赤色巨星</span>右上にある星。温度は低いのに、とても大きいので明るい星です。</li>
+        <li><span class="t">白色矮星</span>左下にある星。温度は高いのに、とても小さいので暗い星です。</li>
+      </ul>
+      <p>主系列星では、質量の重い星ほど左上(高温で明るい)にあります。主系列星でいる期間(寿命)は「質量の2〜3乗に反比例する」と考えられています。太陽の主系列星の寿命は約100億年です。太陽より質量が大きい恒星は寿命が<span class="kw-blank" data-a="短く">短く</span>、太陽より質量が小さい恒星は寿命が<span class="kw-blank" data-a="長い">長い</span>と考えられています。</p>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>HR図:横軸 = スペクトル型(表面温度)、縦軸 = 絶対等級</li>
+        <li><b>主系列星</b>は左上〜右下の帯、<b>赤色巨星</b>は右上、<b>白色矮星</b>は左下</li>
+        <li>重い星ほど主系列の左上にあり、寿命が<b>短い</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <h4>▶ 動かしてみよう!HR図の上の「星の一生」</h4>
+  <p style="font-size:14.5px;">「次へ ▶」を押すと、星が生まれてから一生を終えるまで、HR図の上をどう動くかがわかります。上のボタンで「太陽くらいの星」と「重い星」を切りかえて比べてみましょう。</p>
+<div class="hr-app" id="hr-app">
+  <div class="hr-top">
+    <div class="hr-mass">
+      <button type="button" class="hr-mass-btn active" data-mass="sun">☀️ 太陽くらいの星</button>
+      <button type="button" class="hr-mass-btn" data-mass="big">💥 太陽の8倍以上の重い星</button>
+    </div>
+  </div>
+  <div class="hr-wrap">
+    <svg id="hr-svg" viewBox="0 0 640 470" role="img" aria-label="HR図(ヘルツシュプルング・ラッセル図)">
+      <defs>
+        <linearGradient id="hr-tg" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#9BB0FF"/><stop offset="0.17" stop-color="#AABFFF"/>
+          <stop offset="0.33" stop-color="#CAD7FF"/><stop offset="0.5" stop-color="#F8F7FF"/>
+          <stop offset="0.67" stop-color="#FFF4D6"/><stop offset="0.83" stop-color="#FFD2A1"/>
+          <stop offset="1" stop-color="#FFA060"/>
+        </linearGradient>
+        <radialGradient id="hr-glow"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect x="70" y="20" width="540" height="390" rx="8" fill="#0F1530"/>
+      <rect x="70" y="412" width="540" height="10" fill="url(#hr-tg)"/>
+      <g id="hr-grid" stroke="#2A335A" stroke-width="1"></g>
+      <!-- 領域 -->
+      <path id="hr-ms" class="hr-region" data-region="ms" d="M88,72 C190,135 320,212 415,230 C495,246 545,300 595,338 L588,374 C530,335 480,280 415,258 C320,240 180,170 78,100 Z" fill="#4FC3F7" fill-opacity="0.22" stroke="#4FC3F7" stroke-opacity="0.6"/>
+      <ellipse class="hr-region" data-region="rg" cx="525" cy="165" rx="85" ry="38" fill="#FF8A65" fill-opacity="0.22" stroke="#FF8A65" stroke-opacity="0.7"/>
+      <ellipse class="hr-region" data-region="sg" cx="400" cy="52" rx="200" ry="20" fill="#FFB74D" fill-opacity="0.18" stroke="#FFB74D" stroke-opacity="0.6"/>
+      <ellipse class="hr-region" data-region="wd" cx="235" cy="350" rx="95" ry="26" fill="#E0E0E0" fill-opacity="0.2" stroke="#E0E0E0" stroke-opacity="0.7"/>
+      <text x="250" y="215" class="hr-rlabel" fill="#81D4FA" transform="rotate(28 250 215)">主系列星</text>
+      <text x="525" y="150" class="hr-rlabel" fill="#FFAB91" text-anchor="middle">赤色巨星</text>
+      <text x="400" y="57" class="hr-rlabel" fill="#FFCC80" text-anchor="middle">超巨星</text>
+      <text x="215" y="380" class="hr-rlabel" fill="#EEEEEE" text-anchor="middle">白色矮星</text>
+      <!-- 太陽(現在) -->
+      <circle cx="407" cy="244" r="5" fill="#FFF176" stroke="#fff"/>
+      <text x="420" y="270" fill="#FFF59D" font-size="12">現在の太陽</text>
+      <path id="hr-trail" fill="none" stroke="#FFEB3B" stroke-width="2.5" stroke-dasharray="6 4" d=""/>
+      <circle id="hr-flash" cx="0" cy="0" r="0" fill="url(#hr-glow)" opacity="0"/>
+      <circle id="hr-star" cx="0" cy="0" r="9" fill="#FFF" stroke="#fff" stroke-width="2"/>
+      <!-- 軸 -->
+      <g id="hr-axis" font-size="13" fill="#37474F"></g>
+      <text x="340" y="462" text-anchor="middle" font-size="13" fill="#37474F">スペクトル型(表面温度)　高い ← → 低い</text>
+      <text x="22" y="215" text-anchor="middle" font-size="13" fill="#37474F" transform="rotate(-90 22 215)">絶対等級(本当の明るさ)　暗い ← → 明るい</text>
+    </svg>
+  </div>
+  <div class="hr-panel">
+    <div class="hr-step-no" id="hr-step-no"></div>
+    <div class="hr-stage" id="hr-stage"></div>
+    <div class="hr-text" id="hr-text"></div>
+    <div class="hr-core" id="hr-core"></div>
+  </div>
+  <div class="hr-ctrl">
+    <button type="button" id="hr-prev">◀ 前へ</button>
+    <button type="button" id="hr-play">▶ 自動で進む</button>
+    <button type="button" id="hr-next" class="primary">次へ ▶</button>
+    <button type="button" id="hr-reset">↺ 最初から</button>
+  </div>
+  <div class="hr-hint">💡 グラフの色のついた場所(主系列星・赤色巨星など)をタップすると説明が出ます。</div>
+</div>
+<script>
+(function(){
+  var X=function(t){return 95+t*80;};            // スペクトル型 O=0 … M=6
+  var Y=function(m){return 30+(m+9)*15.5;};      // 絶対等級 -9(上) … +15(下)
+  var svg=document.getElementById('hr-svg');
+  var grid=document.getElementById('hr-grid'), axis=document.getElementById('hr-axis');
+  var types=['O','B','A','F','G','K','M'], temps=['30000K','20000K','10000K','7000K','6000K','4500K','3000K'];
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
+  types.forEach(function(t,i){
+    el('line',{x1:X(i),x2:X(i),y1:20,y2:410},grid);
+    var tx=el('text',{x:X(i),y:438,'text-anchor':'middle','font-weight':'bold'},axis);tx.textContent=t;
+    var tt=el('text',{x:X(i),y:451,'text-anchor':'middle','font-size':'10',fill:'#78909C'},axis);tt.textContent=temps[i];
+  });
+  [-5,0,5,10,15].forEach(function(m){
+    el('line',{x1:70,x2:610,y1:Y(m),y2:Y(m)},grid);
+    var tx=el('text',{x:62,y:Y(m)+4,'text-anchor':'end'},axis);tx.textContent=(m>0?'+':'')+m;
+  });
+  var C={blue:'#9BB0FF',white:'#F8F7FF',yellow:'#FFF176',orange:'#FFB74D',red:'#FF7043',dim:'#8D6E63',gray:'#BDBDBD'};
+  var TRACKS={
+    sun:[
+      {t:6.3,m:13.5,r:7,c:C.dim,stage:'① 星間雲(分子雲)',text:'水素とヘリウムのガスと塵(星間物質)が集まった、冷たくて暗い雲です。密度の高いところが、自分の重力で収縮を始めます。',core:'まだほとんど光っていない(グラフの右下のすみ)'},
+      {t:6.2,m:1,r:11,c:C.red,stage:'② 原始星',text:'収縮によって温度が上がり、赤外線で輝く「原始星」になります。まだ核融合は起きていません。重力による収縮のエネルギーで光っています。',core:'中心:核融合なし(重力の収縮で熱くなる)'},
+      {t:3.9,m:4.8,r:9,c:C.yellow,stage:'③ 主系列星(今の太陽)',via:[{t:5.6,m:3.5}],text:'中心の温度が約1000万Kをこえると、水素がヘリウムになる核融合反応が始まり、安定して輝きます。太陽はこの段階で、約100億年続きます(現在は誕生から約46億年)。',core:'中心:水素(H) → ヘリウム(He)の核融合'},
+      {t:5.6,m:-0.5,r:16,c:C.red,stage:'④ 赤色巨星',via:[{t:4.4,m:3.5},{t:5.3,m:1.5}],text:'約50億年後、中心の水素がなくなるとヘリウムの中心核が縮み、そのまわりの「水素燃焼殻」で核融合が進みます。外側が大きく膨張し(太陽の約200倍)、表面温度が下がって赤く見えます。水星と金星は飲み込まれます。',core:'中心:ヘリウムの核(やがてHe → 炭素・酸素)/外側:水素燃焼殻'},
+      {t:2.3,m:11.5,r:6,c:C.white,stage:'⑤ 惑星状星雲 → 白色矮星',via:[{t:4.2,m:-2.5},{t:1.2,m:-1.5},{t:1.0,m:5}],text:'外側のガスを宇宙に放出して「惑星状星雲」となり、中心には炭素と酸素の核が残ります。核融合を終え、余熱で白く輝く小さな星「白色矮星」となり、やがて冷えていきます。',core:'中心:炭素(C)・酸素(O)の核(核融合は終わり)'}
+    ],
+    big:[
+      {t:6.3,m:13.5,r:7,c:C.dim,stage:'① 星間雲(分子雲)',text:'星間物質が多く集まった、冷たくて暗い雲。重い星もここから生まれます。',core:'まだほとんど光っていない(グラフの右下のすみ)'},
+      {t:6.2,m:-2,r:12,c:C.red,stage:'② 原始星',text:'たくさんのガスが集まり、重力で収縮して熱くなった原始星です。',core:'中心:核融合なし'},
+      {t:0.8,m:-4.5,r:12,c:C.blue,stage:'③ 主系列星(青白い星)',via:[{t:3.5,m:-3.5}],text:'重い星は、主系列星の中でも左上(高温で明るい、青白い星)にきます。燃料を激しく使うので寿命は短く、数千万年ほどです。',core:'中心:水素(H) → ヘリウム(He)の核融合'},
+      {t:6.1,m:-7.5,r:20,c:C.red,stage:'④ 赤色超巨星',via:[{t:3.2,m:-6.5}],text:'巨大にふくらんだ赤い星。中心では、炭素・酸素からさらに重い元素がつくられ、最後は鉄やニッケルができます。オリオン座のベテルギウスはこの段階です。',core:'中心:He → C・O → … → 鉄(Fe)・ニッケル(Ni)'},
+      {t:6.1,m:-7.5,r:26,c:'#FFFFFF',flash:true,stage:'⑤ 超新星爆発',text:'鉄は核融合してもエネルギーを出しません。中心がつぶれ、その反動で星全体が大爆発します。これが超新星爆発です。爆発で重い元素が宇宙にまき散らされ、次の星や惑星の材料になります。',core:'中心がつぶれて大爆発'},
+      {t:0.2,m:14.6,r:4,c:C.gray,jump:true,stage:'⑥ 中性子星 または ブラックホール',text:'爆発の後に残った中心部は、太陽の約30倍以下の星では「中性子星」(高速で回転して電波などを規則的に出すとパルサー)に、それより重い星では、光さえ出られない「ブラックホール」になります。どちらも、とても小さく暗いので、グラフの左下のすみに示しています(実際はもっと暗く、グラフの外です)。',core:'中性子星(パルサー)/ブラックホール'}
+    ]
+  };
+  var REG={ms:['主系列星','グラフの左上から右下へななめにのびる帯。中心で水素の核融合が起きている星で、恒星の約9割はここにいます。左上ほど重く、高温で明るく、寿命が短い星です。'],
+           rg:['赤色巨星','右上(表面温度が低いのに明るい)の領域。表面温度は低いが、とても大きいので明るい星です。'],
+           sg:['超巨星','いちばん上の領域。太陽の数百〜千倍以上の大きさの、きわめて明るい星です。'],
+           wd:['白色矮星','左下(表面温度が高いのに暗い)の領域。地球くらいの大きさしかない、小さくて重い星です。']};
+  var mass='sun', step=0, timer=null, anim=null, trail=[];
+  var star=document.getElementById('hr-star'), flash=document.getElementById('hr-flash'), trailEl=document.getElementById('hr-trail');
+  function setStar(x,y,r,c){star.setAttribute('cx',x);star.setAttribute('cy',y);star.setAttribute('r',r);star.setAttribute('fill',c);}
+  function drawTrail(){trailEl.setAttribute('d',trail.map(function(p,i){return (i===0||p[2]?'M':'L')+p[0]+','+p[1];}).join(' '));}
+  function info(s,i,n){
+    document.getElementById('hr-step-no').textContent='ステップ '+(i+1)+' / '+n;
+    document.getElementById('hr-stage').textContent=s.stage;
+    document.getElementById('hr-text').textContent=s.text;
+    document.getElementById('hr-core').textContent='🔬 '+s.core;
+  }
+  function rebuild(upTo){
+    var tr=TRACKS[mass]; trail=[];
+    for(var i=0;i<=upTo;i++){var s=tr[i];(s.via||[]).forEach(function(v){trail.push([X(v.t),Y(v.m)]);});trail.push([X(s.t),Y(s.m),s.jump]);}
+    drawTrail();
+  }
+  function go(i,animate){
+    var tr=TRACKS[mass]; if(i<0||i>=tr.length) return;
+    if(anim) cancelAnimationFrame(anim);
+    flash.setAttribute('opacity',0);
+    var s=tr[i];
+    info(s,i,tr.length);
+    step=i;
+    if(!animate||i===0||s.jump){ rebuild(i); setStar(X(s.t),Y(s.m),s.r,s.c); return; }
+    rebuild(i-1);
+    var prev=tr[i-1], pts=[[X(prev.t),Y(prev.m)]];
+    (s.via||[]).forEach(function(v){pts.push([X(v.t),Y(v.m)]);}); pts.push([X(s.t),Y(s.m)]);
+    var segs=[],tot=0; for(var k=1;k<pts.length;k++){var d=Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]);segs.push(d);tot+=d;}
+    var dur=Math.min(2600,Math.max(900,tot*3)), t0=null, base=trail.slice();
+    function frame(ts){
+      if(!t0)t0=ts; var f=Math.min(1,(ts-t0)/dur), dist=f*tot, acc=0, k=0;
+      while(k<segs.length-1&&acc+segs[k]<dist){acc+=segs[k];k++;}
+      var g=segs[k]?(dist-acc)/segs[k]:1, x=pts[k][0]+(pts[k+1][0]-pts[k][0])*g, y=pts[k][1]+(pts[k+1][1]-pts[k][1])*g;
+      trail=base.concat(pts.slice(1,k+1)).concat([[x,y]]); drawTrail();
+      setStar(x,y,prev.r+(s.r-prev.r)*f,f<0.5?prev.c:s.c);
+      if(s.flash){flash.setAttribute('cx',x);flash.setAttribute('cy',y);flash.setAttribute('r',20+f*80);flash.setAttribute('opacity',1-f*0.6);}
+      if(f<1) anim=requestAnimationFrame(frame); else { step=i; rebuild(i); }
+    }
+    if(s.flash){ // その場で爆発
+      var t1=null; info(s,i,tr.length);
+      (function boom(ts){ if(!t1)t1=ts; var f=Math.min(1,(ts-t1)/1400);
+        flash.setAttribute('cx',X(s.t));flash.setAttribute('cy',Y(s.m));flash.setAttribute('r',10+f*120);flash.setAttribute('opacity',1-f);
+        setStar(X(s.t),Y(s.m),s.r*(1-f*0.5),'#FFFFFF'); if(f<1) anim=requestAnimationFrame(boom); else {step=i; rebuild(i);} })(performance.now());
+      return;
+    }
+    anim=requestAnimationFrame(frame);
+  }
+  function stop(){ if(timer){clearInterval(timer);timer=null;document.getElementById('hr-play').textContent='▶ 自動で進む';} }
+  document.getElementById('hr-next').onclick=function(){stop();go(step+1,true);};
+  document.getElementById('hr-prev').onclick=function(){stop();go(step-1,false);};
+  document.getElementById('hr-reset').onclick=function(){stop();go(0,false);};
+  document.getElementById('hr-play').onclick=function(){
+    if(timer){stop();return;}
+    if(step>=TRACKS[mass].length-1) go(0,false);
+    this.textContent='⏸ 止める';
+    timer=setInterval(function(){ if(step>=TRACKS[mass].length-1){stop();return;} go(step+1,true); },3200);
+  };
+  Array.prototype.forEach.call(document.querySelectorAll('.hr-mass-btn'),function(b){
+    b.onclick=function(){stop();mass=b.dataset.mass;Array.prototype.forEach.call(document.querySelectorAll('.hr-mass-btn'),function(x){x.classList.toggle('active',x===b);});go(0,false);};
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.hr-region'),function(r){
+    r.addEventListener('click',function(){var d=REG[r.dataset.region];stop();
+      document.getElementById('hr-step-no').textContent='📍 領域の説明';
+      document.getElementById('hr-stage').textContent=d[0];document.getElementById('hr-text').textContent=d[1];document.getElementById('hr-core').textContent='「次へ ▶」で星の一生の続きにもどれます。';});
+  });
+  go(0,false);
+})();
+</script>
+
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　次の恒星は、白色矮星・主系列星・赤色巨星のいずれか。</div>
+    <div class="rq">(1) スペクトル型はB型で、絶対等級+10等の恒星<br><details class="ans"><summary>答えを見る</summary><span class="a">白色矮星(高温なのに暗い → 左下)</span></details></div>
+    <div class="rq">(2) スペクトル型はM型で、絶対等級−5等の恒星<br><details class="ans"><summary>答えを見る</summary><span class="a">赤色巨星(低温なのに明るい → 右上)</span></details></div>
+    <div class="rq">(3) スペクトル型はG型で、絶対等級+5等の恒星<br><details class="ans"><summary>答えを見る</summary><span class="a">主系列星(太陽と同じくらい)</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習5　まとめ ― ア〜サに入る語を答えなさい。</div>
+    <div class="passage">恒星間にある星間ガスや星間塵(じん)を( ア )という。アの濃い部分は星間雲(星雲)とよばれ、近くの恒星に照らされて明るく見えると( イ )星雲、背後の光をさえぎって暗く見えると( ウ )星雲となる。<br>
+    星間雲の中で、密度の特に濃い領域を( エ )という。エの中心部が自身の重力で収縮して密度が増大すると、( オ )が形成される。オは収縮にともなって温度が上昇するが、まだそれほど高温ではないので、可視光線では見えず( カ )線で観測される。オの中心部の温度が約1000万Kをこえると水素の( キ )反応が始まり、安定した( ク )として可視光線でも観測できるようになる。太陽はこのように誕生し、現在はクの期間にある。<br>
+    水素の核融合が進むとヘリウムが中心にたまり、水素の核融合反応はその外側で起こるようになって太陽は膨張していく。このとき、表面温度は下がるが表面積が大きくなるので光度は増し、( ケ )へと進化していく。ヘリウム中心核の温度が約1億Kをこえると、ヘリウムの核融合反応で炭素・酸素ができる。<br>
+    ケ内部のヘリウムが燃えつきるころになると、外層の大気を放出する。中心に残った部分は収縮して表面温度が高くなり、炭素や酸素を多くふくむ( コ )となる。放出されたガスは( サ )星雲として観測される。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 星間物質　イ 散光　ウ 暗黒　エ 分子雲　オ 原始星　カ 赤外　キ 核融合　ク 主系列星　ケ 赤色巨星　コ 白色矮星　サ 惑星状</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問1</span>HR図の縦軸にとるものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:見かけの等級</button>
+        <button class="q4-c" data-v="b">イ:地球からの距離</button>
+        <button class="q4-c" data-v="c">ウ:質量</button>
+        <button class="q4-c" data-v="d">エ:絶対等級</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。本当の明るさ(絶対等級)をとります。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問2</span>HR図の右上(低温なのに明るい)にある星はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:白色矮星</button>
+        <button class="q4-c" data-v="b">イ:赤色巨星</button>
+        <button class="q4-c" data-v="c">ウ:主系列星</button>
+        <button class="q4-c" data-v="d">エ:原始星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>主系列星の中で、左上にある星ほど質量が大きく、寿命が短い。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>白色矮星は、表面温度が低いので暗い。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 白色矮星は表面温度は<b>高い</b>が、とても<b>小さい</b>ので暗い星です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-gk3-u4" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('gk3-u4')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(センター試験・大学入試)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">【実戦問題1】は選択肢をタップすると、すぐに正解と解説が出ます。【実戦問題2】は「答えを見る」で確認しましょう。</p>
+
+  <h4>【実戦問題1】</h4>
+  <p style="font-size:14.5px;"><b>1.</b> 次の文章を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">図1は太陽の一生を表した模式図である。現在の太陽が光り輝いているのは、<u>(a)中心部の核融合反応</u>によるものである。核融合反応は、<u>(b)太陽の誕生初期</u>には起きておらず、原始太陽の内部が重力によって A し、温度が B することで始まった。現在の太陽で起きている核融合反応は約50億〜60億年後には変化し、太陽は C の段階に進むとみられている。さらに時間が経ち、外側のガスを穏やかに放出し、核融合反応が停止すると太陽は終末を迎えることになる。</div>
+  <div class="fig-real"><img src="img/t3_j1_1b.png" alt="図1 太陽の一生" style="max-height:300px;"></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>下線部(a)について、現在の太陽で起きている核融合反応の説明として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 酸素の原子核4個から、二酸化炭素の原子核1個が生じる反応である。</button>
+        <button class="q4-c" data-v="b">② ヘリウムの原子核4個から、炭素の原子核1個が生じる反応である。</button>
+        <button class="q4-c" data-v="c">③ 炭素の原子核4個から、酸素の原子核1個が生じる反応である。</button>
+        <button class="q4-c" data-v="d">④ 水素の原子核4個から、ヘリウムの原子核1個が生じる反応である。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>下線部(b)について、太陽が誕生したのは何年前か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 1億年前</button>
+        <button class="q4-c" data-v="b">② 5億年前</button>
+        <button class="q4-c" data-v="c">③ 46億年前</button>
+        <button class="q4-c" data-v="d">④ 138億年前</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。138億年前は宇宙の誕生です。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>文中の A と B に入る語句の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① A 収縮　B 上昇</button>
+        <button class="q4-c" data-v="b">② A 収縮　B 低下</button>
+        <button class="q4-c" data-v="c">③ A 膨張　B 上昇</button>
+        <button class="q4-c" data-v="d">④ A 膨張　B 低下</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。重力で縮んで(収縮)、温度が上がります(上昇)。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>文中の C に入る語句として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 白色矮星</button>
+        <button class="q4-c" data-v="b">② 赤色巨星(巨星)</button>
+        <button class="q4-c" data-v="c">③ 主系列星</button>
+        <button class="q4-c" data-v="d">④ 原始星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> 太陽と太陽の進化に関して以下の問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">南米チリの標高5000mの高地には、日本を含む21の国と地域が運用するアルマ望遠鏡(電波望遠鏡)がある。アルマ望遠鏡は星や惑星の材料となる塵やガス、生命の材料になるかもしれない物質が放つかすかな電波を観測している。図1はアルマ望遠鏡がとらえた、おうし座HL星と周囲の塵の円盤である。<br>太陽系も形成当時はこのような姿であったと想像される。中心部では星間物質が自らの重力で集まり原始星が形成され、周囲の塵の円盤では惑星などの天体が形成されたと考えられている。</div>
+  <div class="fig-real"><img src="img/t3_j1_2.png" alt="図1 おうし座HL星と周囲の塵の円盤" style="max-height:200px;"><div class="caption">図1 おうし座HL星と周囲の塵の円盤(国立天文台のwebサイトより)</div></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(1)</span>星間物質が周囲より多く集まり原始星を形成する部分の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 星間雲</button>
+        <button class="q4-c" data-v="b">② 球状星団</button>
+        <button class="q4-c" data-v="c">③ 惑星状星雲</button>
+        <button class="q4-c" data-v="d">④ オールトの雲</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">2-(2)</span>太陽は核融合反応によりエネルギーを放出している主系列星である。太陽の中心部の温度として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 4200K</button>
+        <button class="q4-c" data-v="b">② 6000K</button>
+        <button class="q4-c" data-v="c">③ 100万K</button>
+        <button class="q4-c" data-v="d">④ 1500万K</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。第2講で学んだ約1600万Kに近いものを選びます。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2-(3)</span>太陽は膨張し、やがて赤色巨星となる。このとき太陽は、現在の惑星軌道を基準にすると、どこまで大きくなるか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 水星軌道付近</button>
+        <button class="q4-c" data-v="b">② 金星と地球軌道の間</button>
+        <button class="q4-c" data-v="c">③ 火星と木星軌道の間</button>
+        <button class="q4-c" data-v="d">④ 海王星軌道付近</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。水星と金星は飲み込まれ、地球にはかろうじて届かないと考えられています。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2-(4)</span>太陽は赤色巨星をへて白色矮星となる。このとき内部に水素、ヘリウムと共に多く存在する元素として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ナトリウム、カルシウム</button>
+        <button class="q4-c" data-v="b">② 炭素、酸素</button>
+        <button class="q4-c" data-v="c">③ 鉄、ニッケル</button>
+        <button class="q4-c" data-v="d">④ ケイ素、酸素</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。鉄やニッケルができるのは、太陽の8倍以上の重い星です。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 太陽の進化に関する以下の問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">夜空を彩る星座の中で有名なオリオン座は、いくつかの恒星(自ら光を放つ星)で形づくられている。図1はオリオン座の図である。ベテルギウスは夜空で赤く輝き、赤色巨星(巨星)に分類される。恒星はいつまでも輝き続けるのではなく、様々な進化の過程を持っている。<br>私たちに身近な太陽も進化の途中にあり、核融合反応が起きることで、大量のエネルギーを放出している。その進化の過程は図2の順序で進んでいくと考えられている。</div>
+  <div class="fig-real"><img src="img/t3_j1_3b.png" alt="図1 オリオン座" style="max-height:240px;"><div class="caption">図1 オリオン座</div></div>
+  <div class="fig-real"><div style="font-size:14px;background:#fff;border:1px solid #ccc;border-radius:6px;padding:8px;display:inline-block;">星間物質 → 原始星 → 主系列星 → 赤色巨星 → 惑星状星雲+白色矮星</div><div class="caption">図2 太陽の進化</div></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">3-(1)</span>現在の太陽は図2のどの段階か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 原始星</button>
+        <button class="q4-c" data-v="b">② 主系列星</button>
+        <button class="q4-c" data-v="c">③ 赤色巨星</button>
+        <button class="q4-c" data-v="d">④ 惑星状星雲+白色矮星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(2)</span>赤色巨星は主系列星が膨張して形成される。この特徴として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 主系列星の時より平均密度は大きく、表面温度は高い。</button>
+        <button class="q4-c" data-v="b">② 主系列星の時より平均密度は小さく、表面温度は高い。</button>
+        <button class="q4-c" data-v="c">③ 主系列星の時より平均密度は大きく、表面温度は低い。</button>
+        <button class="q4-c" data-v="d">④ 主系列星の時より平均密度は小さく、表面温度は低い。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。大きくふくらむので密度は小さくなり、表面温度は下がります。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">3-(3)</span>図2に示した惑星状星雲と白色矮星について述べた文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 惑星状星雲のガスが再び同じ中心部に収縮して、新しい惑星ができる。</button>
+        <button class="q4-c" data-v="b">② 惑星状星雲は、赤色巨星が放出したガスで構成されている。</button>
+        <button class="q4-c" data-v="c">③ 白色矮星の直径は、その星が主系列星の時の直径より大きい。</button>
+        <button class="q4-c" data-v="d">④ 白色矮星の表面温度は、赤色巨星の表面温度と比較して低温である。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(4)</span>今後の太陽の核融合反応の継続時間と、核融合反応が終わったときに中心核を構成する主な元素の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 約6億年・ヘリウム</button>
+        <button class="q4-c" data-v="b">② 約60億年・ヘリウム</button>
+        <button class="q4-c" data-v="c">③ 約6億年・炭素と酸素</button>
+        <button class="q4-c" data-v="d">④ 約60億年・炭素と酸素</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+
+  <h4 style="margin-top:26px;">【実戦問題2】</h4>
+  <div class="renshu">
+    <div class="renshu-title">1. 次の文章を読み、各問いに答えよ。</div>
+    <div class="passage">太陽は、原始太陽系星雲の中心にガスが集まり、やがてその重力エネルギーを熱に変換して輝き始めた。その後、中心部の温度が十分に高くなると、水素を( ア )に変換する核融合が始まる。この反応が続いている限り太陽は( イ )として輝き続ける。やがて中心部の( ア )の核が大きくなると、<u>重力のバランスが崩れ太陽は( ウ )へと進化する</u>。やがて太陽はガスをゆっくりと放出し、惑星状星雲を形成し、中心部に( エ )を残し、その一生を終える。</div>
+    <div class="rq">(1) 空欄( ア )〜( エ )に入る語を選べ。<br>① 白色矮星　② 中性子星　③ 赤色巨星　④ 主系列星　⑤ 炭素　⑥ ヘリウム<br><details class="ans"><summary>答えを見る</summary><span class="a">ア ⑥　イ ④　ウ ③　エ ①</span></details></div>
+    <div class="rq">(2) 下線部の状態のとき、太陽は現在の何倍程度の大きさになるか。<br>① 20倍　② 200倍　③ 2000倍　④ 20000倍<br><details class="ans"><summary>答えを見る</summary><span class="a">②</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">2. 以下の各問いに答えよ。<span class="src">奈良教育大</span></div>
+    <div class="passage">恒星と恒星の間、星間空間はまったくの真空ではなく、( ア )や( イ )からなる星間物質が不均一に存在している。周囲よりも密に分布する部分は( ウ )と呼ばれ、そのなかで、H<sub>2</sub>やCOあるいはもっと複雑な分子が密に分布する部分を分子雲と呼ぶ。<u>分子雲のなかに散在する周囲よりも密な部分は自らの重力で収縮し始め</u>、やがて( エ )となる。</div>
+    <div class="rq">(1) 空欄( ア )〜( エ )に入る適切な語句を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア・イ 星間ガス・星間塵　ウ 星間雲　エ 原始星</span></details></div>
+    <div class="rq">(2) 下線部に関連して、次の文の( オ )・( カ )にあてはまるものを選べ。<br>星間ガスが恒星の光を受けて輝くと( オ )として観測される。また、星間塵が( オ )の光を遮ると、( カ )として観測される。<br>① 惑星状星雲　② 暗黒星雲　③ 散光星雲　④ 原始太陽系星雲<br><details class="ans"><summary>答えを見る</summary><span class="a">オ ③　カ ②</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">3. 次の文章を読み、各問いに答えよ。</div>
+    <div class="passage">銀河系の構造を最初に求めたのは英国の天文学者ハーシェルである。当時は恒星の距離を求めることができなかったので、彼は、<u>恒星の本当の明るさは等しく、暗い恒星ほど遠くにあると仮定して、空の各方向に見える恒星の数と明るさを観測した</u>。この結果より銀河系の中心近くに太陽系が位置していると考えた。</div>
+    <div class="rq">(1) 下線部について、ハーシェルが恒星の明るさを観測したときの等級の概念に近いのはどれか。<br>① 見かけの等級という地球から恒星を見たときの明るさ<br>② 見かけの等級という恒星から太陽を見たときの明るさ<br>③ 見かけの等級という太陽から恒星を見たときの明るさ<br>④ 見かけの等級という恒星から地球を見たときの明るさ<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+    <div class="rq">(2) 恒星の明るさは、1等級異なるとおよそ何倍異なるか。<br>① 1.5倍　② 2.5倍　③ 3.5倍　④ 4.5倍<br><details class="ans"><summary>答えを見る</summary><span class="a">②</span></details></div>
+    <div class="rq">(3) 恒星の見かけの等級が5等級小さくなると、恒星の見かけの明るさはどのように変化するか。<br>① 5.0倍になる　② 1/5倍になる　③ 1/100倍になる　④ 100倍になる<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+    <div class="rq">(4) 地球から見て最も明るい恒星(太陽をのぞく)とその星座名として正しい組合せを選べ。<br>① ポラリス・おおいぬ座　② シリウス・こぐま座　③ シリウス・おおいぬ座　④ ポラリス・こぐま座<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">太陽をのぞいて、地球から見た見かけの等級が最も明るい恒星は、おおいぬ座のシリウス(−1.5等級)です。ポラリスは北極星(こぐま座)です。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">4. 次の文章を読み、以下の問いに答えよ。<span class="src">センター改</span></div>
+    <div class="passage">さまざまな観測によって太陽を多角的に調べることができる。図1の左図は、ある日の太陽表面のスケッチであり、右図は6日後の同時刻に得たスケッチである。図1には10°おきに経線と緯線が記してある。このスケッチから低緯度では見かけの自転周期は( ア )日であり、これは高緯度の自転周期よりも( イ )ことがわかる。分光器を用いると、図2に示すような太陽光のスペクトルを観察することができ、<u>詳しく調べると、太陽に存在する元素の種類と存在量を知ることができる</u>。</div>
+    <div class="fig-real"><img src="img/t3_j2_4.png" alt="図1 太陽黒点のスケッチ 図2 太陽光のスペクトル" style="max-height:340px;"></div>
+    <div class="rq">(1) ( ア )・( イ )に入れる数値と語の組合せとして最も適当なものを選べ。<br>① 8・短い　② 8・長い　③ 14・短い　④ 14・長い　⑤ 27・短い　⑥ 27・長い<br><details class="ans"><summary>答えを見る</summary><span class="a">⑤<span class="k">低緯度の黒点Aは6日間で約80°動いているので、360°÷80°×6日 ≒ 27日。太陽はガスでできていて、赤道付近(低緯度)ほど速く自転するので、高緯度より周期は短くなります。</span></span></details></div>
+    <div class="rq">(2) 図1のスケッチで描かれた黒点Aは、緯度方向に約2°の広がりをもっている。黒点Aは地球の直径のおよそ何倍か。太陽の直径は地球の直径の約100倍とする。<br>① 1/200　② 1/20　③ 2　④ 20　⑤ 200<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">太陽の円周は 100π(地球の直径を1とする)。360° : 100π = 2° : x より、x = 100π×2÷360 ≒ 1.74 ≒ 2倍</span></span></details></div>
+    <div class="rq">(3) 下線部に関連して、図2の太陽光のスペクトルに数多くみられる暗い線を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">フラウンホーファー線(暗線)</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">5. 次の文章を読み、各問いに答えよ。<span class="src">センター</span></div>
+    <div class="passage">太陽は星間雲の中で形成された。星間雲の密度の高いところが重力で収縮して( ア )となり、中心部で水素の核融合が始まると( イ )へと進化した。太陽はこの( イ )の期間がおよそ100億年と考えられている。<br>太陽の中心部で水素が消費しつくされると、ヘリウムだけになり中心部は収縮し始める。ヘリウムの外側では水素の核融合が続き、中心部とのバランスが崩れ、現在の太陽の大きさの200倍程度の( ウ )になる。その後、中心部に酸素や炭素ができると再びバランスが崩れ、外層のガスを放出して惑星状星雲になる。太陽の質量では中心部にできた酸素や炭素の核融合を起こすことはできず、( エ )となり恒星としての終末を迎える。</div>
+    <div class="fig-real"><img src="img/t3_j2_5.png" alt="太陽の進化の道すじを表した図(A〜D)" style="max-height:320px;"></div>
+    <div class="rq">(1) 空欄( ア )〜( エ )に入れる語を選べ。<br>① 白色矮星　② 主系列星　③ 原始星　④ 赤色巨星<br><details class="ans"><summary>答えを見る</summary><span class="a">ア ③　イ ②　ウ ④　エ ①</span></details></div>
+    <div class="rq">(2) 図中の( A )〜( D )に入れる語を、(1)の①〜④から選べ。<br><details class="ans"><summary>答えを見る</summary><span class="a">A ④(赤色巨星)　B ③(原始星)　C ②(主系列星)　D ①(白色矮星)</span></details></div>
+    <div class="rq">(3) さまざまな元素の合成について述べた文として<b>誤っているもの</b>を選べ。<br>① 炭素や酸素などの重い元素は、恒星の中でつくられた。<br>② 太陽では、水素の核融合が起こっている。<br>③ 太陽では、ヘリウムはつくられるが、ケイ素はつくることはできない。<br>④ 太陽の核融合が進むと、しだいに重い元素ができて最後には鉄ができる。<br><details class="ans"><summary>答えを見る</summary><span class="a">④<span class="k">鉄までできるのは、太陽の8倍以上の重い星です。太陽は炭素・酸素までです。</span></span></details></div>
+    <div class="rq">(4) 太陽の終末について述べた文として最も適当なものを選べ。<br>① 外層のガスを放出したあと、白色矮星となる。<br>② 惑星状星雲となったあと、中性子星となる。<br>③ 惑星状星雲となったあと、ブラックホールになる。<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+  </div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第3講、おつかれさま!</h3>
+  <p>恒星の明るさ(等級)、色と表面温度、恒星の一生、HR図を学びました。HR図の「星の一生」は、何度でも動かして確かめてみましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="uchu1.html">第4講 宇宙の誕生へ ▶</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="taiyou1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第2講 太陽のすがたと活動</span>
+  </a>
+  <a href="uchu1.html" class="next">
+    <span class="label">NEXT ▶</span>
+    <span class="title">第4講 宇宙の誕生と銀河</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
