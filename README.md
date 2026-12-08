@@ -5,3 +5,4 @@
 公開ページ: https://realizefield.github.io/chigaku-kiso/
 
 - 第1講 太陽系の誕生としくみ（taiyoukei1.html）
+- 第2講 太陽のすがたと活動（taiyou1.html）

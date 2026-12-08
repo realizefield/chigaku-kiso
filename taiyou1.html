@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第2講 太陽 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+</head>
+<body data-page="taiyou1">
+
+<nav class="topnav">
+  <span class="brand">☀️ GAMBA 地学基礎 宇宙・太陽</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 宇宙の構成 / 第2講</div>
+  <h1>太陽のすがたと活動 <span class="stars">★★☆</span></h1>
+  <p class="sub">太陽はなぜ輝き続けるのか。太陽の大きさ、表面や大気のようす(黒点・プロミネンス・コロナなど)、そして太陽の活動が地球に与える影響(オーロラ・デリンジャー現象など)を学びます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<!-- ================= 1 太陽のエネルギーと大きさ ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>太陽のエネルギーと大きさ</div>
+
+  <div class="stage challenge" data-ch-id="ty2-u1" data-target="#ty2-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty2-u1-readbox">
+      <h4>▶ 太陽のエネルギーのしくみ</h4>
+      <p>太陽の中心部では、4つの水素(H)の原子核が融合して1つのヘリウム(He)の原子核になる<span class="kw-blank" data-a="核融合反応">核融合反応</span>が起こっています。このときに生まれるエネルギーが、光や熱として宇宙に放出されています。</p>
+      <div class="info-note"><span class="label">💡 核融合と核分裂のちがい</span>原子爆弾や原子力発電は、重い原子核が割れる「核分裂」でエネルギーを取り出します。太陽は、軽い原子核がくっつく「核融合」で輝いています。</div>
+      <p>太陽の中心部でつくられた光と熱のエネルギーは、とても長い時間(約100万年〜1000万年)をかけて太陽の表面に届きます。そして、太陽の表面から地球に届くまでは約<span class="kw-blank" data-a="500">500</span>秒(約8分19秒)です。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">太陽のエネルギーのもと ― 核融合反応</div>
+        <div class="fig-ph-desc">ここに、4つの水素の原子核が1つのヘリウムの原子核になるイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に水素の原子核(小さな玉)を4つ、中央に「ぶつかって1つになる」ことを表す光の爆発マーク、右にヘリウムの原子核(大きめの玉)を1つ描き、矢印でつなぐ。
+右側から外に向かって光と熱(エネルギー)が広がる波線を描く。背景に太陽の中心部をイメージしたオレンジ色を薄く入れる。
+
+【四角に入れる語句(①から順に)】
+① 水素の原子核(4個)　② 核融合　③ ヘリウムの原子核(1個)　④ エネルギー(光と熱)</pre></details>
+      </div>
+
+      <h4>▶ 太陽の大きさ</h4>
+      <p>地球から見た太陽の見かけの大きさは、月とほぼ同じです。</p>
+      <div class="scroll-x">
+      <table class="tbl">
+        <thead><tr><th>項目</th><th>太陽のデータ</th></tr></thead>
+        <tbody>
+          <tr><th>地球からの距離</th><td>約<span class="kw-blank" data-a="1億5000万">1億5000万</span>km</td></tr>
+          <tr><th>直径</th><td>地球の約<span class="kw-blank" data-a="109">109</span>倍(半径 約70万km)</td></tr>
+          <tr><th>質量</th><td>地球の約<span class="kw-blank" data-a="33万">33万</span>倍</td></tr>
+          <tr><th>平均密度</th><td><span class="kw-blank" data-a="1.4">1.4</span>g/cm³(地球は5.5g/cm³)</td></tr>
+          <tr><th>表面温度</th><td>約<span class="kw-blank" data-a="6000">6000</span>K</td></tr>
+          <tr><th>中心の温度</th><td>約<span class="kw-blank" data-a="1600万">1600万</span>K</td></tr>
+          <tr><th>構成する元素</th><td><span class="kw-blank" data-a="水素">水素</span> 約82%、<span class="kw-blank" data-a="ヘリウム">ヘリウム</span> 約18%</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>1<span class="kw-blank" data-a="天文">天文</span>単位(AU)= 地球から太陽までの距離 = 約1億5000万km</div>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-2　イラスト準備中</div>
+        <div class="fig-ph-title">太陽と地球の大きさ・距離</div>
+        <div class="fig-ph-desc">ここに、太陽と地球の大きさくらべと「1天文単位」を示すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に大きな太陽(画面からはみ出すくらい)、右に小さな地球を描く(直径の比 約109:1 がわかるように)。
+太陽と地球の間に両矢印を引き、距離を表す。太陽の横に、地球を109個並べると太陽の直径になる様子を小さく描く。
+
+【四角に入れる語句(①から順に)】
+① 太陽　② 地球　③ 1天文単位(約1億5000万km)　④ 直径は地球の約109倍</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>太陽のエネルギー……中心部の核融合反応(水素4個 → ヘリウム1個)</li>
+        <li>太陽の光は約500秒(約8分)で地球に届く</li>
+        <li>直径は地球の約109倍、質量は約33万倍、平均密度1.4g/cm³</li>
+        <li>表面温度 約6000K、中心 約1600万K、水素約82%・ヘリウム約18%</li>
+        <li>【重要】1天文単位(AU)= 地球〜太陽の距離 = 約1億5000万km</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えなさい。</div>
+    <div class="passage">太陽の直径は地球の約( A )倍である。太陽と地球の平均距離約( B )万kmを( C )単位とする。太陽は地球の質量の約( D )倍である。太陽の平均密度は約( E )g/cm³、地球の平均密度は( F )g/cm³、太陽を構成する元素は( G )が約82%、( H )が約18%である。</div>
+    <div class="gogun">{ 1億5000 ・ 109 ・ H ・ 33万 ・ 5.5 ・ 1.4 ・ He ・ 1天文 }</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A 109　B 1億5000　C 1天文　D 33万　E 1.4　F 5.5　G H(水素)　H He(ヘリウム)</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>太陽が輝くエネルギーのもとはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:核分裂反応</button>
+        <button class="q4-c" data-v="b">イ:核融合反応</button>
+        <button class="q4-c" data-v="c">ウ:石炭や石油の燃焼</button>
+        <button class="q4-c" data-v="d">エ:太陽の自転</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。4つの水素の原子核が1つのヘリウムの原子核になる核融合反応です。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>太陽の直径は地球の約109倍である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>1天文単位(AU)とは、何の距離か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:地球と月の距離</button>
+        <button class="q4-c" data-v="b">イ:太陽の直径</button>
+        <button class="q4-c" data-v="c">ウ:地球から太陽までの距離</button>
+        <button class="q4-c" data-v="d">エ:光が1年間に進む距離</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。約1億5000万kmです。(光が1年間に進む距離は「1光年」)</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>太陽の平均密度は、地球の平均密度より大きい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 太陽は1.4g/cm³、地球は5.5g/cm³。太陽のほうが小さいです(ガスでできているため)。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問5</span>太陽の光が地球に届くまでにかかる時間はおよそどれくらいか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:約8分</button>
+        <button class="q4-c" data-v="b">イ:約8秒</button>
+        <button class="q4-c" data-v="c">ウ:約8時間</button>
+        <button class="q4-c" data-v="d">エ:約8日</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。1億5000万km ÷ 30万km/秒 = 500秒 ≒ 8分です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty2-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty2-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 2 太陽の表面と大気・内部 ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>太陽の表面と大気・内部のつくり</div>
+
+  <div class="stage challenge" data-ch-id="ty2-u2" data-target="#ty2-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty2-u2-readbox">
+      <h4>▶ 太陽の表面と大気</h4>
+      <div class="scroll-x">
+      <table class="tbl">
+        <thead><tr><th>名前</th><th>特徴</th><th>温度</th></tr></thead>
+        <tbody>
+          <tr><th><span class="kw-blank" data-a="光球">光球</span></th><td class="l">太陽本体の、光り輝いて見える球体の表面。</td><td>約6000K</td></tr>
+          <tr><th><span class="kw-blank" data-a="彩層">彩層</span></th><td class="l">光球の外側をつつむ、厚さ約3000kmのうすい気体の層。皆既日食のときに赤く見える。</td><td>約1万K</td></tr>
+          <tr><th><span class="kw-blank" data-a="黒点">黒点</span></th><td class="l">周囲より温度が低いため、黒い斑点のように見える部分。太陽活動が活発なときに多く発生する。</td><td>約<span class="kw-blank" data-a="4500">4500</span>K</td></tr>
+          <tr><th><span class="kw-blank" data-a="白斑">白斑</span></th><td class="l">周囲より温度が高く、明るく見える部分。黒点の近くに見られる。</td><td>周囲より高い</td></tr>
+          <tr><th><span class="kw-blank" data-a="プロミネンス">プロミネンス</span><br><small>(紅炎)</small></th><td class="l">彩層の濃いガスの雲が、磁力線に沿って炎のように吹き上がる現象。</td><td>約1万K</td></tr>
+          <tr><th><span class="kw-blank" data-a="フレア">フレア</span></th><td class="l">おもに黒点付近の磁場のエネルギーが急に解放されて起こる、大規模な爆発現象。</td><td></td></tr>
+          <tr><th><span class="kw-blank" data-a="コロナ">コロナ</span></th><td class="l">太陽のいちばん外側の、真珠色にかがやく希薄な大気。太陽半径の10倍以上にも広がる。電子がはぎとられた「プラズマ」の状態。<span class="kw-blank" data-a="皆既日食">皆既日食</span>のときに見ることができる。</td><td>約100万〜200万K</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">太陽の内部と表面のつくり</div>
+        <div class="fig-ph-desc">ここに、太陽を切った断面図(中心核・放射層・対流層と、表面・大気のようす)が入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+太陽を4分の1ほど切り取った断面図。
+内側から 中心核(いちばん明るい黄白色)・放射層・対流層(うずまく矢印)の3層。
+表面(光球)には黒い斑点とその近くの明るい斑点、外側をうすい赤い層が包み、ふちから炎のようなガスが吹き上がっている。いちばん外側に、白っぽい大気が大きく広がっている。
+各部分から引き出し線を出し、四角に名前を書く。
+
+【四角に入れる語句(①から順に)】
+① 中心核　② 放射層　③ 対流層　④ 光球　⑤ 彩層　⑥ プロミネンス(紅炎)　⑦ 白斑　⑧ 黒点　⑨ コロナ</pre></details>
+      </div>
+
+      <h4>▶ 太陽の内部のつくり</h4>
+      <p>太陽の中心核は約1600万Kで、そこで生まれた熱は<span class="kw-blank" data-a="放射層">放射層</span>から<span class="kw-blank" data-a="対流層">対流層</span>へと伝わり、表面に届きます。</p>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="粒状斑">粒状斑</span></span>……太陽の表面では熱の対流がたえず起こっていて、つぶつぶの模様(粒状斑)が見られます。</li>
+        <li><span class="t">黒点のでき方</span>……太陽の内部では磁力が発生しており、強い磁力のために対流しにくい部分ができます。その部分は熱が運ばれにくく、周りより温度が低い(約4000〜4500K)ため黒く見えます。これが黒点です。黒点の寿命は約<span class="kw-blank" data-a="10">10</span>日です。プロミネンスは磁力線の方向に出現します。</li>
+        <li><span class="t">白斑のでき方</span>……磁力で対流をさまたげられた熱が、黒点のまわりに噴き出すことがあります。周りより明るく見えるので白斑といいます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="周辺減光">周辺減光</span></span>……太陽の像は、中心部が明るく、周辺部ほど暗く見えます。これを周辺減光といいます。</li>
+      </ul>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-2　イラスト準備中</div>
+        <div class="fig-ph-title">粒状斑・黒点・白斑ができるしくみ</div>
+        <div class="fig-ph-desc">ここに、太陽表面のクローズアップと、磁力線が対流をさまたげて黒点ができるしくみのイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左:太陽表面を大きく拡大した図。つぶつぶの模様が一面に広がり、中央に黒い斑点、そのまわりに明るい斑点がある。
+右:太陽表面の断面図。下から熱を運ぶ対流の矢印(ぐるぐる)。中央で磁力線(束になった線)が表面をつき抜けていて、その部分では対流の矢印が止まり、表面が暗くなっている。そのまわりに熱が噴き出して明るくなっている。
+
+【四角に入れる語句(①から順に)】
+① 粒状斑　② 黒点　③ 白斑　④ 磁力線　⑤ 対流</pre></details>
+      </div>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-3　イラスト準備中</div>
+        <div class="fig-ph-title">周辺減光(太陽を投影して観察する)</div>
+        <div class="fig-ph-desc">ここに、望遠鏡で太陽を白い板に投影し、ふちが暗く見える様子のイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+望遠鏡を太陽に向け、接眼レンズの後ろに置いた白い投影板に太陽の像を映している図(直接のぞいていないことがわかるように)。
+投影板の太陽の像を大きく描き、中心が明るく、ふちに行くほど暗くなっている。像の中に小さな黒い斑点も描く。
+
+【四角に入れる語句(①から順に)】
+① 望遠鏡　② 投影板　③ 黒点　④ 周辺減光(ふちが暗い)</pre></details>
+      </div>
+
+      <h4>▶ 黒点の移動と太陽の自転</h4>
+      <p>黒点を毎日観察すると、太陽の表面を<b>東から西</b>へ移動していきます。これは太陽が自転しているためで、黒点の動きから自転周期は約<span class="kw-blank" data-a="27">27</span>日とわかります(地球から見た場合)。また、自転周期は緯度によって異なり、太陽がガスでできていることを示しています。</p>
+      <div class="info-note"><span class="label">💡 太陽の東西に注意</span>太陽の南北は地球と同じですが、東西は「地球から太陽を見たときの地球の東の方向」を東とします。そのため、太陽の像では左右が地図と逆に見えます。</div>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-4　イラスト準備中</div>
+        <div class="fig-ph-title">黒点の移動と太陽の自転</div>
+        <div class="fig-ph-desc">ここに、数日ごとの黒点の位置を記録した図が入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+太陽の円を大きく描き、上を北、下を南とする。同じ黒点のグループを、2日おきに5回分(3月5日〜3月13日のように日付をつけて)、東側のふちから西側へ少しずつ移動していく様子を描く。黒点はふちに近いほど細く(つぶれて)見える。
+移動の方向を大きな矢印で示す。
+
+【四角に入れる語句(①から順に)】
+① 北　② 東　③ 西　④ 南　⑤ 黒点の移動の向き(太陽の自転の向き)</pre></details>
+      </div>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-5　イラスト準備中</div>
+        <div class="fig-ph-title">皆既日食で見える太陽の大気</div>
+        <div class="fig-ph-desc">ここに、皆既日食のしくみと、そのとき見えるコロナ・プロミネンスのイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左:日食のしくみ。左から太陽・月・地球が一直線に並び、月のかげが地球に落ちている図。
+右:皆既日食のときの空。黒い月のまわりに、白っぽく大きく広がる大気と、ふちに赤いうすい層、ところどころ赤い炎のようなガスが見える。
+
+【四角に入れる語句(①から順に)】
+① 太陽　② 月　③ 地球　④ コロナ　⑤ 彩層　⑥ プロミネンス</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>光球(約6000K)……太陽の表面/彩層(約1万K)……光球の外の赤い層</li>
+        <li>コロナ(約100万K以上)……いちばん外側の大気。皆既日食で見える</li>
+        <li>黒点(約4500K)……周りより温度が低く黒く見える。強い磁場が対流をさまたげる</li>
+        <li>白斑……黒点の近くの明るい部分/粒状斑……対流によるつぶつぶ模様</li>
+        <li>プロミネンス(紅炎)……磁力線に沿って吹き上がるガス/フレア……黒点付近の大爆発</li>
+        <li>温度の高い順:コロナ > 光球 > 黒点</li>
+        <li>周辺減光……ふちほど暗い/黒点は東→西へ移動(自転周期 約27日)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　右の図の太陽の構造について答えよ。</div>
+    <div class="fig-real"><img src="img/t2_renshu1_kouzou.png" alt="太陽の構造の図(A〜I)"></div>
+    <div class="rq">1) A〜Iの名前を書け。(GはHのすぐそばに見られる明るい部分)<br><details class="ans"><summary>答えを見る</summary><span class="a">A 中心核　B 放射層　C 対流層　D 光球　E 彩層　F プロミネンス(紅炎)　G 白斑　H 黒点　I コロナ</span></details></div>
+    <div class="rq">2) 次の文にあてはまる部分を、A〜Iより選び記号で書け。<br>
+      ア)周囲より温度が高く明るく見える。Hのまわりに見られる。　<details class="ans"><summary>答え</summary><span class="a">G</span></details><br>
+      イ)Iの領域まで炎のようにのびるガスで、水素・カルシウムなどの電離したプラズマガスである。　<details class="ans"><summary>答え</summary><span class="a">F</span></details><br>
+      ウ)水素の核融合反応で、ばく大なエネルギーが発生している。約1600万Kである。　<details class="ans"><summary>答え</summary><span class="a">A</span></details><br>
+      エ)私たちが目にしている太陽表面の部分。周辺減光がある。　<details class="ans"><summary>答え</summary><span class="a">D</span></details><br>
+      オ)皆既日食のときに見られる赤い層。約1万K。　<details class="ans"><summary>答え</summary><span class="a">E</span></details><br>
+      カ)皆既日食のときに見られ、温度は100万K以上、ガスはプラズマ状態。太陽半径の10倍以上にも広がる。　<details class="ans"><summary>答え</summary><span class="a">I</span></details><br>
+      キ)太陽表面の黒いしみのように見える部分で、強い磁場のために対流がさまたげられ、約4500Kと周囲より低いため黒く見える。　<details class="ans"><summary>答え</summary><span class="a">H</span></details>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全6問)</div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問1</span>皆既日食のときに見られる、太陽のいちばん外側の希薄な大気を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:光球</button>
+        <button class="q4-c" data-v="b">イ:彩層</button>
+        <button class="q4-c" data-v="c">ウ:粒状斑</button>
+        <button class="q4-c" data-v="d">エ:コロナ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。コロナの温度は100万K以上もあります。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>黒点は、周りより温度が高いので黒く見える。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 黒点は周りより温度が<b>低い</b>(約4500K)ため、黒く見えます。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問3</span>太陽の各部分を温度が高い順に並べたものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:黒点 > コロナ > 光球</button>
+        <button class="q4-c" data-v="b">イ:コロナ > 光球 > 黒点</button>
+        <button class="q4-c" data-v="c">ウ:光球 > 黒点 > コロナ</button>
+        <button class="q4-c" data-v="d">エ:光球 > コロナ > 黒点</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。コロナ(100万K以上)> 光球(約6000K)> 黒点(約4500K)。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>太陽表面のつぶつぶの模様(粒状斑)は、内部の対流によってできる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問5</span>黒点を毎日観察すると、太陽の表面をどの向きに移動していくか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:東から西</button>
+        <button class="q4-c" data-v="b">イ:西から東</button>
+        <button class="q4-c" data-v="c">ウ:北から南</button>
+        <button class="q4-c" data-v="d">エ:動かない</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。太陽の自転のため、東から西へ移動します(約27日で一回り)。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問6</span>太陽の像が、中心部より周辺部のほうが暗く見える現象を周辺減光という。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty2-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty2-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<!-- ================= 3 太陽の活動と地球 ================= -->
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>太陽の活動と地球への影響</div>
+
+  <div class="stage challenge" data-ch-id="ty2-u3" data-target="#ty2-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty2-u3-readbox">
+      <h4>▶ 太陽風とオーロラ</h4>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="太陽風">太陽風</span></span>……コロナの中の原子は、電子がはぎとられた状態(プラズマ状態)の、電気を帯びた粒子(荷電粒子)になっています。この荷電粒子が宇宙空間に吹き出している流れを太陽風といいます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="オーロラ">オーロラ</span></span>……太陽風による高速の荷電粒子は、地球の極地方の磁場にとらえられ、大気中の酸素や窒素の原子や分子に衝突して発光します。この現象がオーロラです。</li>
+        <li><span class="t">地球を守るしくみ</span>……地球は磁場(磁気圏)におおわれていて、太陽風が直接地表に届くのを防いでいます。磁気圏の内側には、荷電粒子が多く集まった<span class="kw-blank" data-a="バン・アレン帯">バン・アレン帯</span>とよばれるドーナツ状の領域があります。</li>
+      </ul>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">太陽風と地球の磁気圏</div>
+        <div class="fig-ph-desc">ここに、太陽風が地球の磁気圏にぶつかり、バン・アレン帯や極地方のオーロラができる様子のイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左側から右向きに、たくさんの矢印(太陽風)が流れてくる。右側に地球を描き、そのまわりを磁力線(地球の北極と南極を結ぶ線)が包み、太陽風に押されて左側がつぶれ、右側が長くのびた形(磁気圏)にする。
+地球のまわりにドーナツ状の帯を2つ描く。北極と南極のあたりに、緑色に光るカーテンのようなものを描く。
+
+【四角に入れる語句(①から順に)】
+① 太陽風　② 磁気圏(地球の磁場)　③ バン・アレン帯　④ オーロラ</pre></details>
+      </div>
+
+      <h4>▶ フレアが地球に与える影響</h4>
+      <p>フレアが発生すると、強烈なX線や紫外線、陽子・電子などの荷電粒子が飛び出し、地球にさまざまな影響を与えます。</p>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="磁気嵐">磁気嵐</span></span>……荷電粒子が地球の地磁気を乱す現象。</li>
+        <li><span class="t"><span class="kw-blank" data-a="デリンジャー現象">デリンジャー現象</span></span>……X線や紫外線が地球の<span class="kw-blank" data-a="電離層">電離層</span>に影響をおよぼし、短波の通信障害が起こる現象。</li>
+        <li><span class="t">オーロラ</span>……荷電粒子が極地方で大気とぶつかって発光する。フレアの後は活発になる。</li>
+      </ul>
+
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-2　イラスト準備中</div>
+        <div class="fig-ph-title">フレアが地球に与える影響</div>
+        <div class="fig-ph-desc">ここに、太陽のフレアから地球に届くものと、地球で起こる現象をまとめたイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に太陽を描き、表面の一部(黒点の近く)で大きな爆発が起きている。そこから右の地球に向かって2種類の矢印を描く:
+・まっすぐ速く届く光の矢印(X線・紫外線)→ 地球の上空の層に当たり、短波ラジオ・無線がつながらなくなる様子(電波のマークに×)
+・少し遅れて届く粒の矢印(荷電粒子)→ 地球の磁場が乱れる様子(方位磁針が乱れる)と、極地方のオーロラ
+
+【四角に入れる語句(①から順に)】
+① フレア　② X線・紫外線　③ 荷電粒子　④ 電離層　⑤ デリンジャー現象(通信障害)　⑥ 磁気嵐　⑦ オーロラ</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>太陽風……太陽から吹き出す荷電粒子(プラズマ)の流れ</li>
+        <li>オーロラ……荷電粒子が極地方で酸素や窒素とぶつかって光る</li>
+        <li>地球の磁場(磁気圏)が太陽風を防いでいる。内側にバン・アレン帯</li>
+        <li>フレア → 磁気嵐(地磁気の乱れ)/デリンジャー現象(電離層の乱れによる短波通信障害)/オーロラ</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 黒点近くで突発的に多量のエネルギーを放出し、明るくなる現象を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">フレア</span></details></div>
+    <div class="rq">(2) (1)の発生により、強烈なX線や紫外線、荷電粒子が飛び出し、大気の電離層に影響を与え、短波の通信障害が起こる。このことを何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">デリンジャー現象</span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　まとめ ― 語群から適語を選び記入せよ。</div>
+    <div class="gogun">【語群】1.4　5.5　1億5000万　6000　109　33万　1600万　1天文単位(AU)　光球　水素　ヘリウム　周辺減光　核融合反応</div>
+    <div class="passage">太陽の赤道半径は6.96×10⁵kmであり、地球の約( ① )倍の大きさがある。また、質量は1.99×10³⁰kgあり、地球の約( ② )倍である。<br>
+    望遠鏡で投影した太陽像は白い円盤のように映る。この輝いている大気層を( ③ )という。光球の温度は約( ④ )Kで、中央部に比べて周縁部はやや暗く見える。この現象を( ⑤ )という。地球の平均密度は( ⑥ )g/cm³で、太陽の平均密度は( ⑦ )g/cm³と小さい。太陽を構成する元素は( ⑧ )約82%、( ⑨ )約18%である。太陽の中心では、4つの水素原子核から1つのヘリウム原子核が生じる( ⑩ )が起こり、中心核の温度は約( ⑪ )Kである。<br>
+    地球から太陽までの距離( ⑫ )kmは、天体までの距離を測る基本単位( ⑬ )とされている。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 109　② 33万　③ 光球　④ 6000　⑤ 周辺減光　⑥ 5.5　⑦ 1.4　⑧ 水素　⑨ ヘリウム　⑩ 核融合反応　⑪ 1600万　⑫ 1億5000万　⑬ 1天文単位(AU)</span></details>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習5　まとめ ― ア〜セを語群から選び答えよ。</div>
+    <div class="gogun">【語群】200万　4500　X　紫外　デリンジャー　プロミネンス　フレア　磁場　黒点　粒状斑　彩層　オーロラ　コロナ　太陽風</div>
+    <div class="passage">太陽表面の黒いしみのように見える斑点は( ア )で、白く見える斑点は白斑とよばれる。アの温度は約( イ )Kと光球より低い。アは中央部の暗部とそれを取り囲む半暗部からなり、地球の1万倍にも達する強い( ウ )によってつくられている。<br>
+    太陽表面全域には粒状の模様である( エ )が見られる。これは内部の対流のすがたが現れたものである。また、光球を包む厚さ約3000kmのガス層を( オ )といい、皆既日食のときに赤く見える。紅炎ともよばれる( カ )は、光球表面から炎状にのびるガス雲である。また、太陽の最外層の大気層は( キ )とよばれ、温度は約( ク )Kにも達する。<br>
+    太陽から吹き出すプラズマの流れを( ケ )という。ケが地球の磁力線にそって高緯度地域の熱圏に流入し、窒素や酸素の分子に衝突する際に起こる発光現象が( コ )である。彩層やコロナの一部が、突発的に多量のエネルギーを放出し明るくなる現象を( サ )という。太陽活動極大期に多く発生し、強烈な( シ )線や( ス )線が放射される。それらが地球に届くと短波通信障害を起こす。これを( セ )現象という。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 黒点　イ 4500　ウ 磁場　エ 粒状斑　オ 彩層　カ プロミネンス　キ コロナ　ク 200万<br>ケ 太陽風　コ オーロラ　サ フレア　シ・ス X・紫外　セ デリンジャー</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>太陽から吹き出す、電気を帯びた粒子(荷電粒子)の流れを何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:偏西風</button>
+        <button class="q4-c" data-v="b">イ:フレア</button>
+        <button class="q4-c" data-v="c">ウ:太陽風</button>
+        <button class="q4-c" data-v="d">エ:コロナ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。秒速数百kmの速さで吹き出しています。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>オーロラは、太陽風の荷電粒子が極地方の大気中の酸素や窒素とぶつかって光る現象である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問3</span>デリンジャー現象の説明として正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:X線や紫外線が電離層を乱し、短波の通信障害が起こる</button>
+        <button class="q4-c" data-v="b">イ:地震の前に電波が乱れる</button>
+        <button class="q4-c" data-v="c">ウ:皆既日食で空が暗くなる</button>
+        <button class="q4-c" data-v="d">エ:黒点が東から西へ移動する</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>太陽風は、地球の地表まで直接届いている。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 地球の磁場(磁気圏)が太陽風をさえぎっているので、地表までは届きません。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問5</span>フレアの影響で数日以内に地球で起こる現象として最も適当なものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:エルニーニョ現象</button>
+        <button class="q4-c" data-v="b">イ:オーロラや電波障害</button>
+        <button class="q4-c" data-v="c">ウ:地震や火山の噴火</button>
+        <button class="q4-c" data-v="d">エ:流星の増加</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty2-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty2-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(センター試験・大学入試)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">【実戦問題1】は選択肢をタップすると、すぐに正解と解説が出ます。【実戦問題2】は記述式なので「答えを見る」で確認しましょう。</p>
+
+  <h4>【実戦問題1】</h4>
+  <p style="font-size:14.5px;"><b>1.</b> 太陽はX線・紫外線・可視光線・赤外線など様々な波長の電磁波を放射している。図1は ア という爆発現象(矢印)が発生したときの太陽を紫外線でとらえたものである。この爆発が発生すると、太陽から放射されている電磁波や<u>(a)太陽風</u>が強まり、地球の大気圏が影響を受けて<u>(b)様々な現象</u>が引き起こされる。</p>
+  <div class="fig-real"><img src="img/t2_jissen1_flare.png" alt="図1 紫外線で撮影した太陽表面の爆発現象"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>文中の ア に入る爆発現象の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① フレア</button>
+        <button class="q4-c" data-v="b">② スペクトル</button>
+        <button class="q4-c" data-v="c">③ 白斑</button>
+        <button class="q4-c" data-v="d">④ 超新星爆発</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>下線部(a)太陽風の説明として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 太陽表面から放出される陽子、原子核、電子などの荷電粒子の流れ</button>
+        <button class="q4-c" data-v="b">② 太陽表面から放出される水素や酸素など気体分子の流れ</button>
+        <button class="q4-c" data-v="c">③ 太陽の活動で吹き飛ばされた惑星大気の気体分子の流れ</button>
+        <button class="q4-c" data-v="d">④ 太陽の活動で吹き飛ばされた宇宙空間に漂っている固体粒子の流れ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>太陽と地球の距離を1億5000万km、電磁波の平均の速さを30万km/秒としたとき、電磁波が太陽から地球に到達するまでにかかる時間として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 5秒</button>
+        <button class="q4-c" data-v="b">② 8秒</button>
+        <button class="q4-c" data-v="c">③ 5分</button>
+        <button class="q4-c" data-v="d">④ 8分</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。15000万km ÷ 30万km/秒 = 500秒 ≒ 8分。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>下線部(b)様々な現象の一つにデリンジャー現象がある。デリンジャー現象の説明として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 地球に到達するX線や紫外線が強まることで、通信障害が発生する。</button>
+        <button class="q4-c" data-v="b">② 地球に到達するX線や紫外線が強まることで、オーロラの活動が活発になる。</button>
+        <button class="q4-c" data-v="c">③ 地球に到達する可視光線や赤外線が強まることで、通信障害が発生する。</button>
+        <button class="q4-c" data-v="d">④ 地球に到達する可視光線や赤外線が強まることで、オーロラの活動が活発になる。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> Kさんは、授業で学んだ太陽について先生に質問に行きました。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">
+  Kさん:太陽ができたのはどれくらい前なのですか?<br>
+  先生 :およそ ア 前だと考えられています。これほどの長い時間、太陽の中心部では核融合反応が起こっています。<br>
+  Kさん:太陽ではどのような核融合反応が起こっているのですか?<br>
+  先生 :太陽の中心部は高温・高圧で、 イ 個の水素原子核が ウ 個のヘリウム原子核に変わる核融合反応が起こり、エネルギーとなって放射されているのです。<br>
+  Kさん:そうですか。ところで、図1の太陽表面の黒い点は<u>(a)黒点</u>ですよね。<br>
+  先生 :そうです。黒点では、その周辺が突然明るくなることがあります。この現象をフレアといいます。図2はフレアが発生したときの太陽のようすを紫外線で撮影したものです。フレアが発生すると<u>(b)地球にも数日以内に影響があります</u>。</div>
+  <div class="fig-real" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;"><div><img src="img/t2_jissen2_kashi.png" alt="図1 可視光線で撮影した太陽" style="max-height:200px;"><div class="caption">図1 可視光線で撮影した太陽</div></div><div><img src="img/t2_jissen2_shigai.png" alt="図2 フレアが発生した時の太陽" style="max-height:200px;"><div class="caption">図2 フレアが発生した時の太陽</div></div></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(1)</span>文中の ア にあてはまる数値として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 50億年</button>
+        <button class="q4-c" data-v="b">② 100億年</button>
+        <button class="q4-c" data-v="c">③ 500億年</button>
+        <button class="q4-c" data-v="d">④ 1000億年</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。太陽は約46億年前に誕生しました。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2-(2)</span>文中の イ と ウ に入る数値の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① イ 1　ウ 4</button>
+        <button class="q4-c" data-v="b">② イ 4　ウ 1</button>
+        <button class="q4-c" data-v="c">③ イ 3　ウ 2</button>
+        <button class="q4-c" data-v="d">④ イ 2　ウ 3</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。4個の水素原子核が1個のヘリウム原子核になります。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">2-(3)</span>下線部(a)黒点について、黒点の数が特に多いときの現象や太陽の状態として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 太陽が月の引力の影響を強く受けている。</button>
+        <button class="q4-c" data-v="b">② 太陽に落下する小天体の数が増えている。</button>
+        <button class="q4-c" data-v="c">③ 太陽の表面温度が約4000度になっている。</button>
+        <button class="q4-c" data-v="d">④ 太陽の活動が活発になっている。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">2-(4)</span>下線部(b)について、フレアの影響で数日以内に起こる現象として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① エルニーニョ現象</button>
+        <button class="q4-c" data-v="b">② 地震や火山噴火</button>
+        <button class="q4-c" data-v="c">③ オーロラや電波障害</button>
+        <button class="q4-c" data-v="d">④ 流星の増加</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 2009年7月22日に国内で皆既日食が観察された。皆既日食は天体の運動とそれらの位置関係により、まれに起こる現象であるため、大きな話題となった。</p>
+  <div class="fig-real"><img src="img/t2_jissen3_nisshoku.png" alt="図1 皆既日食の写真" style="max-height:240px;"></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">3-(1)</span>図1の矢印アで示された部分は、太陽の周りの希薄な大気であり、皆既日食が起こるときに観察することができる。この名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ハロー</button>
+        <button class="q4-c" data-v="b">② コロナ</button>
+        <button class="q4-c" data-v="c">③ 粒状斑</button>
+        <button class="q4-c" data-v="d">④ 黒点</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(2)</span>太陽で起こる現象の一つとしてフレアがあげられる。フレアについて述べた文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 彩層の一部が突然明るくなる現象である。</button>
+        <button class="q4-c" data-v="b">② 太陽に小天体が衝突する現象である。</button>
+        <button class="q4-c" data-v="c">③ 太陽表面で起こる水素の燃焼現象である。</button>
+        <button class="q4-c" data-v="d">④ 黒点が巨大化する現象である。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(3)</span>太陽のそれぞれの部分を、温度が高い順に並べたものとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 黒点 > コロナ > 光球</button>
+        <button class="q4-c" data-v="b">② 光球 > 黒点 > コロナ</button>
+        <button class="q4-c" data-v="c">③ コロナ > 黒点 > 光球</button>
+        <button class="q4-c" data-v="d">④ コロナ > 光球 > 黒点</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(4)</span>現在の太陽のエネルギーは、核融合反応によって生み出されている。この核融合反応が起こっているのは太陽のどの部分か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 中心部(コア)</button>
+        <button class="q4-c" data-v="b">② 黒点</button>
+        <button class="q4-c" data-v="c">③ プロミネンス(紅炎)</button>
+        <button class="q4-c" data-v="d">④ 彩層</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>4.</b> 以下の図を見てSさんとU先生が会話をした。</p>
+  <div class="fig-real" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;"><div><img src="img/t2_jissen4_nisshoku.jpg" alt="図1 皆既日食の様子" style="max-height:200px;"><div class="caption">図1 皆既日食の様子</div></div><div><img src="img/t2_jissen4_xsen.jpg" alt="図2 X線で見た太陽の様子" style="max-height:200px;"><div class="caption">図2 X線で見た太陽の様子</div></div></div>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">
+  Sさん:図1も図2も同じ太陽の写真なのにずいぶん違って見えますね。<br>
+  U先生:図1は皆既日食のときに地上から観測したもので、図2は普段の太陽を人工衛星から観測したものです。<br>
+  Sさん:図1で<u>(a)(ア)のように太陽の周囲で白く見える部分</u>の温度は何度くらいなのですか。<br>
+  U先生:およそ100万Kから200万Kです。<br>
+  Sさん:とても熱いのですね。それでは太陽の光球面はもっと熱いのでしょうね。<br>
+  U先生:ところが<u>(b)光球面の温度</u>の方が低いのです。<br>
+  Sさん:図2で(イ)のように写真で白く見えている現象は何というのですか。<br>
+  U先生:フレアという現象です。その際に放出される強いX線は地球にも影響を与えます。<br>
+  Sさん:太陽から放出されるのは可視光線だけではないのですね。<br>
+  U先生:そうですね。<u>(c)秒速数百kmの高速の荷電粒子(電気を帯びた粒子)の放出</u>も起きています。</div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">4-(1)</span>下線部(a)の(ア)のように、太陽の周囲で白く見える部分の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 白斑</button>
+        <button class="q4-c" data-v="b">② 粒状斑</button>
+        <button class="q4-c" data-v="c">③ クレーター</button>
+        <button class="q4-c" data-v="d">④ コロナ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">4-(2)</span>下線部(b)について、光球面の温度として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 約1600K</button>
+        <button class="q4-c" data-v="b">② 約6000K</button>
+        <button class="q4-c" data-v="c">③ 約6万K</button>
+        <button class="q4-c" data-v="d">④ 約1600万K</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">4-(3)</span>下線部(c)について、秒速数百kmの高速の荷電粒子の流れの名称として正しいものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 太陽風</button>
+        <button class="q4-c" data-v="b">② 地上風</button>
+        <button class="q4-c" data-v="c">③ オーロラ</button>
+        <button class="q4-c" data-v="d">④ フレア</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+
+  <h4 style="margin-top:26px;">【実戦問題2】</h4>
+  <div class="renshu">
+    <div class="renshu-title">1. 次の文章中の( )に適切な語句・数値を記入せよ。<span class="src">長崎大</span></div>
+    <div class="passage">望遠鏡で投影した太陽は日もくらむような白い円板であるが、その明るさは一様ではなく、周辺部にいくほど暗くなっている。この現象を( ア )という。太陽は光輝く巨大なガス球で、私たちが見ることのできるのは、太陽の表面のごく薄い層であり、この層を( イ )という。深さは、わずか400kmである。太陽表面の平均の温度は約( ウ )Kで、太陽の直径は地球の約( エ )倍もある。このような高温は、( オ )によって保たれている。<br>太陽の( オ )では、水素の原子核4個から、( カ )の原子核1個が生じている。また、太陽表面には黒点と呼ばれる黒いしみのようなものがあり、その寿命の多くは( キ )前後である。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">ア 周辺減光　イ 光球　ウ 6000　エ 109　オ 核融合　カ ヘリウム　キ 10日</span></details>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">2. 太陽のエネルギーについて述べた次の文章を読み、各問いに答えよ。<span class="src">センター</span></div>
+    <div class="passage">太陽は1秒間に約4×10²⁶Jという膨大なエネルギーを放射している。このエネルギーの発生源を、<u>太陽が徐々に収縮することで解放される重力エネルギー</u>によって説明しようとする考えがあった。しかし、重力エネルギーでこの放射の大きさを維持できるのは、約1千万年の間だけである。<br>現在では、太陽のエネルギー源は中心部で水素からヘリウムが生じる( ア )であることが知られている。この反応によって、太陽は誕生してから終末まで約( イ )億年という長期間にわたって、エネルギーの放射を続けることができる。</div>
+    <div class="rq">(1) 空欄( ア )・( イ )に入れる語と数値の組合せとして最も適当なものを選べ。<br>① ア 核融合 イ 50　② ア 核融合 イ 100　③ ア 核分裂 イ 50　④ ア 核分裂 イ 100<br><details class="ans"><summary>答えを見る</summary><span class="a">②</span></details></div>
+    <div class="rq">(2) 下線部に関連して、おもに重力エネルギーが放射エネルギーの源となっている天体として最も適当なものを選べ。<br>① 原始星　② 主系列星　③ 赤色巨星　④ 小惑星<br><details class="ans"><summary>答えを見る</summary><span class="a">①<span class="k">太陽も、核融合が始まる前(主系列星になる前)には、重力で収縮するエネルギーで輝く「原始太陽」の時期がありました。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">3. 次の文章を読み、各問いに答えよ。<span class="src">センター</span></div>
+    <div class="passage">太陽表面には、黒点と呼ばれる領域が存在し、その領域は周囲よりも温度が( ア )。黒点は太陽の自転に伴って移動し、その動きから自転周期がわかる。自転周期は緯度によって異なり、これは太陽が( イ )であることを示している。太陽黒点の近くで磁場のエネルギーが急激に解放され、荷電粒子が大量に放出されたり、さまざまな波長の電磁波が強く放射されたりする。この現象をフレアという。<u>フレアによって放出される高速の荷電粒子は地磁気に影響を与える。</u></div>
+    <div class="rq">(1) 空欄( ア )・( イ )に入れる語の組合せとして最も適当なものを選べ。<br>① ア 低い イ ガス体　② ア 低い イ 固体　③ ア 高い イ ガス体　④ ア 高い イ 固体<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+    <div class="rq">(2) 下線部に関連して、フレアに伴って地球で観測される現象として適当なものを選べ。<br>① 台風の発生が増える。　② 極地方でオーロラが発生する。　③ 皆既日食が起こる。　④ 極地方で雷が発生する。<br><details class="ans"><summary>答えを見る</summary><span class="a">②<span class="k">陽子や電子などの荷電粒子は地磁気に影響し、磁気嵐を起こしたり、高緯度地方でオーロラを発生させたりします。X線や紫外線は電離層に影響をおよぼし、電波障害(デリンジャー現象)を起こします。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">4. 次の文章を読み、各問いに答えよ。<span class="src">福岡大</span></div>
+    <div class="passage">太陽の中心部は高温・高圧の状態であり、( ア )個の水素原子核から1個の( イ )原子核が生じる反応が起きている。その際、質量が失われ、大量のエネルギーが発生する。中心部で発生したエネルギーは外向きに輸送される。太陽表面に到達したエネルギーのほとんどは( ウ )から<u>(a)太陽光</u>として宇宙空間に出ていく。</div>
+    <div class="rq">(1) 空欄( ア )〜( ウ )に入る適切な語句や数値を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア 4　イ ヘリウム　ウ 光球(面)</span></details></div>
+    <div class="rq">(2) 下線部(a)のスペクトルにみられる多数の吸収線を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">フラウンホーファー線</span></details></div>
+    <div class="rq">(3) 太陽の中心部および太陽表面の温度として最も適当なものを、それぞれ1つずつ選べ。<br>① 3000K　② 6000K　③ 12000K　④ 100万K　⑤ 1600万K　⑥ 1億K<br><details class="ans"><summary>答えを見る</summary><span class="a">中心部 ⑤(1600万K)　表面 ②(6000K)</span></details></div>
+    <div class="rq">(4) 太陽表面から1秒間に放出されるエネルギーは約3.9×10²⁶Jであり、太陽中心部の質量1kgの原子核の反応により生じるエネルギーは6.3×10¹⁴Jである。太陽の質量2.0×10³⁰kgの10%のみがこの反応を起こす場合、太陽の残りの寿命を求めよ。太陽は現在まで46億年輝いたとして、1年を3.2×10⁷秒とする。<br><details class="ans"><summary>答えを見る</summary><span class="a">約54億年<span class="k">① 1秒間に使う質量 = 3.9×10²⁶ ÷ 6.3×10¹⁴ (kg/秒)<br>② 反応に使える質量 = 2.0×10³⁰ × 10/100 = 2.0×10²⁹ kg<br>③ 使い切るまでの秒数 = ② ÷ ① = (2.0×10²⁹ × 6.3×10¹⁴) ÷ (3.9×10²⁶) 秒<br>④ 年に直す:③ ÷ 3.2×10⁷ ≒ 1.0×10¹⁰ 年 = 100億年<br>⑤ 100億年 − 46億年 = 54億年</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">5. 下の問いに答えよ。<span class="src">九州大</span></div>
+    <div class="passage">太陽が宇宙空間に放出するエネルギーは、温度約1600万Kの太陽中心部で起こっている水素の( ア )によって供給されている。温度が約6000Kの太陽表面の光球からは、放射エネルギーが最大の( イ )をはじめ、X線、紫外線、( ウ )、電波などの電磁波が放射されている。<br>彩層の外側にある( エ )からは、陽子や電子などの電気を帯びた粒子が約400km/sの速度まで加速され、( オ )として放出されている。この( オ )は、地球の磁場によって遮られ、地表までは達しない。フレアに伴い、電磁波、電気を帯びた微粒子、宇宙線などの放出が急増し、<u>地球にさまざまな現象を引き起こしている</u>。</div>
+    <div class="rq">(1) 文中の( )に適当な語を入れよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア 核融合　イ 可視光線　ウ 赤外線　エ コロナ　オ 太陽風</span></details></div>
+    <div class="rq">(2) 下線部の具体的な現象として<b>誤っているもの</b>を選べ。<br>① デリンジャー現象　② 地磁気の乱れ　③ オーロラ　④ 周辺減光<br><details class="ans"><summary>答えを見る</summary><span class="a">④<span class="k">周辺減光は、太陽の像のふちが暗く見える現象で、フレアとは関係ありません。</span></span></details></div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">6. 次の文章を読み、各問いに答えよ。<span class="src">秋田大</span></div>
+    <div class="passage">望遠鏡で太陽を白紙に投影すると、<u>太陽像は中心部が最も明るく周辺部に行くにしたがって暗くなっている</u>ことがわかる。これは太陽がある厚さを持った大気層からなることを示しているが、直接観測できるこの大気層を( ア )という。これより外層は( ア )の明るさによって、通常の望遠鏡では観測できない。しかし、太陽が月に完全に隠される( イ )のときは、ピンク色の薄い層である( ウ )と、その外層に広がる真珠色の( エ )を見ることができる。<br>( ア )の表面には黒点と呼ばれるものがある。黒点は太陽表面上を地球から見て東から西に移動していくが、これは太陽の自転のためである。黒点付近で( オ )が発生すると、( エ )から電気を帯びた高速の粒子が吹き出す( カ )が強くなり、地球の極地方では( キ )がみられたりする。</div>
+    <div class="gogun">① 核　② 光球　③ 皆既日食　④ 皆既月食　⑤ 彩層　⑥ 地磁気の乱れ　⑦ コロナ　⑧ フレア　⑨ デリンジャー現象　⑩ 太陽風　⑪ オーロラ</div>
+    <div class="rq">(1) 空欄( ア )〜( キ )に入る適語を上から選べ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア ②　イ ③　ウ ⑤　エ ⑦　オ ⑧　カ ⑩　キ ⑪</span></details></div>
+    <div class="rq">(2) 下線部の現象を何と呼ぶか答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">周辺減光</span></details></div>
+    <div class="rq">(3) 太陽を観測するときには、望遠鏡で直接見るのではなく、白紙に投影して観測する。なぜ太陽を望遠鏡で直接見てはいけないのか。最も適当なものを選べ。<br>① 集光力の高い望遠鏡で直接太陽を覗くと失明する可能性があるから。<br>② 大きさが地球の約100倍もあるので、直接見ると視野からはみ出してしまうから。<br>③ 白紙に投影しないと、プロミネンスや彩層のようすがよくわからないから。<br>④ 太陽風によって像が乱されているから。<br><details class="ans"><summary>答えを見る</summary><span class="a">①</span></details></div>
+  </div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第2講、おつかれさま!</h3>
+  <p>太陽のエネルギー、表面と大気のようす、太陽活動と地球のつながりを学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="taiyoukei1.html">◀ 第1講 太陽系へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="taiyoukei1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第1講 太陽系の誕生としくみ</span>
+  </a>
+  <a href="index.html" class="next">
+    <span class="label">単元表 ▶</span>
+    <span class="title">全単元一覧へ</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
