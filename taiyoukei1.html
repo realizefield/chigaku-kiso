@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第1講 太陽系 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+</head>
+<body data-page="taiyoukei1">
+
+<nav class="topnav">
+  <span class="brand">🪐 GAMBA 地学基礎 宇宙・太陽系</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 宇宙の構成 / 第1講</div>
+  <h1>太陽系の誕生としくみ <span class="stars">★★☆</span></h1>
+  <p class="sub">太陽系はどうやってできたのか、地球はどうやって今の姿になったのか。地球型惑星と木星型惑星のちがい、そして小惑星・彗星などの小さな天体まで、順番に学んでいきます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+
+<!-- ================================================== -->
+<!--  1 太陽系の誕生                                    -->
+<!-- ================================================== -->
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>太陽系の誕生</div>
+
+  <div class="stage challenge" data-ch-id="ty1-u1" data-target="#ty1-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty1-u1-readbox">
+      <h4>▶ 恒星・惑星・衛星</h4>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="恒星">恒星</span></span>……太陽のように、自ら光を出す天体をいいます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="惑星">惑星</span></span>……水星、金星、地球など、太陽(恒星)のまわりを回る天体をいいます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="衛星">衛星</span></span>……月のように、惑星である地球のまわりを回る天体をいいます。</li>
+      </ul>
+
+      <h4>▶ 太陽系の誕生</h4>
+      <p>太陽系の天体は約<span class="kw-blank" data-a="46">46</span>億年ほど前に、ほぼ同時にできたと考えられています。太陽ができた後に、まわりに地球などの惑星が作られました。</p>
+      <ol class="step-list">
+        <li><span class="sn">1</span><b>星間雲がつくられる</b>……ガスとチリなどの<span class="kw-blank" data-a="星間物質">星間物質</span>があつまり、密度の高い<span class="kw-blank" data-a="星間雲">星間雲</span>がつくられました。星間雲はゆっくり回転しながら、重力によって収縮し、丸いセンベイのように扁平(へんぺい)になりました。</li>
+        <li><span class="sn">2</span><b>中心に<span class="kw-blank" data-a="原始太陽">原始太陽</span>が作られました。</b></li>
+        <li><span class="sn">3</span><b>微惑星から原始惑星へ</b>……原始太陽のまわりを回るガスやチリから、直径が10km程度の<span class="kw-blank" data-a="微惑星">微惑星</span>がつくられ、それらが互いに衝突し合体して<span class="kw-blank" data-a="原始惑星">原始惑星</span>ができました。</li>
+        <li><span class="sn">4</span><b>地球型惑星と木星型惑星の誕生</b>……太陽の近くでは、鉄やニッケルを主成分とした金属の核をもつ<span class="kw-blank" data-a="地球型">地球型</span>惑星が生じ、次にその遠くに、ガスを主成分とした<span class="kw-blank" data-a="木星型">木星型</span>惑星が誕生しました。</li>
+      </ol>
+
+      <div class="fig-ill"><img src="img/fig1-1_number.png" data-num="img/fig1-1_number.png" data-ans="img/fig1-1_answer.png" alt="図1-1 太陽系ができるまで(星間雲 → 原始太陽 → 微惑星 → 原始惑星 → 惑星)" loading="lazy"><div class="caption">図1-1　太陽系ができるまで(星間雲 → 原始太陽 → 微惑星 → 原始惑星 → 惑星)</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+
+      <h4>▶ 地球型惑星の誕生</h4>
+      <p>地球型惑星は、<span class="kw-blank" data-a="水星">水星</span>・<span class="kw-blank" data-a="金星">金星</span>・<span class="kw-blank" data-a="地球">地球</span>・<span class="kw-blank" data-a="火星">火星</span>です。太陽に近いため太陽放射を強く受けて高温となり、水など沸点の低い物質が蒸発し、星間雲中のガス成分が吹き飛ばされ、金属や岩石を主成分とする地球型惑星となりました。</p>
+
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>原始大気 → 微惑星の衝突のときに放出されたガスが<span class="kw-blank" data-a="原始大気">原始大気</span>となりました。</div>
+
+      <h4>▶ 木星型惑星の誕生</h4>
+      <p>木星型惑星は、<span class="kw-blank" data-a="木星">木星</span>・<span class="kw-blank" data-a="土星">土星</span>・<span class="kw-blank" data-a="天王星">天王星</span>・<span class="kw-blank" data-a="海王星">海王星</span>です。太陽から遠いので低温となり、水が<span class="kw-blank" data-a="氷">氷</span>となって岩石成分に加わり、大質量となった微惑星が原始惑星の核となりました。その引力により水素・ヘリウムなどのガス成分を大量に取り込んで、巨大な木星型惑星となりました。</p>
+
+      <div class="fig-ill"><img src="img/fig1-2_number.png" data-num="img/fig1-2_number.png" data-ans="img/fig1-2_answer.png" alt="図1-2 地球型惑星と木星型惑星の内部のつくり" loading="lazy"><div class="caption">図1-2　地球型惑星と木星型惑星の内部のつくり</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+
+      <h4>▶ 地球型惑星と木星型惑星の比較</h4>
+      <div class="scroll-x">
+      <table class="tbl">
+        <thead><tr><th></th><th>地球型惑星</th><th>木星型惑星</th></tr></thead>
+        <tbody>
+          <tr><th>惑星名</th><td>水星・金星・地球・火星</td><td>木星・土星・天王星・海王星</td></tr>
+          <tr><th>半径</th><td><span class="kw-blank" data-a="小さい">小さい</span>(約2400〜6400km)</td><td><span class="kw-blank" data-a="大きい">大きい</span>(約25000〜71000km)</td></tr>
+          <tr><th>主な構成物質</th><td>鉄・岩石</td><td>水素・ヘリウム</td></tr>
+          <tr><th>密度</th><td>大きい</td><td>小さい</td></tr>
+          <tr><th>表面</th><td>岩石</td><td>気体(固体の表面はありません)</td></tr>
+          <tr><th>大気</th><td>水星→なし<br>金星と火星→<span class="kw-blank" data-a="二酸化炭素">二酸化炭素</span><br>地球→窒素と酸素</td><td>水素・ヘリウム</td></tr>
+          <tr><th>リング</th><td>なし</td><td>あり</td></tr>
+          <tr><th>衛星の数</th><td>地球→1、火星→2</td><td>13以上</td></tr>
+          <tr><th>自転周期</th><td>長い(1日以上)</td><td>短い(1日未満)</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>恒星……自ら光を出す天体(太陽)/惑星……恒星のまわりを回る/衛星……惑星のまわりを回る(月)</li>
+        <li>太陽系は約46億年前にできた</li>
+        <li>星間雲 → 原始太陽 → 微惑星(直径10kmほど) → 原始惑星 → 惑星</li>
+        <li>太陽に近い → 地球型惑星(岩石・金属)/太陽から遠い → 木星型惑星(水素・ヘリウムのガス)</li>
+        <li>【重要】微惑星の衝突のときに放出されたガスが原始大気になった</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 太陽系の天体ができたのは何億年前か。<br><details class="ans"><summary>答えを見る</summary><span class="a">46億年前(ほぼ同時にできた)</span></details></div>
+    <div class="rq">(2) 太陽系のでき方について、次の(　)内にあてはまる語句を答えよ。
+      <div class="passage">
+        ① ガスとチリからなる星間物質が集まり( A )がつくられ、ゆっくり回転し、重力により収縮し扁平になる。<br>
+        ② 中心に( B )がつくられる。( B )のまわりのチリやガスから、直径10kmくらいの( C )がつくられる。( C )が衝突・合体し( D )ができた。<br>
+        ③ 太陽の近くでは高温となり、水など沸点の低いものは蒸発し、また星間雲中のガス成分は吹き飛ばされてしまい、鉄やニッケルを主成分とした核をもつ( E )型惑星が生じた。一方、太陽から離れたところでは低温のため、水が氷となり岩石の成分に加わり、大質量となった核の引力により水素・ヘリウムなどのガスを取り込んで( F )型惑星が生じた。
+      </div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">A 星間雲　B 原始太陽　C 微惑星　D 原始惑星　E 地球　F 木星</span></details>
+    </div>
+    <div class="rq">(3) 地球型惑星を4つ、木星型惑星を4つ答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">地球型惑星:水星・金星・地球・火星<br>木星型惑星:木星・土星・天王星・海王星</span></details></div>
+    <div class="rq">(4) 太陽を中心として回転している惑星をはじめとする天体の集まりを何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">太陽系</span></details></div>
+    <div class="rq">(5) 太陽のように、自ら光を放つ天体を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">恒星</span></details></div>
+    <div class="rq">(6) (5)のまわりを公転する天体を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">惑星</span></details></div>
+    <div class="rq">(7) (6)のまわりを公転する天体を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">衛星</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全6問)</div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問1</span>月は、太陽のまわりを回る惑星である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 月は惑星(地球)のまわりを回る「衛星」です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問2</span>太陽系の天体ができたのは、今から約何年前か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:約4.6億年前</button>
+        <button class="q4-c" data-v="b">イ:約13.8億年前</button>
+        <button class="q4-c" data-v="c">ウ:約46億年前</button>
+        <button class="q4-c" data-v="d">エ:約138億年前</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。太陽系は約46億年前にできました。(138億年前は宇宙が誕生したころです)</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問3</span>原始太陽のまわりのガスやチリからできた、直径10kmほどの天体を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:小惑星</button>
+        <button class="q4-c" data-v="b">イ:微惑星</button>
+        <button class="q4-c" data-v="c">ウ:彗星</button>
+        <button class="q4-c" data-v="d">エ:衛星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。微惑星が衝突・合体をくり返して原始惑星になりました。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>微惑星の衝突のときに放出されたガスが、原始大気となった。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。【重要】ポイントです。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問5</span>木星型惑星は、地球型惑星に比べて半径が小さく、密度が大きい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 逆です。木星型惑星は半径が<b>大きく</b>、密度が<b>小さい</b>惑星です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問6</span>木星型惑星が巨大になった理由として正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:太陽に近く、高温だったから</button>
+        <button class="q4-c" data-v="b">イ:鉄やニッケルの核が大きかったから</button>
+        <button class="q4-c" data-v="c">ウ:太陽風でガスが集まったから</button>
+        <button class="q4-c" data-v="d">エ:低温で氷が加わって大質量の核ができ、その引力でガスを大量に取り込んだから</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。太陽から遠く低温なので水が氷となり、大きな核ができました。その引力で水素・ヘリウムを大量に取り込みました。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty1-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty1-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+
+
+<!-- ================================================== -->
+<!--  2 地球の誕生                                      -->
+<!-- ================================================== -->
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>地球の誕生</div>
+
+  <div class="stage challenge" data-ch-id="ty1-u2" data-target="#ty1-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty1-u2-readbox">
+      <h4>▶ 地球ができて、今の姿になるまで</h4>
+      <ol class="step-list">
+        <li><span class="sn">1</span><b><span class="kw-blank" data-a="原始地球">原始地球</span>の誕生</b>……直径10kmぐらいの<span class="kw-blank" data-a="微惑星">微惑星</span>の衝突と合体により、原始地球が誕生しました。(約<span class="kw-blank" data-a="46">46</span>億年前)</li>
+        <li><span class="sn">2</span><b>マグマの湖の発生</b>……衝突と合体を繰り返して大量の熱が生じ、地球の表面はとけて、マグマの湖がつくられました。</li>
+        <li><span class="sn">3</span><b><span class="kw-blank" data-a="原始大気">原始大気</span>の発生</b>……微惑星に含まれていた水・二酸化炭素・窒素などから原始大気が発生しました。</li>
+        <li><span class="sn">4</span><b><span class="kw-blank" data-a="マグマオーシャン">マグマオーシャン</span>の発生</b>……原始大気の密度は現在の大気の100倍以上で、微惑星の衝突によって生じた熱を閉じ込め、地表面を高温にしました。これにより、マグマの湖が広がり、地球はマグマの海(マグマオーシャン)におおわれました。</li>
+        <li><span class="sn">5</span><b>地表面の発生</b>……微惑星の衝突が少なくなり、地表の温度が下がると、マグマオーシャンは固まり、地表面が形成されました。</li>
+        <li><span class="sn">6</span><b><span class="kw-blank" data-a="原始海洋">原始海洋</span>の発生</b>……大気中の<span class="kw-blank" data-a="水蒸気">水蒸気</span>が上昇して雲をつくり、雨を降らせて、原始海洋ができました。(約<span class="kw-blank" data-a="40">40</span>億年前)</li>
+      </ol>
+      <p>原始海洋に大気中の<span class="kw-blank" data-a="二酸化炭素">二酸化炭素</span>が溶け込み、<span class="kw-blank" data-a="温室効果">温室効果</span>がおさまり、地表の温度が低下しました。雲は消えて空が晴れ、約40億年前に、現在の姿になったと考えられています。</p>
+
+      <div class="fig-ill"><img src="img/fig2-1_number.png" data-num="img/fig2-1_number.png" data-ans="img/fig2-1_answer.png" alt="図2-1 地球の誕生(46億年前 → 40億年前)" loading="lazy"><div class="caption">図2-1　地球の誕生(46億年前 → 40億年前)</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>微惑星の衝突・合体 → 原始地球(約46億年前)</li>
+        <li>原始大気が熱を閉じ込める → マグマオーシャン</li>
+        <li>冷えて地表ができる → 水蒸気が雨になり原始海洋(約40億年前)</li>
+        <li>海に二酸化炭素が溶け込み、温室効果がおさまった</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　次の文章を読んで、(　)内に適語をあてはめよ。</div>
+    <div class="passage">原始太陽ができ、直径10kmほどの( A )がつくられた。( A )が衝突・合体を繰り返し、原始地球が成長した。衝突・合体のときに生じる大量の熱で原始地球の表面にマグマの湖ができた。( A )に含まれていた水、二酸化炭素、窒素などから( B )がつくられた。( B )が熱を封じ込めたため、マグマの湖が拡大し、( C )がつくられた。( A )の衝突が少なくなると、地表面は冷え、( C )は固まり、地表を作った。大気中の( D )が上昇し、雲が作られ、大量の雨が降り、( E )ができた。( E )に大気中に大量にあった( F )がとけ、温室効果が現在の地球のようになった。地表は急激に気温が下がり、雲はうすくなり、晴天となった。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A 微惑星　B 原始大気　C マグマオーシャン　D 水蒸気　E 原始海洋　F 二酸化炭素</span></details>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　次の文章の(①)〜(⑮)にあてはまる語句・数値を答えよ。</div>
+    <div class="passage">
+      (①)億年前、星間ガスが収縮し、星間物質のほとんどは中心部に集まって(②)を形成した。そのまわりには、原始太陽系(③)と呼ばれる、回転するガスの円盤が形成された。<br>
+      原始太陽系星雲の中では、固体粒子が集積して、直径1〜10km程度の(④)が多数形成された。これらの微惑星が衝突・合体をくり返すことで(⑤)が誕生した。<br>
+      太陽の近くでは、ガスが吹き飛ばされた岩石の惑星である(⑥)型惑星が形成され、太陽から遠くでは原始惑星が原始太陽系星雲のガスを捕獲し(⑦)型惑星が形成された。さらに外側では、氷を主体とした(⑧)天体が形成された。<br>
+      (④)が衝突すると、莫大な熱エネルギーが発生し、微惑星や地球の表面は融解し、マグマとなった。マグマからは(⑨)、(⑩)、窒素などが火山ガスとして放出され(⑪)を形成した。二酸化炭素や水蒸気を多く含む原始大気では(⑫)が強くはたらき、地球表面は高温な状態が保たれ、地球の表面はマグマで覆われた。この状態を(⑬)という。<br>
+      (⑭)億年前には、(④)の衝突する回数が減り、地表の温度も低下し、大気中の水蒸気が雨として地表に降り注いで海が形成された。また、温度の低下に伴いマグマオーシャンも固結し陸が形成された。大量に放出された二酸化炭素は、(⑮)に溶け込み、石灰岩(炭酸カルシウム)として地殻に固定された。
+    </div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 46　② 原始太陽　③ 星雲(星間雲)　④ 微惑星　⑤ 原始惑星<br>⑥ 地球　⑦ 木星　⑧ 太陽系外縁　⑨⑩ 二酸化炭素・水蒸気<br>⑪ 原始大気　⑫ 温室効果　⑬ マグマオーシャン　⑭ 40　⑮ 海水</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>原始大気が熱を閉じ込めたことで、地球の表面全体がマグマにおおわれた状態を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:マグマオーシャン</button>
+        <button class="q4-c" data-v="b">イ:マグマだまり</button>
+        <button class="q4-c" data-v="c">ウ:原始海洋</button>
+        <button class="q4-c" data-v="d">エ:星間雲</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。マグマの海=マグマオーシャンです。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>原始大気の密度は、現在の大気の100倍以上あった。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。厚い原始大気が熱を閉じ込めました。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>原始海洋ができたのは、今から約46億年前である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 原始海洋ができたのは約<b>40</b>億年前です。46億年前は原始地球が誕生したころです。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問4</span>原始海洋に溶け込んで、温室効果をおさめた気体はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:酸素</button>
+        <button class="q4-c" data-v="b">イ:窒素</button>
+        <button class="q4-c" data-v="c">ウ:二酸化炭素</button>
+        <button class="q4-c" data-v="d">エ:ヘリウム</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。二酸化炭素は海水に溶け込み、やがて石灰岩(炭酸カルシウム)として固定されました。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問5</span>原始大気は、微惑星に含まれていた水・二酸化炭素・窒素などからできた。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty1-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty1-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+
+
+<!-- ================================================== -->
+<!--  3 地球型惑星                                      -->
+<!-- ================================================== -->
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>地球型惑星</div>
+
+  <div class="stage challenge" data-ch-id="ty1-u3" data-target="#ty1-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty1-u3-readbox">
+      <h4>▶ 地球型惑星の特徴</h4>
+      <p>地球型惑星は、小惑星帯(火星と木星の間にある、惑星になれなかった破片の集まり)より<span class="kw-blank" data-a="内">内</span>側に分布します。おもに<span class="kw-blank" data-a="岩石">岩石</span>と<span class="kw-blank" data-a="金属">金属</span>からなる微惑星が集積してできた惑星です。</p>
+      <p>木星型惑星に比べて赤道半径が小さく、平均密度が大きい惑星です。また、固体の表面をもち、自転周期が長いため偏平率(へんぺいりつ:つぶれ具合)が小さい。<span class="kw-blank" data-a="水星">水星</span>は太陽系の惑星の中で最も小さく、<span class="kw-blank" data-a="金星">金星</span>は地球とほぼ同じ大きさで、<span class="kw-blank" data-a="火星">火星</span>は地球の約半分程度です。</p>
+
+      <div class="planet-cards">
+        <div class="planet-card">
+          <h5>水星<small>半径 2440km</small></h5>
+          <ul>
+            <li>太陽に近くて小さいため、大気や水をもつことができない。</li>
+            <li>原始惑星の段階で冷えて収縮したため、大規模な崖がある。</li>
+            <li>微惑星との衝突でできた<span class="kw-blank" data-a="クレーター">クレーター</span>が、侵食を受けずにそのまま残っている。</li>
+          </ul>
+        </div>
+        <div class="planet-card">
+          <h5>金星<small>半径 6052km</small></h5>
+          <ul>
+            <li>地球と同じくらいの大きさ。</li>
+            <li>CO<sub>2</sub>(二酸化炭素)を主成分とする厚い大気(約<span class="kw-blank" data-a="90">90</span>気圧)がある。</li>
+            <li>大気の温室効果のため高温で、表面温度は約460℃。</li>
+            <li><span class="kw-blank" data-a="濃硫酸">濃硫酸</span>の雲がある。</li>
+            <li>自転の向きが地球と<span class="kw-blank" data-a="逆">逆</span>。</li>
+          </ul>
+        </div>
+        <div class="planet-card">
+          <h5>地球<small>半径 6378km</small></h5>
+          <ul>
+            <li>太陽との距離が適当で、大気や水をひきつける適度な重力がある。生命が存在できる領域=<span class="kw-blank" data-a="ハビタブルゾーン">ハビタブルゾーン</span>にある。</li>
+            <li>窒素と酸素を主成分とする大気、液体の水、生命が存在する。</li>
+            <li>惑星の中で最も<span class="kw-blank" data-a="密度">密度</span>が大きい。</li>
+          </ul>
+        </div>
+        <div class="planet-card">
+          <h5>火星<small>半径 3396km</small></h5>
+          <ul>
+            <li>自転周期や自転軸の傾きが地球と似ており、四季の変化がある。</li>
+            <li>大気はあるが地球よりかなり少なく、主成分はCO<sub>2</sub>。大気圧は地球の約6/1000。</li>
+            <li>表面にはクレーターのほか、火山地形、河川や峡谷の地形が見られる。かつて液体の水があったようです。</li>
+            <li>ドライアイスと氷からなる<span class="kw-blank" data-a="極冠">極冠</span>がある。</li>
+            <li>衛星は2個(フォボスとダイモス)。</li>
+            <li>表面が赤く見えるのは<span class="kw-blank" data-a="鉄">鉄</span>が酸化しているから。</li>
+            <li>半径は地球の約1/2。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="info-note"><span class="label">💡 衛星をもたない惑星</span>衛星をもたない惑星は、水星と金星だけです。</div>
+
+      <div class="fig-ill"><img src="img/fig3-1_number.png" data-num="img/fig3-1_number.png" data-ans="img/fig3-1_answer.png" alt="図3-1 地球型惑星4つの姿と大きさくらべ" loading="lazy"><div class="caption">図3-1　地球型惑星4つの姿と大きさくらべ</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>地球型惑星……小惑星帯より内側。岩石と金属でできている。半径が小さく密度が大きい</li>
+        <li>水星……最も小さい。大気なし。クレーターが残る</li>
+        <li>金星……地球とほぼ同じ大きさ。CO<sub>2</sub>の厚い大気(約90気圧)、温室効果で約460℃、自転が逆向き</li>
+        <li>地球……ハビタブルゾーン。密度が最大</li>
+        <li>火星……半径は地球の約1/2。CO<sub>2</sub>のうすい大気、極冠、四季あり、衛星2個</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 地球とほぼ同じ大きさの惑星はどれか。<br><details class="ans"><summary>答えを見る</summary><span class="a">金星</span></details></div>
+    <div class="rq">(2) 大気がほとんどない惑星はどれか。<br><details class="ans"><summary>答えを見る</summary><span class="a">水星</span></details></div>
+    <div class="rq">(3) 大気の主成分が窒素である惑星はどれか。<br><details class="ans"><summary>答えを見る</summary><span class="a">地球</span></details></div>
+    <div class="rq">(4) 自転の向きが他の惑星と逆になっている惑星はどれか。<br><details class="ans"><summary>答えを見る</summary><span class="a">金星</span></details></div>
+    <div class="rq">(5) 大気の主成分が二酸化炭素である惑星はどれか。2つ答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">金星・火星</span></details></div>
+    <div class="rq">(6) 生命の存在が確認されている惑星はどれか。また、太陽からの適度な距離と重力により生命体が存在できる領域を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">惑星名:地球　領域名:ハビタブルゾーン</span></details></div>
+    <div class="rq">(7) 季節変化のある惑星はどれか。2つ答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">地球・火星</span></details></div>
+    <div class="rq">(8) 地球型惑星を小さい順に並べよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">水星 → 火星 → 金星 → 地球</span></details></div>
+    <div class="rq">(9) 火星の半径は地球の約(　)分の1である。(　)に入る数は何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">2</span></details></div>
+    <div class="rq">(10) 密度が最も大きい惑星はどれか。<br><details class="ans"><summary>答えを見る</summary><span class="a">地球</span></details></div>
+    <div class="rq">(11) 金星は大気の主成分であるCO<sub>2</sub>におおわれており、温室効果により気温がかなり高い。① 表面温度は約何℃か。② 雲の成分は何か。③ 大気圧は地球の約何倍か。<br><details class="ans"><summary>答えを見る</summary><span class="a">① 約460℃　② 濃硫酸　③ 約90倍</span></details></div>
+    <div class="rq">(12) 衛星をもたない惑星をすべて書きなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">水星と金星</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>CO<sub>2</sub>の厚い大気の温室効果で、表面温度が約460℃にもなる惑星はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:水星</button>
+        <button class="q4-c" data-v="b">イ:金星</button>
+        <button class="q4-c" data-v="c">ウ:火星</button>
+        <button class="q4-c" data-v="d">エ:木星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。太陽に一番近いのは水星ですが、最も表面温度が高いのは温室効果のある金星です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>水星には厚い大気があるため、クレーターはほとんど残っていない。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 水星には大気や水がないため、クレーターが侵食されずにそのまま残っています。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>火星の表面が赤く見えるのは、鉄が酸化しているからである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。いわば「さびた鉄」の色です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問4</span>生命が存在できる、太陽からちょうどよい距離の領域を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:小惑星帯</button>
+        <button class="q4-c" data-v="b">イ:オールトの雲</button>
+        <button class="q4-c" data-v="c">ウ:エッジワース・カイパーベルト</button>
+        <button class="q4-c" data-v="d">エ:ハビタブルゾーン</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。地球はハビタブルゾーンにあるので、液体の水と生命が存在します。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問5</span>火星には衛星がない。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 火星にはフォボスとダイモスの2個の衛星があります。衛星がないのは水星と金星です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty1-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty1-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+
+
+<!-- ================================================== -->
+<!--  4 木星型惑星                                      -->
+<!-- ================================================== -->
+<div class="unit">
+  <div class="unit-title"><span class="num">4</span>木星型惑星</div>
+
+  <div class="stage challenge" data-ch-id="ty1-u4" data-target="#ty1-u4-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty1-u4-readbox">
+      <h4>▶ 木星型惑星の特徴</h4>
+      <p>木星型惑星は、小惑星帯(火星と木星の間にある、約70万個以上の惑星になれなかった破片の集まり)より外側に分布します。木星型惑星は、氷を含む微惑星が集積し、周囲のガスを集めて成長したため、地球型惑星に比べて赤道半径が<span class="kw-blank" data-a="大き">大き</span>く、平均密度が<span class="kw-blank" data-a="小さ">小さ</span>い。固体の表面をもたず、自転周期が<span class="kw-blank" data-a="短">短</span>いため偏平率が大きい。</p>
+      <p>質量が大きいため、多数の<span class="kw-blank" data-a="衛星">衛星</span>や<span class="kw-blank" data-a="環(リング)">環(リング)</span>をもつものが多い。<b>木星</b>は太陽系最大の惑星です。</p>
+
+      <div class="planet-cards">
+        <div class="planet-card">
+          <h5>木星<small>半径 71492km</small></h5>
+          <ul>
+            <li>太陽系最大の惑星。半径は地球の約<span class="kw-blank" data-a="11">11</span>倍。</li>
+            <li>質量の大部分が<span class="kw-blank" data-a="水素">水素</span>で、残りのほとんどは<span class="kw-blank" data-a="ヘリウム">ヘリウム</span>。太陽の元素組成によく似ている。</li>
+            <li>表面では激しい対流運動があり、縞模様や<span class="kw-blank" data-a="大赤斑">大赤斑</span>が見られる。</li>
+            <li>多数の衛星があり、衛星の<span class="kw-blank" data-a="イオ">イオ</span>には活火山がある。リングがある。</li>
+          </ul>
+        </div>
+        <div class="planet-card">
+          <h5>土星<small>半径 60268km</small></h5>
+          <ul>
+            <li>半径は地球の約9倍。</li>
+            <li>太陽系で最も密度が小さく(0.69g/cm³)、最も偏平率が大きい惑星。</li>
+            <li>氷や岩石の破片が多数集まってできた、厚さ1km以下のリングが見られる。</li>
+            <li>衛星の数は60以上。</li>
+          </ul>
+        </div>
+        <div class="planet-card">
+          <h5>天王星<small>半径 25559km</small></h5>
+          <ul>
+            <li>赤い光を吸収する<span class="kw-blank" data-a="メタン">メタン</span>を大気に含むため、青色に見える。</li>
+            <li>自転軸の傾きが約90°で、横倒しになっている。</li>
+            <li>衛星の数は27個。岩石の核のまわりには氷がある。リングがある。</li>
+          </ul>
+        </div>
+        <div class="planet-card">
+          <h5>海王星<small>半径 24764km</small></h5>
+          <ul>
+            <li>大気中に含まれるメタンが赤い光を吸収するため、青色に見える。</li>
+            <li>縞模様や大きな<span class="kw-blank" data-a="黒斑">黒斑</span>が見られ、激しい大気の運動がある。</li>
+            <li>木星型惑星の中で最も密度が大きく、最も小さい惑星。</li>
+            <li>岩石の核のまわりには氷があり、巨大な氷の惑星。リングがある。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="fig-ill"><img src="img/fig4-1_number.png" data-num="img/fig4-1_number.png" data-ans="img/fig4-1_answer.png" alt="図4-1 木星型惑星4つの姿と特徴" loading="lazy"><div class="caption">図4-1　木星型惑星4つの姿と特徴</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>木星型惑星……小惑星帯より外側。水素・ヘリウムが主成分。半径が大きく密度が小さい。自転が速く偏平率が大きい</li>
+        <li>木星……太陽系最大(半径は地球の約11倍)、大赤斑、衛星イオに活火山</li>
+        <li>土星……密度が最小(0.69g/cm³=水に浮く!)、偏平率が最大、大きなリング</li>
+        <li>天王星……自転軸が横倒し、メタンで青く見える</li>
+        <li>海王星……メタンで青い、黒斑、木星型の中で最も小さく密度が大きい</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習5　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 木星型惑星を半径が大きいものから順に書きなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">木星 → 土星 → 天王星 → 海王星</span></details></div>
+    <div class="rq">(2) 語群から選んで書きなさい。(何度使ってもよい)
+      <div class="passage">木星型惑星は、( ① )の表面をもたず、地球型惑星に比べて自転周期が( ② )ため、偏平率が( ③ )。また、木星型惑星は、ガス成分の多い( ④ )と( ⑤ )、岩石や氷の核の比率が大きい( ⑥ )と( ⑦ )の2つに分けることができる。</div>
+      <div class="gogun">【語群】固体　液体　気体　大きい　小さい　長い　短い　木星　土星　海王星　天王星</div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">① 固体　② 短い　③ 大きい　④⑤ 木星・土星　⑥⑦ 天王星・海王星</span></details>
+    </div>
+    <div class="rq">(3) 木星型惑星について、次の1)〜6)に答えよ。<br>
+      1) 平均密度の最も小さい惑星はどれか。　<details class="ans"><summary>答え</summary><span class="a">土星(0.69g/cm³)</span></details><br>
+      2) 偏平率の最も大きい惑星はどれか。　<details class="ans"><summary>答え</summary><span class="a">土星</span></details><br>
+      3) 自転軸がほぼ横倒しになっている惑星はどれか。　<details class="ans"><summary>答え</summary><span class="a">天王星</span></details><br>
+      4) 大気に含まれるメタンにより、青色に見える惑星はどれか。2つ答えよ。　<details class="ans"><summary>答え</summary><span class="a">天王星・海王星</span></details><br>
+      5) 太陽系最大の惑星はどれか。　<details class="ans"><summary>答え</summary><span class="a">木星</span></details><br>
+      6) 環(リング)をもつ惑星はどれか。すべて答えよ。　<details class="ans"><summary>答え</summary><span class="a">木星・土星・天王星・海王星</span></details>
+    </div>
+    <div class="rq">(4) 次の文の空欄に適する語句を下の語群から選んで答えよ。
+      <div class="passage">木星や土星の表面に見える縞模様は、( ① )の運動によるもので、土星の環は( ② )や( ③ )の粒子でできている。天王星と海王星は、木星や土星に比べてガスが少なく、中心部の岩石や( ④ )でできた核の比率が( ⑤ )。また、天王星や海王星は青っぽく見えるが、これは大気に含まれる( ⑥ )が赤い光を吸収するためである。</div>
+      <div class="gogun">【語群】地殻　海洋　大気　ガス　液体　氷　岩石　大きい　小さい　水素　ヘリウム　窒素　二酸化炭素　酸素　メタン</div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">① 大気　②③ 氷・岩石　④ 氷　⑤ 大きい　⑥ メタン</span></details>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>太陽系で最も密度が小さい惑星はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:木星</button>
+        <button class="q4-c" data-v="b">イ:土星</button>
+        <button class="q4-c" data-v="c">ウ:天王星</button>
+        <button class="q4-c" data-v="d">エ:海王星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。土星の密度は0.69g/cm³で、水(1g/cm³)より小さいのです。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>天王星は、自転軸が約90°傾いて横倒しになっている。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>木星型惑星の自転周期は、地球型惑星より長い。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 木星型惑星の自転周期は<b>短い</b>(1日未満)。そのため偏平率が大きくなります。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問4</span>天王星と海王星が青く見える理由はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:表面が海でおおわれているから</button>
+        <button class="q4-c" data-v="b">イ:大気に酸素が多いから</button>
+        <button class="q4-c" data-v="c">ウ:大気中のメタンが赤い光を吸収するから</button>
+        <button class="q4-c" data-v="d">エ:表面の鉄が酸化しているから</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。赤い光が吸収され、残った青い光が見えます。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問5</span>木星の衛星イオには、活火山がある。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty1-u4" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty1-u4')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+
+
+<!-- ================================================== -->
+<!--  5 太陽系の構造(小天体)                            -->
+<!-- ================================================== -->
+<div class="unit">
+  <div class="unit-title"><span class="num">5</span>太陽系の構造と小さな天体</div>
+
+  <div class="stage challenge" data-ch-id="ty1-u5" data-target="#ty1-u5-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ty1-u5-readbox">
+      <h4>▶ 太陽系の天体</h4>
+      <p>太陽を中心とした天体の集まりを<span class="kw-blank" data-a="太陽系">太陽系</span>といいます。8つの惑星のほかに、次のような小さな天体があります。</p>
+
+      <div class="fig-ill"><img src="img/fig5-1_number.png" data-num="img/fig5-1_number.png" data-ans="img/fig5-1_answer.png" alt="図5-1 太陽系の全体図" loading="lazy"><div class="caption">図5-1　太陽系の全体図</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="小惑星">小惑星</span></span>……大部分が火星と木星の間にある小天体で、直径10km以下のものがほとんどです。太陽系が形成されたころの微惑星や原始惑星がもとになっていると考えられています。</li>
+        <li><span class="t"><span class="kw-blank" data-a="太陽系外縁天体">太陽系外縁天体</span></span>……海王星の軌道よりも外側を公転する天体です。直径100kmを超えるものが1000個以上見つかっています。特に、大きくて球形をしたものを<span class="kw-blank" data-a="冥王星型天体">冥王星型天体</span>といい、冥王星やエリスなどがあります。</li>
+        <li><span class="t"><span class="kw-blank" data-a="彗星">彗星</span></span>……太陽の周囲を楕円軌道で公転する、直径数kmの塵や岩石を含む氷のかたまりです。太陽に近づくと太陽風を受け、表面からガスを噴出し、太陽と反対方向に尾を引きます。公転周期が200年以上の<span class="kw-blank" data-a="長周期彗星">長周期彗星</span>と、それより短い<span class="kw-blank" data-a="短周期彗星">短周期彗星</span>とがあります。
+          <br>・短周期彗星……公転周期が200年以内。ふるさとは、冥王星と同じあたりにある<b>エッジワース・カイパーベルト</b>と考えられています。
+          <br>・長周期彗星……公転周期が200年以上。ふるさとは、氷が主体の天体が多くあると考えられている<b>オールトの雲</b>と考えられています。</li>
+      </ul>
+
+      <div class="fig-ill"><img src="img/fig5-2_number.png" data-num="img/fig5-2_number.png" data-ans="img/fig5-2_answer.png" alt="図5-2 彗星のつくり" loading="lazy"><div class="caption">図5-2　彗星のつくり</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="隕石">隕石</span></span>……微小な天体(小惑星のかけらなど)が地球の大気に突入し、地上に落下したもので、岩石や鉄からできています。大きな隕石が落下すると<span class="kw-blank" data-a="クレーター">クレーター</span>をつくります。</li>
+        <li><span class="t"><span class="kw-blank" data-a="流星">流星</span></span>……砂粒程度の微粒子が大気圏内で発光する現象です。彗星が軌道上に残した塵は、毎年決まった時期に多数の流星として観測され、<span class="kw-blank" data-a="流星群">流星群</span>と呼ばれます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="オールトの雲">オールトの雲</span></span>……太陽から数万天文単位の距離には、長周期彗星の<span class="kw-blank" data-a="遠日点">遠日点</span>(太陽から最も離れる点)が集中し、太陽系を球状に取り囲むように分布していると考えられています。この領域をオールトの雲と呼びます。</li>
+        <li><span class="t"><span class="kw-blank" data-a="エッジワース・カイパーベルト">エッジワース・カイパーベルト</span></span>……短周期彗星のほとんどは、惑星の公転面と重なる平面上を公転し、太陽系の外縁部まで円盤状に分布していると考えられています。海王星より外側で、30天文単位から50天文単位の領域をエッジワース・カイパーベルトといいます。</li>
+      </ul>
+
+      <div class="fig-ill"><img src="img/fig5-3_number.png" data-num="img/fig5-3_number.png" data-ans="img/fig5-3_answer.png" alt="図5-3 エッジワース・カイパーベルトとオールトの雲" loading="lazy"><div class="caption">図5-3　エッジワース・カイパーベルトとオールトの雲</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+
+      <div class="fig-ill"><img src="img/fig5-4_number.png" data-num="img/fig5-4_number.png" data-ans="img/fig5-4_answer.png" alt="図5-4 流星と隕石" loading="lazy"><div class="caption">図5-4　流星と隕石</div><button class="fig-toggle" type="button" onclick="toggleFigAnswer(this)">👀 ①②③…の答えを見る</button></div>
+
+      <h4>▶ 太陽系の天体のデータ</h4>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th colspan="2"></th><th>太陽からの平均距離<br>(天文単位)</th><th>赤道半径<br>(地球=1)</th><th>平均密度<br>(g/cm³)</th><th>公転周期<br>(年)</th><th>自転周期<br>(日)</th><th>衛星の数</th></tr></thead>
+        <tbody>
+          <tr><th rowspan="8">惑星</th><td>水星</td><td>0.387</td><td>0.38</td><td>5.43</td><td>0.241</td><td>58.65</td><td>0</td></tr>
+          <tr><td>金星</td><td>0.723</td><td>0.95</td><td>5.24</td><td>0.615</td><td>243.02</td><td>0</td></tr>
+          <tr><td>地球</td><td>1.000</td><td>1(6378km)</td><td>5.52</td><td>1.000</td><td>0.9973</td><td>1</td></tr>
+          <tr><td>火星</td><td>1.524</td><td>0.53</td><td>3.93</td><td>1.880</td><td>1.0260</td><td>2</td></tr>
+          <tr><td>木星</td><td>5.203</td><td>11.21</td><td>1.33</td><td>11.862</td><td>0.414</td><td>67</td></tr>
+          <tr><td>土星</td><td>9.555</td><td>9.45</td><td>0.69</td><td>29.458</td><td>0.444</td><td>65</td></tr>
+          <tr><td>天王星</td><td>19.218</td><td>4.01</td><td>1.27</td><td>84.022</td><td>0.718</td><td>27</td></tr>
+          <tr><td>海王星</td><td>30.110</td><td>3.88</td><td>1.64</td><td>164.774</td><td>0.671</td><td>14</td></tr>
+          <tr><th>小惑星</th><td>ケレス</td><td>2.767</td><td>0.08</td><td>2.3</td><td>4.60</td><td>0.378</td><td>―</td></tr>
+          <tr><th rowspan="2">太陽系<br>外縁天体</th><td>冥王星</td><td>39.72</td><td>0.18</td><td>1.8</td><td>248</td><td>6.39</td><td>5</td></tr>
+          <tr><td>エリス</td><td>67.84</td><td>0.19</td><td>2.3</td><td>560</td><td>―</td><td>1</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="info-note"><span class="label">💡 天文単位とは?</span>太陽と地球の平均距離(約1億5000万km)を「1天文単位」とする距離の単位です。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>小惑星……大部分が火星と木星の間。微惑星や原始惑星の生き残り</li>
+        <li>太陽系外縁天体……海王星より外側。冥王星・エリス(冥王星型天体)</li>
+        <li>彗星……氷のかたまり。太陽と反対側に尾をのばす。短周期(200年以内)と長周期(200年以上)</li>
+        <li>短周期彗星のふるさと→エッジワース・カイパーベルト(円盤状)/長周期彗星のふるさと→オールトの雲(球状)</li>
+        <li>隕石……地上に落ちたもの(クレーターをつくる)/流星……大気圏で光る/流星群……彗星の残した塵</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習6　次の各問いに答えよ。</div>
+    <div class="rq">(1) 地球型惑星を4つ書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">水星・金星・地球・火星</span></details></div>
+    <div class="rq">(2) 地球型惑星について、次の(　)内に適語をあてはめよ。<br>
+      1) 地球の直径とほぼ等しい大きさで、大気の主成分は( A )である。( A )の( B )効果があり、温暖化現象が起きていて、表面温度は460℃にもなる。この惑星は( C )である。<br>
+      <details class="ans"><summary>答えを見る</summary><span class="a">A 二酸化炭素　B 温室　C 金星</span></details><br>
+      2) 地球の直径の約0.38倍で、大気はほとんどなく、自転が約59日と長いので、昼は400℃以上になり、夜は-180℃以下となる。この惑星は( D )である。<br>
+      <details class="ans"><summary>答えを見る</summary><span class="a">D 水星</span></details><br>
+      3) 地球の直径の約1/2の大きさである。大気の主成分は( E )で、小さな天体が衝突した跡の( F )がみられる。両極にドライアイスでできた極冠がみられる。この惑星は( G )である。<br>
+      <details class="ans"><summary>答えを見る</summary><span class="a">E 二酸化炭素　F クレーター　G 火星</span></details>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習7　次の①〜⑫の説明文が表す天体の名称を{ }から選び、記入せよ。</div>
+    <div class="gogun">{ 小惑星・太陽系外縁天体・彗星・火星・水星・木星・金星・土星・天王星・海王星・隕石・衛星 }</div>
+    <div class="passage">
+      ① 大気や水がないため、月と同じように表面に多くのクレーターが侵食されずに残っている。<br>
+      ② ほとんどが水素とヘリウムで占められており、小さな岩石や氷の粒からなるリングをもつ。惑星の中で最も平均密度が小さい。<br>
+      ③ 地球と同様に自転軸が公転面に対して傾いていることから四季がある。極には氷があると考えられ白く輝いている。<br>
+      ④ 赤道面が公転面に対して90°以上傾いていて、自転軸が横倒しになっている。<br>
+      ⑤ 大気の主成分がCO<sub>2</sub>で、表面温度が460℃に達している。大気圧は地球の約90倍。<br>
+      ⑥ 表面には大気の流れによってできた縞模様が見られ、大気の主成分は水素とヘリウムである。また、質量・半径が最大である。<br>
+      ⑦ 惑星のまわりを公転している。現在150個以上が知られている。<br>
+      ⑧ 太陽系の最も外側を公転している惑星である。表面は濃い青色で激しく大気が動いている。<br>
+      ⑨ 惑星間空間にある固体物質が地球に近づき、燃え尽きずに地球に落下したもの。<br>
+      ⑩ 太陽に近づくと核の物質が温められて気化し、コマや長い尾を形成する天体。<br>
+      ⑪ 大多数は火星と木星の間にあり、現在発見されているものだけで数十万個以上ある天体。<br>
+      ⑫ 太陽のまわりを公転している天体のうち、海王星より外側の軌道を公転している。
+    </div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 水星　② 土星　③ 火星　④ 天王星　⑤ 金星　⑥ 木星<br>⑦ 衛星　⑧ 海王星　⑨ 隕石　⑩ 彗星　⑪ 小惑星　⑫ 太陽系外縁天体</span></details>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習8　次の図は太陽系の図である。</div>
+    <div class="fig-real"><img src="img/renshu6_taiyoukei.png" alt="太陽系の図(①〜④)"><div class="caption">太陽系の図</div></div>
+    <div class="rq">(1) 短周期彗星の遠日点(太陽から最も離れる点)となる場合が多く、海王星から外側の30天文単位から50天文単位の範囲の、小天体が数多く存在する①の空間を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">エッジワース・カイパーベルト</span></details></div>
+    <div class="rq">(2) ①の先にある、長周期彗星の遠日点と考えられている、太陽系を球状に囲むように氷を主体とした小天体が多数分布している②の部分を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">オールトの雲</span></details></div>
+    <div class="rq">(3) 海王星の軌道の外側にある、直径100kmを超える1000個以上の③の天体を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">太陽系外縁天体</span></details></div>
+    <div class="rq">(4) 火星と木星の軌道の間にある、惑星になれなかった天体の破片の集まりで、数は30万個以上ある。小さいものが地球に隕石となって降ってくることがある。④を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">小惑星</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>小惑星の大部分が存在するのはどこか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:火星と木星の間</button>
+        <button class="q4-c" data-v="b">イ:木星と土星の間</button>
+        <button class="q4-c" data-v="c">ウ:地球と火星の間</button>
+        <button class="q4-c" data-v="d">エ:海王星の外側</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。火星と木星の間の「小惑星帯」に多く集まっています。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>彗星の尾は、太陽のある方向にのびる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 太陽風に吹き流されるので、尾は太陽と<b>反対</b>方向にのびます。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問3</span>長周期彗星のふるさとと考えられ、太陽系を球状に取り囲む領域を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:小惑星帯</button>
+        <button class="q4-c" data-v="b">イ:ハビタブルゾーン</button>
+        <button class="q4-c" data-v="c">ウ:エッジワース・カイパーベルト</button>
+        <button class="q4-c" data-v="d">エ:オールトの雲</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。エッジワース・カイパーベルトは円盤状で、短周期彗星のふるさとです。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>流星群は、彗星が軌道上に残した塵が地球の大気に飛び込んで光るものである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。そのため毎年決まった時期に見られます。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問5</span>冥王星やエリスのように、海王星より外側を回る大きく球形の天体を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:木星型惑星</button>
+        <button class="q4-c" data-v="b">イ:冥王星型天体</button>
+        <button class="q4-c" data-v="c">ウ:小惑星</button>
+        <button class="q4-c" data-v="d">エ:長周期彗星</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。太陽系外縁天体のうち、大きく球形のものを冥王星型天体といいます。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ty1-u5" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ty1-u5')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+
+
+<!-- ================================================== -->
+<!--  実戦問題                                          -->
+<!-- ================================================== -->
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(センター試験・大学入試)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">選択肢をタップすると、すぐに正解と解説が出ます。全部答えると、最後に正解数が表示されます。</p>
+
+  <h4>【実戦問題1】</h4>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">原始太陽はおよそ46億年前、銀河系の片隅で星間物質が収縮し誕生した。一方、原始太陽に取り込まれなかった星間物質はそのまわりを回りながら円盤状に集積し、原始太陽系星雲が形成された。星間物質の中には固体成分も含まれており、これらの固体成分は岩石主体と氷主体に大別される。</div>
+
+  <div class="q4" data-correct="a">
+    <div class="q4-stem"><span class="q4-num">1-(1)</span>次の図は惑星の公転軌道面を横から見た模式図であり、●は原始太陽、☀は現在の太陽を表し、灰色の部分は原始太陽系星雲の広がりを示している。原始太陽系星雲のようすと、現在の太陽系のようすを表したものとして最も適当なものを選べ。
+      <div class="fig-real"><img src="img/jissen1_seiun.png" alt="原始太陽系星雲と現在の太陽系の模式図①〜④"></div></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">①</button>
+      <button class="q4-c" data-v="b">②</button>
+      <button class="q4-c" data-v="c">③</button>
+      <button class="q4-c" data-v="d">④</button>
+    </div>
+    <div class="q4-exp">正解は<strong>①</strong>。太陽に近い側は高温なので岩石主体、遠い側は低温なので氷主体になります。現在は、内側に地球型惑星、外側に木星型惑星が並びます。</div>
+  </div>
+
+  <div class="q4" data-correct="a">
+    <div class="q4-stem"><span class="q4-num">1-(2)</span>原始太陽系星雲の中で、固体成分(塵)が衝突と合体をくり返しながら、直径10km程度に成長した天体として最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 微惑星</button>
+      <button class="q4-c" data-v="b">② 彗星</button>
+      <button class="q4-c" data-v="c">③ 流星</button>
+      <button class="q4-c" data-v="d">④ 準惑星</button>
+    </div>
+    <div class="q4-exp">正解は<strong>①</strong>。微惑星が衝突・合体をくり返して原始惑星になりました。</div>
+  </div>
+
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> 表1は、太陽系の8つの惑星の中から4つを選んでまとめたものである。惑星A〜Dは地球型惑星と木星型惑星を2つずつ含み、赤道半径の小さい順で並べている。</p>
+  <div class="fig-real"><img src="img/jissen1_hyo1.png" alt="表1 太陽系の惑星の諸量"></div>
+
+  <div class="q4" data-correct="d">
+    <div class="q4-stem"><span class="q4-num">2-(1)</span>図1は、地球と惑星Aの公転軌道を模式的に示している。地球と惑星Aの距離が最も大きくなる位置にあるときの距離[天文単位]として最も適当なものを選べ。
+      <div class="fig-real"><img src="img/jissen1_zu1.png" alt="図1 地球、惑星Aの公転軌道の模式図"></div></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 0.5天文単位</button>
+      <button class="q4-c" data-v="b">② 1.0天文単位</button>
+      <button class="q4-c" data-v="c">③ 1.8天文単位</button>
+      <button class="q4-c" data-v="d">④ 2.5天文単位</button>
+    </div>
+    <div class="q4-exp">正解は<strong>④</strong>。地球と惑星A(火星)が太陽をはさんで反対側にあるとき、距離は 1 + 1.5 = 2.5天文単位で最大になります。
+      <div class="fig-real"><img src="img/jissen1_kaisetsu.png" alt="解説図" style="max-height:220px;"></div></div>
+  </div>
+
+  <div class="q4" data-correct="b">
+    <div class="q4-stem"><span class="q4-num">2-(2)</span>太陽系には小惑星が存在し、大多数は小惑星帯と呼ばれる領域に分布している。小惑星帯が存在する領域として最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 惑星Aと惑星Bの公転軌道の間</button>
+      <button class="q4-c" data-v="b">② 惑星Aと惑星Dの公転軌道の間</button>
+      <button class="q4-c" data-v="c">③ 惑星Cと惑星Dの公転軌道の間</button>
+      <button class="q4-c" data-v="d">④ 惑星Bの公転軌道より内側</button>
+    </div>
+    <div class="q4-exp">正解は<strong>②</strong>。Aは火星、Bは金星、Cは土星、Dは木星です。小惑星帯は火星と木星の間にあります。</div>
+  </div>
+
+  <div class="q4" data-correct="a">
+    <div class="q4-stem"><span class="q4-num">2-(3)</span>小惑星探査機はやぶさは、太陽系の起源を探るために、小惑星イトカワからサンプルを持ち帰った(図2)。これに関連して、太陽系の形成について述べた文として最も適当なものを選べ。
+      <div class="fig-ill"><img src="img/fig2_hayabusa.jpg" alt="小惑星イトカワに着陸する「はやぶさ」の想像図" loading="lazy"><div class="caption">図2　小惑星イトカワに着陸する「はやぶさ」の想像図(はやぶさ1号は小惑星イトカワに着陸し、サンプルを持ち帰りました)</div></div></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 原始太陽系星雲の形は円盤状であり、現在の惑星の軌道はそれに沿っている。</button>
+      <button class="q4-c" data-v="b">② 微惑星は主に原始惑星同士が衝突した時の破片で形成されたものである。</button>
+      <button class="q4-c" data-v="c">③ 原始太陽系星雲は主に酸素とヘリウムで構成されていた。</button>
+      <button class="q4-c" data-v="d">④ 惑星を構成する鉄のような重い元素は惑星の形成過程でつくられた。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>①</strong>。<span class="k">② 微惑星が衝突・合体して原始惑星ができた(順序が逆)。③ 主成分は水素とヘリウム。④ 鉄などの重い元素は、太陽系ができる前の恒星の中でつくられたもの。</span></div>
+  </div>
+
+  <div class="q4" data-correct="b">
+    <div class="q4-stem"><span class="q4-num">2-(4)</span>地球型惑星と木星型惑星の共通点として最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 惑星表面は固体である。</button>
+      <button class="q4-c" data-v="b">② 惑星内部は層構造を形成している。</button>
+      <button class="q4-c" data-v="c">③ 惑星の中心にいくほど密度が小さくなっている。</button>
+      <button class="q4-c" data-v="d">④ 主要な大気成分は酸素である。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>②</strong>。どちらも内部は層構造です。<span class="k">① 木星型惑星には固体の表面がない。③ 中心ほど密度は大きい。④ 酸素が多いのは地球だけ。</span></div>
+  </div>
+
+  <h4 style="margin-top:26px;">【実戦問題2】</h4>
+
+  <div class="q4" data-correct="d">
+    <div class="q4-stem"><span class="q4-num">1</span>太陽系の惑星について述べた文として最も適当なものを選べ。<span class="src">センター</span></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 地球型惑星は、木星型惑星に比べて多くの衛星をもつ。</button>
+      <button class="q4-c" data-v="b">② 木星型惑星が進化すると、惑星状星雲になる。</button>
+      <button class="q4-c" data-v="c">③ 木星型惑星の表面には、多数のクレーターが存在する。</button>
+      <button class="q4-c" data-v="d">④ 地球型惑星の質量は、木星型惑星に比べて小さい。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>④</strong>。地球型惑星は木星型惑星よりも密度は大きいが、半径が小さいため質量は小さい。<span class="k">① 地球型惑星は衛星が少ない。② 惑星状星雲とは、太陽などの恒星が赤色巨星から白色わい星へと進化する途中でガスを放出している姿。③ 木星型惑星の表面はガスなので、クレーターはない。</span></div>
+  </div>
+
+  <div class="q4" data-correct="b">
+    <div class="q4-stem"><span class="q4-num">2</span>太陽系の天体について述べた文として<b>誤っているもの</b>を選べ。<span class="src">センター</span></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 地球型惑星はおもに岩石からなる小型の惑星で、木星型惑星はガスを大量に含む大型の惑星である。</button>
+      <button class="q4-c" data-v="b">② 小惑星の大部分は木星と土星の間に存在するが、地球軌道より内側まで入ってくるものもある。</button>
+      <button class="q4-c" data-v="c">③ 彗星は太陽に近づくと暖められて気化し、頭部(コマ)や長い尾部を形成する。</button>
+      <button class="q4-c" data-v="d">④ 海王星の外側には1000個をこえる小天体が発見されており、太陽系外縁天体とよばれる。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>②</strong>。小惑星の大部分は<b>火星と木星の間</b>にある小惑星帯に存在します。</div>
+  </div>
+
+  <div class="q4" data-correct="c">
+    <div class="q4-stem"><span class="q4-num">3</span>惑星の大気について述べた文として<b>誤っているもの</b>を選べ。<span class="src">センター</span></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 木星の大気の主成分は水素とヘリウムであり、アンモニアやメタンも含まれている。</button>
+      <button class="q4-c" data-v="b">② 地球の大気の酸素は、原始大気にほとんど含まれていなかったが、生物の光合成により、長い時間をかけて生成された。</button>
+      <button class="q4-c" data-v="c">③ 太陽に近い金星では、大気の大部分が太陽風によって吹き飛ばされ、現在の大気の圧力は1気圧以下である。</button>
+      <button class="q4-c" data-v="d">④ 火星では大気を引きとめておく重力が小さく、現在の大気の圧力は1気圧以下である。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>③</strong>。金星は厚い大気におおわれ、地表の気圧は約90気圧です。(火星は約0.006気圧 → 覚えておきましょう)</div>
+  </div>
+
+  <div class="q4" data-correct="d">
+    <div class="q4-stem"><span class="q4-num">4</span>惑星における水に関する文として最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 金星の表面温度は温室効果により約500℃になるので、水はすべて蒸発して水蒸気となり、大気の主成分として存在している。</button>
+      <button class="q4-c" data-v="b">② 木星は太陽系最大の惑星であり、水の氷からなる厚い層におおわれていて、表面にはいく筋もの縞模様やひび割れがみられる。</button>
+      <button class="q4-c" data-v="c">③ 火星は大気をとどめておくことができるが、太陽からの距離が離れているため、その表面に液体の水が存在したことがない。</button>
+      <button class="q4-c" data-v="d">④ 地球では、大気中にあった水蒸気が凝結して大量の雨が降ったことにより、その表面に原始の海が形成された。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>④</strong>。マグマオーシャンの時期から地表の温度が下がり、水蒸気が凝結して雨となり、原始の海ができました。<span class="k">① 金星の大気の主成分は二酸化炭素。② 木星の表面はおもに水素とヘリウムの大気で、縞模様は大気の流れがつくる渦。③ 火星には液体の水が存在した痕跡が見つかっている。</span></div>
+  </div>
+
+  <p style="font-size:14.5px;margin-top:18px;"><b>5.</b> 太陽系のおもな惑星の性質を次の表に示した。<span class="src">センター</span></p>
+  <div class="scroll-x">
+  <table class="tbl small">
+    <thead><tr><th></th><th>赤道半径<br>(km)</th><th>質量<br>(地球=1)</th><th>平均密度<br>(g/cm³)</th><th>現在の大気の<br>おもな成分</th><th>表面温度<br>(℃)</th></tr></thead>
+    <tbody>
+      <tr><th>水星</th><td>2440</td><td>0.055</td><td>5.4</td><td>―</td><td>-170〜+350</td></tr>
+      <tr><th>金星</th><td>6052</td><td>0.82</td><td>5.2</td><td>二酸化炭素</td><td>+460</td></tr>
+      <tr><th>地球</th><td>6378</td><td>1.00</td><td>5.5</td><td>窒素・酸素</td><td>+15</td></tr>
+      <tr><th>火星</th><td>3396</td><td>ア</td><td>3.9</td><td>二酸化炭素</td><td>-60</td></tr>
+      <tr><th>木星</th><td>71492</td><td>317.8</td><td>1.3</td><td>水素・ヘリウム</td><td>-120</td></tr>
+      <tr><th>土星</th><td>60268</td><td>95.2</td><td>0.7</td><td>水素・ヘリウム</td><td>-180</td></tr>
+      <tr><th>天王星</th><td>25559</td><td>14.5</td><td>1.3</td><td>水素・ヘリウム</td><td>-210</td></tr>
+      <tr><th>海王星</th><td>24764</td><td>17.2</td><td>1.6</td><td>水素・ヘリウム</td><td>-220</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="q4" data-correct="b">
+    <div class="q4-stem"><span class="q4-num">5-(1)</span>火星の質量は地球のおよそ何倍か。表の ア に入る数値として最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 0.05</button>
+      <button class="q4-c" data-v="b">② 0.1</button>
+      <button class="q4-c" data-v="c">③ 0.5</button>
+      <button class="q4-c" data-v="d">④ 5.0</button>
+    </div>
+    <div class="q4-exp">正解は<strong>②</strong>。球の質量 = 密度 × 4/3 π R³ なので、<br>火星 ÷ 地球 = (3.9 × 3396³) ÷ (5.5 × 6378³) ≒ 0.1倍。<span class="k">火星の半径は地球の約1/2、質量は約1/10と覚えておきましょう。(原題の選択肢は①〜⑥で、⑤5.0・⑥10.0もあります)</span></div>
+  </div>
+
+  <div class="q4" data-correct="d">
+    <div class="q4-stem"><span class="q4-num">5-(2)</span>地球型惑星の平均密度が大きく、木星型惑星の平均密度が小さい理由として最も適当な組合せを選べ。
+      <table class="combo-tbl">
+        <tr><th></th><th>地球型惑星</th><th>木星型惑星</th></tr>
+        <tr><td>①</td><td>岩石からなる核が大部分を占めている</td><td>アンモニアが大部分を占めている</td></tr>
+        <tr><td>②</td><td>鉄などからなるマントルが大部分を占めている</td><td>ヘリウムが大部分を占めている</td></tr>
+        <tr><td>③</td><td>鉄などからなる核が大部分を占めている</td><td>岩石が大部分を占めている</td></tr>
+        <tr><td>④</td><td>岩石などからなるマントルが大部分を占めている</td><td>水素が大部分を占めている</td></tr>
+      </table></div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">①</button>
+      <button class="q4-c" data-v="b">②</button>
+      <button class="q4-c" data-v="c">③</button>
+      <button class="q4-c" data-v="d">④</button>
+    </div>
+    <div class="q4-exp">正解は<strong>④</strong>。地球型惑星はおもに岩石(地殻とマントル)と金属(核)でできているため、水素などの軽いガスが大部分を占める木星型惑星よりも平均密度が大きくなります。</div>
+  </div>
+
+  <div class="q4" data-correct="c">
+    <div class="q4-stem"><span class="q4-num">5-(3)</span>惑星の表面温度が違う理由として最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 惑星の表面重力の強さ</button>
+      <button class="q4-c" data-v="b">② 太陽からの重力の強さ</button>
+      <button class="q4-c" data-v="c">③ 太陽からの距離</button>
+      <button class="q4-c" data-v="d">④ 惑星の質量</button>
+    </div>
+    <div class="q4-exp">正解は<strong>③</strong>。表面温度はおもに太陽からの距離で決まります。なお、大気の成分にも左右されます。金星が高温なのは、太陽に近いことと、二酸化炭素の温室効果のためです。<span class="k">(原題の選択肢は①〜⑤で、⑤惑星の半径もあります)</span></div>
+  </div>
+
+  <p style="font-size:14.5px;margin-top:18px;"><b>6.</b> われわれの太陽系以外にも惑星系(系外惑星系)が数多く発見されている。そのうちいくつかの惑星については、<u>質量と半径がともに測定され、平均密度が推定されている</u>。次の図は、太陽系の8個の惑星と、最近発見されたある系外惑星Pについて、質量と半径の関係を示したものである。なお図中の実線は、密度が地球の密度と等しいことを示す線である。<span class="src">センター</span></p>
+  <div class="fig-real"><img src="img/jissen2_kei_gaiwakusei.png" alt="惑星の質量と半径の関係のグラフ"></div>
+
+  <div class="q4" data-correct="d">
+    <div class="q4-stem"><span class="q4-num">6-(1)</span>図中の太陽系の惑星ア〜エのうち、金星と土星はどれとどれか。その組合せとして最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">金星:ア　土星:ウ</button>
+      <button class="q4-c" data-v="b">金星:ア　土星:エ</button>
+      <button class="q4-c" data-v="c">金星:イ　土星:ウ</button>
+      <button class="q4-c" data-v="d">金星:イ　土星:エ</button>
+    </div>
+    <div class="q4-exp">正解は<strong>金星:イ　土星:エ</strong>(原題の④)。質量と半径が最も地球に近いイが金星。土星は木星に次いで2番目に半径の大きい惑星なので、エが土星です。<span class="k">(原題の選択肢は①〜⑧の8通りです)</span></div>
+  </div>
+
+  <div class="q4" data-correct="d">
+    <div class="q4-stem"><span class="q4-num">6-(2)</span>文章中の下線部に関連して、図中の太陽系惑星との比較から系外惑星Pの平均密度とおもな構成物質を推定できる。その組合せとして最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 木星よりも大きい ― 岩石や氷</button>
+      <button class="q4-c" data-v="b">② 木星よりも大きい ― 液体や気体の水素</button>
+      <button class="q4-c" data-v="c">③ 木星よりも小さい ― 岩石や氷</button>
+      <button class="q4-c" data-v="d">④ 木星よりも小さい ― 液体や気体の水素</button>
+    </div>
+    <div class="q4-exp">正解は<strong>④</strong>。図から、系外惑星Pは木星より半径が大きく、質量が小さいので、平均密度は木星より小さい。半径・質量とも木星に近いので、木星型惑星と同じく液体や気体の水素でできていると推定できます。</div>
+  </div>
+
+  <p style="font-size:14.5px;margin-top:18px;"><b>7.</b> 惑星の形成過程に関して述べた次の文章を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">太陽系の惑星が形成された過程は次のように考えられている。今からおよそ( ア )億年前に、ガスや塵からなる星間物質が原始太陽の周りを回転しながら、しだいに円盤状に集積した。そのなかで直径10km程度の多数の( イ )が形成され、それらが衝突・合体をくり返して、原始惑星が誕生した。これらの原始惑星は、おもに太陽からの距離の違いによって異なる進化を遂げ、地球型惑星と木星型惑星とに大きく分類される現在の惑星の姿になった。</div>
+
+  <div class="q4" data-correct="b">
+    <div class="q4-stem"><span class="q4-num">7-(1)</span>空欄( ア )・( イ )に入れる数値と語の組合せとして最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① ア:46　イ:小惑星</button>
+      <button class="q4-c" data-v="b">② ア:46　イ:微惑星</button>
+      <button class="q4-c" data-v="c">③ ア:138　イ:小惑星</button>
+      <button class="q4-c" data-v="d">④ ア:138　イ:微惑星</button>
+    </div>
+    <div class="q4-exp">正解は<strong>②</strong>。太陽系の誕生は約46億年前。138億年前は宇宙の誕生です。</div>
+  </div>
+
+  <div class="q4" data-correct="a">
+    <div class="q4-stem"><span class="q4-num">7-(2)</span>太陽系の惑星について述べた文として、最も適当なものを選べ。</div>
+    <div class="q4-choices">
+      <button class="q4-c" data-v="a">① 地球型惑星の中心には、鉄を主成分とする核がある。</button>
+      <button class="q4-c" data-v="b">② 地球型惑星とは、海洋が存在したことがある惑星をいう。</button>
+      <button class="q4-c" data-v="c">③ 木星型惑星の自転周期は、地球型惑星の自転周期より長い。</button>
+      <button class="q4-c" data-v="d">④ 木星型惑星の平均密度は、地球型惑星の平均密度より大きい。</button>
+    </div>
+    <div class="q4-exp">正解は<strong>①</strong>。<span class="k">③ 木星型惑星の自転周期は短い。④ 木星型惑星の平均密度は小さい。</span></div>
+  </div>
+
+  <p style="font-size:14.5px;margin-top:18px;"><b>8.</b> 下の表は惑星の大気組成(%)を示したものである。<span class="src">静岡大</span></p>
+  <div class="fig-real"><img src="img/jissen2_taiki.png" alt="惑星の大気組成の表"></div>
+  <div class="renshu" style="margin-top:6px;">
+    <div class="rq">(1) 表中の( ア )と( イ )に該当する惑星名を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア 火星　イ 金星</span></details></div>
+    <div class="rq">(2) 表中の( ウ )と( エ )に該当する気体名を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ウ アルゴン　エ 二酸化炭素</span></details></div>
+    <div class="rq">(3) 次の文の空欄( オ )〜( キ )にあてはまる語句を選べ。
+      <div class="passage">地球は( ア )や( イ )の惑星と違い、表面に液体の( オ )をもっている。この( オ )が地球の原始大気に存在した( エ )を吸収したことが、地球の大気に( エ )がほとんどなくなった理由の1つである。また、緑色植物が( カ )することによって( エ )を吸収し( キ )を排出することも一因であるとされている。</div>
+      <div class="gogun">① 酸素　② 窒素　③ 二酸化炭素　④ 水　⑤ 光合成</div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">オ ④(水)　カ ⑤(光合成)　キ ①(酸素)</span></details>
+    </div>
+  </div>
+
+  <p style="font-size:14.5px;margin-top:18px;"><b>9.</b> 太陽系とそれを構成する天体に関する問いに答えよ。<span class="src">岡山大</span></p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">太陽系を構成する天体には、太陽系のほぼ中心に位置する( ア )と、その周りを公転する( イ )、<u>a 小惑星</u>、<u>b 彗星</u>、そして( イ )の周囲を公転する( ウ )などがある。<br>太陽系に存在する8個の( イ )のうち、半径が小さく密度の大きいもののグループを( エ )と呼ぶ。これに対し密度は小さいが半径が大きく、その表層が( オ )やヘリウムなどのガスによっておおわれているもののグループを( カ )と呼ぶ。( カ )の中でも( ア )から最も遠い場所を公転する( キ )の外側には、さらに1000個を超える太陽系外縁天体が発見されている。</div>
+  <div class="renshu" style="margin-top:6px;">
+    <div class="rq">(1) 空欄( ア )〜( キ )にあてはまる適切な語句を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア 太陽(恒星)　イ 惑星　ウ 衛星　エ 地球型惑星　オ 水素　カ 木星型惑星　キ 海王星</span></details></div>
+    <div class="rq">(2) 右図は太陽系の形成過程を示したものである。( サ )〜( ソ )にあてはまる最も適切な語句や数値を①〜⑩から選べ。
+      <div class="fig-real"><img src="img/jissen2_keisei.jpg" alt="太陽系の形成過程の図(サ〜ソ)"></div>
+      <div class="gogun">① 彗星　② 塵・固体微粒子　③ 水　④ 恒星　⑤ 微惑星　⑥ 火星　⑦ 原始太陽系星雲　⑧ ガス成分　⑨ 46　⑩ 138</div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">サ ⑨(46)　シ ⑦(原始太陽系星雲)　ス ⑧(ガス成分)　セ ②(塵・固体微粒子)　ソ ⑤(微惑星)</span></details>
+    </div>
+    <div class="rq">(3) 下線部aの多くは2つの惑星の軌道の間を公転している。その2つの惑星名を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">火星と木星</span></details></div>
+    <div class="rq">(4) 下線部bについて、正しいものを1つ選べ。<br>① 太陽の周囲を楕円軌道で公転し、主に岩石でできた天体である。<br>② 太陽の周囲を円軌道で公転し、主に氷でできた天体である。<br>③ 太陽の周囲を楕円軌道で公転し、主に氷でできた天体である。<br>④ 太陽の周囲を円軌道で公転し、主に岩石でできた天体である。<br><details class="ans"><summary>答えを見る</summary><span class="a">③</span></details></div>
+    <div class="rq">(5) 月は惑星の形成とほぼ同時期に形成されたと考えられており、特に、原始地球に火星程度の天体が衝突して生じたという説が有力である。この説を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">ジャイアント・インパクト説</span></details></div>
+    <div class="rq">(6) 太陽系が誕生した過程を調べる方法として最も適当なものを1つ選べ。<br>① 隕石の構造や組成を調べる。　② オーロラの発生の季節変化を調べる。<br>③ 地球大気の酸素濃度を調べる。　④ 太陽黒点の数の増減を調べる。<br><details class="ans"><summary>答えを見る</summary><span class="a">①<span class="k">隕石には、太陽系ができたころの物質がそのまま残っています。</span></span></details></div>
+  </div>
+
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+</div>
+
+
+<!-- ================================================== -->
+<!--  単元末:次のアクション                              -->
+<!-- ================================================== -->
+<div class="next-actions">
+  <h3>🎉 第1講、おつかれさま!</h3>
+  <p>太陽系の誕生から、惑星・小天体のちがいまで学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="index.html">
+    <span class="label">◀ 単元表</span>
+    <span class="title">全単元一覧へ</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
