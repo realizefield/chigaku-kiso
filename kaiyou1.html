@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第9講 海洋の運動 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:flex-end;}.ab-row .fig-real{flex:0 0 46%;max-width:46%;margin:4px 0;}.ab-row .fig-real img{max-height:170px;max-width:100%;}.ken td:first-child{white-space:nowrap;font-weight:bold;color:#3949AB;}.calc{background:#F3F6FF;border-left:4px solid #5C6BC0;padding:8px 12px;border-radius:6px;font-size:14.5px;margin:8px 0;}.chuu{font-size:13.5px;color:#555;background:#FAFAFA;border-radius:6px;padding:6px 10px;}</style>
+</head>
+<body data-page="kaiyou1">
+
+<nav class="topnav">
+  <span class="brand">☁️ GAMBA 地学基礎 大気と海洋</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 大気と海洋 / 第9講</div>
+  <h1>海洋の運動 <span class="stars">★★☆</span></h1>
+  <p class="sub">海の水は、なぜしょっぱいのでしょう。海の中はどんなしくみで動いているのでしょう。海水の成分、海の層構造、海流、深層循環、エルニーニョ現象まで、海のはたらきを学びます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>海水の成分</div>
+
+  <div class="stage challenge" data-ch-id="cs9-u1" data-target="#cs9-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs9-u1-readbox">
+      <ul class="term-list">
+        <li><span class="t">塩類</span>海水にとけている成分のこと。</li>
+        <li><span class="t"><span class="kw-blank" data-a="塩分">塩分</span></span>海水1kgの中にふくまれる塩類の重さ(g)。平均は約<span class="kw-blank" data-a="35">35</span>gで、百分率では約<span class="kw-blank" data-a="3.5">3.5</span>%です。</li>
+      </ul>
+      <p>海面付近の塩分は、降水量(雨)と蒸発量で変わります。</p>
+      <ul>
+        <li>赤道付近(赤道低圧帯)では、塩分は<span class="kw-blank" data-a="低い">低い</span>。→ 降水量が蒸発量より多いから。</li>
+        <li>北緯30°付近(亜熱帯高圧帯)では、塩分は<span class="kw-blank" data-a="高い">高い</span>。→ 蒸発量が降水量より多いから。</li>
+      </ul>
+      <h4>▶ 塩類の組成</h4>
+      <p>塩類のうち最も多いのは<span class="kw-blank" data-a="塩化ナトリウム">塩化ナトリウム</span>(NaCl)、2番目は<span class="kw-blank" data-a="塩化マグネシウム">塩化マグネシウム</span>(MgCl₂)です。塩化マグネシウムは豆腐の「にがり」に使われます。塩分の濃さは海域によって違いますが、塩類の組成(割合)はどの海でもほぼ同じです。</p>
+      <p>海水中のイオンで最も多いのは<span class="kw-blank" data-a="塩化物イオン">塩化物イオン</span>(Cl⁻)、2番目は<span class="kw-blank" data-a="ナトリウムイオン">ナトリウムイオン</span>(Na⁺)です。</p>
+      <div class="fig-real"><img src="img/t9_ensou.png" alt="海水の塩分の組成" style="max-height:190px;"><div class="caption">塩類の組成(塩化ナトリウム77.9%・塩化マグネシウム9.6%・硫酸マグネシウム6.1%・硫酸カルシウム4.0%・塩化カリウム2.1%)</div></div>
+      <p><b>海水の密度</b>:水温が低いほど、また塩分が高いほど、海水の密度は<span class="kw-blank" data-a="大きく">大きく</span>なります。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>塩分の平均は<b>約35g(3.5%)</b>。塩類は<b>塩化ナトリウム</b>が最も多く、次が<b>塩化マグネシウム</b>。組成はどの海でもほぼ一定。水温が低く塩分が高いほど密度が大きい。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>塩分 = 海水1kg中の塩類の重さ。平均 約35g(3.5%)</li>
+        <li>赤道付近は塩分が低い(雨が多い)、亜熱帯は高い(蒸発が多い)</li>
+        <li>塩化ナトリウム > 塩化マグネシウム。組成はどこでもほぼ同じ</li>
+        <li>低温・高塩分ほど密度が大きい</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>海水1kgにふくまれる塩類の重さの平均はおよそいくらか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:0.35g</button>
+        <button class="q4-c" data-v="b">イ:3.5g</button>
+        <button class="q4-c" data-v="c">ウ:35g</button>
+        <button class="q4-c" data-v="d">エ:350g</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。百分率では約3.5%です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>赤道付近の海は、蒸発がさかんなので塩分が高い。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 赤道付近は<b>降水量</b>が多いので、塩分は<b>低く</b>なります。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問3</span>海水中の塩類で最も多いものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:塩化ナトリウム</button>
+        <button class="q4-c" data-v="b">イ:塩化マグネシウム</button>
+        <button class="q4-c" data-v="c">ウ:硫酸マグネシウム</button>
+        <button class="q4-c" data-v="d">エ:塩化カリウム</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>水温が低く、塩分が高い海水ほど、密度が大きい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs9-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs9-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>海洋の層構造</div>
+
+  <div class="stage challenge" data-ch-id="cs9-u2" data-target="#cs9-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs9-u2-readbox">
+      <p>海水の温度は深さによって変わり、次の3つの層に分かれます。</p>
+      <div class="scroll-x">
+      <table class="tbl small ken">
+        <thead><tr><th>層</th><th>深さ(約)</th><th>とくちょう</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kw-blank" data-a="表層混合層">表層混合層</span></td><td>0〜200m</td><td class="l">風や波でよくかき混ぜられるので、水温がほぼ一定。太陽の光であたためられ、季節や緯度で水温が変わる。</td></tr>
+          <tr><td><span class="kw-blank" data-a="水温躍層">水温躍層</span><br>(主水温躍層)</td><td>200〜1000m</td><td class="l">深くなるにつれて、水温が急に下がる層。</td></tr>
+          <tr><td><span class="kw-blank" data-a="深層">深層</span></td><td>1000mより深い</td><td class="l">水温は世界中どこでもほぼ一定で、0〜2℃。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="fig-real"><img src="img/t9_suion.png" alt="水温の鉛直分布" style="max-height:230px;"><div class="caption">水温の鉛直分布(熱帯・温帯・極域)</div></div>
+      <p>熱帯では表層があたたかいので、表層と深層の水温の差が大きくなります。極域では表層も冷たいので、水温躍層がほとんど見られません。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>海の層構造:<b>表層混合層</b>(〜約200m、水温ほぼ一定)→<b>水温躍層</b>(水温が急に下がる)→<b>深層</b>(どこでも0〜2℃)。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>表層混合層:風や波でかき混ぜられ、水温ほぼ一定</li>
+        <li>水温躍層:深さとともに水温が急に下がる</li>
+        <li>深層:世界中どこでも0〜2℃</li>
+        <li>熱帯ほど表層と深層の水温差が大きい</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　次の各問いに答えよ。</div>
+    <div class="passage">(1) 次の文の( )に{ }から適するものを選んで記入せよ。<br>海水温の鉛直分布を見ると、海洋は層構造になっている。海洋の表層では( ① )エネルギーによって暖められ、海水面から水深約200m付近までは風や波によってよくかき混ぜられているため、上下の海水温の差は( ② )い。水温は比較的高い。この層を( ③ )という。この層は( ① )エネルギーにより水温が変化するので( ④ )による水温の変化がみられる。( ③ )以下の海水の層では、水温が深さとともに急速に低下する。この層を( ⑤ )という。( ⑤ )は水深( ⑥ )mの層である。( ⑤ )の下の層を( ⑦ )といい、深さとともに水温の下がる割合は( ⑧ )くなり、深さ2000mよりも深いところでは、約( ⑨ )℃で一定となる。<br>{ 水温躍層・深層・表層混合層・小さ・大き・季節・太陽放射・地球放射・200〜800・400〜1000・2・5・10 }</div>
+    <div class="fig-real"><img src="img/t9_r_suion.png" alt="水温の鉛直分布" style="max-height:200px;"></div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 太陽放射　② 小さ　③ 表層混合層　④ 季節　⑤ 水温躍層　⑥ 200〜800　⑦ 深層　⑧ 小さ　⑨ 2</span></details>
+    <div class="passage">(2) 次の文の( )に{ }から適するものを選んで記入せよ。<br>・海水中に含まれる塩類で最も多く含まれるのは( ① )で、2番目には塩化マグネシウム、3番目は硫酸マグネシウムである。<br>・海水1kgに含まれる塩類の質量は( ② )gで、海水の平均濃度は約( ③ )である。海水が凍結する海域では、塩類は氷の中へ入り込めないので塩分濃度は( ④ )なる。<br>・赤道海域で塩分濃度が低いのは( ⑤ )が( ⑥ )より多いためであり、逆に亜熱帯地域の塩分濃度が高いのは( ⑤ )が( ⑥ )より少ないためである。<br>・塩分の濃さは海域によって違うが、( ⑦ )はどの海域でもほぼ同じである。<br>{ 塩類の組成比・塩類の密度・蒸発量・降水量・風圧・塩化カルシウム・塩化ナトリウム・高く・低く・%・3.5%・35%・35 }</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 塩化ナトリウム　② 35　③ 3.5%　④ 高く　⑤ 降水量　⑥ 蒸発量　⑦ 塩類の組成比</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>深さとともに水温が急に下がる層はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:表層混合層</button>
+        <button class="q4-c" data-v="b">イ:水温躍層</button>
+        <button class="q4-c" data-v="c">ウ:深層</button>
+        <button class="q4-c" data-v="d">エ:成層圏</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>深層の水温は、低緯度でも高緯度でもほぼ一定である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。0〜2℃ほどです。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問3</span>表層混合層の水温がほぼ一定なのはなぜか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:風や波でかき混ぜられるから</button>
+        <button class="q4-c" data-v="b">イ:太陽の光が届かないから</button>
+        <button class="q4-c" data-v="c">ウ:塩分が高いから</button>
+        <button class="q4-c" data-v="d">エ:深層の水が上がってくるから</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>表層と深層の水温の差は、極域のほうが熱帯より大きい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 表層があたたかい<b>熱帯</b>のほうが、差が大きくなります。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs9-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs9-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>海流</div>
+
+  <div class="stage challenge" data-ch-id="cs9-u3" data-target="#cs9-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs9-u3-readbox">
+      <h4>▶ 風による海流 ― 吹送流</h4>
+      <p>表層混合層を流れる海流の多くは、風によって流れる<span class="kw-blank" data-a="吹送流">吹送流</span>です。北太平洋では、<span class="kw-blank" data-a="偏西風">偏西風</span>によって北太平洋海流が西から東へ流れます。赤道付近では、北東<span class="kw-blank" data-a="貿易風">貿易風</span>によって北赤道海流が東から西へ流れます。</p>
+      <h4>▶ 亜熱帯環流</h4>
+      <p>海の上を吹く風と、地球の自転による<span class="kw-blank" data-a="転向力">転向力</span>(コリオリの力)のはたらきで、北太平洋の低緯度から中緯度では、北赤道海流 → 黒潮 → 北太平洋海流 → カリフォルニア海流と、<span class="kw-blank" data-a="時計">時計</span>回りにぐるっと回る大きな流れができます。これを<span class="kw-blank" data-a="亜熱帯環流">亜熱帯環流</span>といいます。南半球では<span class="kw-blank" data-a="反時計">反時計</span>回りになります。</p>
+      <div class="fig-real"><img src="img/t9_kairyu.png" alt="世界の海流" style="max-height:230px;"><div class="caption">世界のおもな海流</div></div>
+      <h4>▶ 西岸強化と地衡流</h4>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="西岸強化">西岸強化</span></span>転向力は高緯度ほど大きいので、環流の西側(大洋の西岸)では、東側よりも強く速い海流が流れます。例:北太平洋の<span class="kw-blank" data-a="黒潮">黒潮</span>、北大西洋の<span class="kw-blank" data-a="メキシコ湾流">メキシコ湾流</span>。</li>
+        <li><span class="t">地衡流</span>北半球では、転向力によって海流の右側の海面が高くなります。この海面の傾きによる力(圧力傾度力)と、進む向きの右側にはたらく転向力がつり合って流れる海流を、地衡流といいます。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">亜熱帯環流と西岸強化</div>
+        <div class="fig-ph-desc">ここに、北太平洋の環流と、西側の流れが強くなるようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+北太平洋の地図をシンプルに描く(左にアジア・日本、右に北アメリカ)。
+海の中央に楕円形の大きな時計回りの流れを矢印で描く。左側(日本の近く)の矢印は太く赤く、右側(北アメリカの近く)の矢印は細く青くする。
+楕円の中心に、海面が少し盛り上がっている(高水位)ことを表す、うすい山のような色のふくらみを描く。
+上の流れの上に西から東へ吹く風、下の流れの下に東から西へ吹く風を、白い矢印で描く。
+左側の太い流れ、上の流れ、右側の流れ、下の流れ、上の風、下の風に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 黒潮(西岸強化で強い流れ)　② 北太平洋海流　③ カリフォルニア海流　④ 北赤道海流　⑤ 偏西風　⑥ 北東貿易風</pre></details>
+      </div>
+      <h4>▶ 日本付近の海流</h4>
+      <div class="scroll-x">
+      <table class="tbl small ken">
+        <thead><tr><th>海流</th><th>とくちょう</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kw-blank" data-a="黒潮">黒潮</span>(日本海流)</td><td class="l">暖流。水温は20℃以上と高く、約2m/秒と速い。塩分は高く、栄養分は<span class="kw-blank" data-a="乏しい">乏しい</span>。透明度が高く(約40m)、藍色をしている。</td></tr>
+          <tr><td><span class="kw-blank" data-a="親潮">親潮</span>(千島海流)</td><td class="l">寒流。「魚介類を育てる親の潮」の意味。黒潮より低温で塩分は低く、栄養分は<span class="kw-blank" data-a="豊か">豊か</span>。冬に海面の水が冷やされて沈み、上下の海水が混ざるので、深いところの栄養塩が運ばれてくる。プランクトンが多いので透明度は低く、緑色をしている。</td></tr>
+          <tr><td>対馬海流</td><td class="l">黒潮から分かれて日本海を流れる暖流。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>親潮と黒潮が出会うところは<span class="kw-blank" data-a="潮目">潮目</span>とよばれ、よい漁場になっています。</p>
+      <div class="fig-real"><img src="img/t9_nihon_kairyu.png" alt="日本付近の海流" style="max-height:220px;"><div class="caption">日本付近の海流</div></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>風による海流 = <b>吹送流</b>。北太平洋には<b>時計回りの亜熱帯環流</b>(南半球は反時計回り)。転向力により西側が強くなる<b>西岸強化</b>(黒潮・メキシコ湾流)。黒潮(暖流)と親潮(寒流)が出会う<b>潮目</b>はよい漁場。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>吹送流:偏西風 → 北太平洋海流、貿易風 → 北赤道海流</li>
+        <li>亜熱帯環流:北半球は時計回り、南半球は反時計回り</li>
+        <li>西岸強化:黒潮・メキシコ湾流</li>
+        <li>黒潮:高温・高塩分・栄養が乏しい。親潮:低温・栄養が豊か。出会うところが潮目</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　図は日本近海の海流を表した図である。下の各問いに答えよ。</div>
+    <div class="fig-real"><img src="img/t9_r_nihon.png" alt="日本近海の海流 A・B・C" style="max-height:220px;"></div>
+    <div class="rq">(1) A〜Cの海流の名称を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">A 親潮(千島海流)　B 黒潮(日本海流)　C 対馬海流</span></details></div>
+    <div class="rq">(2) AとBの海流について{ }の適するものを選べ。<br>・AはBに比べると{高・低}温、{高・低}塩分、栄養分が{乏しい・豊か}な海流。<br>・AはBより速度が{速い・遅い}。<br>・透明度はプランクトンの発生する割合の違いから{A・B}のほうが高く、藍色をしている。<br><details class="ans"><summary>答えを見る</summary><span class="a">低温、低塩分、豊か　/　遅い　/　B</span></details></div>
+    <div class="rq">(3) AとBの海流がぶつかる地域は好漁場となる。この地域を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">潮目</span></details></div>
+    <div class="rq">(4) Bの海流では、進行方向に対して右側と左側では、どちらのほうが海面の高さが高いか。<br><details class="ans"><summary>答えを見る</summary><span class="a">右側</span></details></div>
+    <div class="rq">(5) Bの海流は、B→北太平洋海流→カリフォルニア海流→北赤道海流→Bという一連の環流の一部である。この環流を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">亜熱帯環流</span></details></div>
+    <div class="rq">(6) 北太平洋海流①と北赤道海流②は、表層混合層の上空を吹く風による海流である。このような海流を何というか。また、①・②の流れの原因となっている風はそれぞれ何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">吹送流。①偏西風　②北東貿易風</span></details></div>
+    <div class="rq">(7) (5)の環流は、西側が(P)の力により海水面が高い。このことにより、Bの海流の流速と強さがほかの海流より大きい。このような現象を何というか。また、(P)の力とは何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">西岸強化。P = 転向力(コリオリの力)</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>北太平洋の亜熱帯環流の回る向きはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:反時計回り</button>
+        <button class="q4-c" data-v="b">イ:時計回り</button>
+        <button class="q4-c" data-v="c">ウ:季節によって逆になる</button>
+        <button class="q4-c" data-v="d">エ:回っていない</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。南半球では反時計回りです。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>黒潮は、西岸強化によって強く速く流れる海流である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問3</span>親潮の説明として正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:高温で栄養分が乏しい</button>
+        <button class="q4-c" data-v="b">イ:日本海を流れる暖流</button>
+        <button class="q4-c" data-v="c">ウ:藍色で透明度が高い</button>
+        <button class="q4-c" data-v="d">エ:低温で栄養分が豊か</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>北赤道海流は、偏西風によって西から東へ流れる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 北赤道海流は<b>北東貿易風</b>によって<b>東から西</b>へ流れます。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs9-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs9-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">4</span>深層循環とエルニーニョ現象</div>
+
+  <div class="stage challenge" data-ch-id="cs9-u4" data-target="#cs9-u4-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs9-u4-readbox">
+      <h4>▶ 密度の差による大循環 ― 深層循環</h4>
+      <p>水平方向の海流は風による吹送流ですが、上下方向の海水の流れには、海水の<span class="kw-blank" data-a="密度">密度</span>の差が大きくかかわっています。</p>
+      <p>グリーンランド沖や南極大陸の沖では、冬に海水がこおります。氷になるのは水だけなので、氷の下には塩分の高い海水が残ります。この低温で塩分が高い、密度の大きい海水が、深いところへしずみこみます。しずんだ海水は深層をゆっくり流れ、インド洋や北太平洋で表層に上がってきます。このような海水の大循環を<span class="kw-blank" data-a="深層循環">深層循環</span>といいます。1周するのに<span class="kw-blank" data-a="1000">1000</span>〜<span class="kw-blank" data-a="2000">2000</span>年かかると考えられています。</p>
+      <div class="fig-real"><img src="img/t9_shinsou.png" alt="深層循環" style="max-height:200px;"><div class="caption">深層循環のモデル</div></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>深層循環</b>:グリーンランド沖や南極大陸沖 → 結氷 → 低温で塩分濃度の<b>高い</b>海水がしずみこむ → インド洋や北太平洋で上昇する。周期は<b>1000年から2000年</b>。</div>
+      <h4>▶ エルニーニョ現象とラニーニャ現象</h4>
+      <p>ふだんは、太平洋の赤道付近で強い南東<span class="kw-blank" data-a="貿易風">貿易風</span>が吹き、あたたかい海水をオーストラリア側(西)へおし流しています。それを補うように、南米ペルー沖では深いところから冷たい水がわき上がり、ペルー沖は世界的なイワシの漁場になっています。</p>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="エルニーニョ">エルニーニョ</span>現象</span>貿易風が弱まると、あたたかい海水がペルー沖まで広がり、冷たい水のわき上がりがおさえられて、太平洋東部の海面水温が高くなります。イワシがとれなくなることもあります。日本では、夏の気温が<span class="kw-blank" data-a="低く">低く</span>なり(冷夏)、冬の気温が<span class="kw-blank" data-a="高く">高く</span>なる(暖冬)傾向があります。</li>
+        <li><span class="t"><span class="kw-blank" data-a="ラニーニャ">ラニーニャ</span>現象</span>エルニーニョ現象と逆に、貿易風が強まり、太平洋東部(ペルー沖)の海面水温が広い範囲で低くなる現象。日本では夏は暑く、冬は寒くなる傾向があります。</li>
+      </ul>
+      <p class="chuu">【注】「エルニーニョ」はスペイン語で「神の男の子(イエス・キリスト)」という意味です。この現象がクリスマスのころに起こるからです。「ラニーニャ」は「女の子」という意味です。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図4-1　イラスト準備中</div>
+        <div class="fig-ph-title">ふだんの太平洋とエルニーニョ現象</div>
+        <div class="fig-ph-desc">ここに、ふだんの太平洋とエルニーニョ現象のときの、赤道付近の断面のちがいを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左右に2枚の断面図を並べる。どちらも左がオーストラリア・インドネシア、右が南米ペルーで、間に太平洋の海を描く。
+左の図(ふだん):海の上を右から左へ強い風が吹いている(太い白い矢印)。あたたかい水(オレンジ色)が左側に厚くたまり、その上空に大きな雨雲がある。右側(ペルー沖)では、深いところから冷たい水(青色)が上へわき上がる矢印を描き、魚の群れを描く。
+右の図(エルニーニョ現象):風の矢印を細く短くする。あたたかい水が右側まで広がり、雨雲が太平洋の中央〜右へ移動している。ペルー沖の冷たい水のわき上がりは弱く、魚はいない。
+2枚の図の間に「→」を描く。
+左の図の風、左の図のあたたかい水、左の図のわき上がる冷たい水、右の図のタイトルの位置に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 強い貿易風(東風)　② あたたかい海水　③ わき上がる冷たい水(湧昇)　④ エルニーニョ現象</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>深層循環:グリーンランド沖・南極沖で低温・高塩分の重い水がしずむ。周期1000〜2000年</li>
+        <li>エルニーニョ:貿易風が弱まり、ペルー沖の水温が上がる → 日本は冷夏・暖冬</li>
+        <li>ラニーニャ:貿易風が強まり、ペルー沖の水温が下がる</li>
+        <li>どちらもスペイン語(神の男の子・女の子)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　次の各問いに答えよ。</div>
+    <div class="passage">(1) 赤道付近では、直射日光を受けて海面水温が約30℃まで上昇する。通常この暖水は、南半球の太平洋東岸(南米ペルー沖)では( A )風によって押し戻され、( B )層からの湧き上がる流れがあり、イワシの豊漁となるが、( A )風が何らかの原因で弱くなると、ペルー沖は暖水が海面をおおい、深層からの上昇がみられず、イワシがとれなくなる。ちょうど12月ごろ、この現象がペルー沖で見られるので、この現象を「神の子イエス・キリスト」という意味のスペイン語で( C )現象と呼んでいる。A・B・Cを答えよ。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A 南東貿易　B 深　C エルニーニョ</span></details>
+    <div class="rq">(2) (1)と逆に南東貿易風が強まり、冷水が太平洋東岸をおおう現象を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">ラ・ニーニャ現象</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>深層循環で海水がしずみこむ場所として正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:グリーンランド沖や南極大陸の沖</button>
+        <button class="q4-c" data-v="b">イ:赤道付近の太平洋</button>
+        <button class="q4-c" data-v="c">ウ:インド洋の中央</button>
+        <button class="q4-c" data-v="d">エ:日本の近海</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>深層循環は、海水が約10年で1周する速い流れである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 1周するのに<b>1000〜2000年</b>かかる、とてもゆっくりした流れです。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>エルニーニョ現象が起こる原因となる風の変化はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:偏西風が強まる</button>
+        <button class="q4-c" data-v="b">イ:季節風が弱まる</button>
+        <button class="q4-c" data-v="c">ウ:貿易風が弱まる</button>
+        <button class="q4-c" data-v="d">エ:貿易風が強まる</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>エルニーニョ現象が起こると、日本は冷夏・暖冬になりやすい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs9-u4" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs9-u4')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">5</span>地球上の水と熱の輸送</div>
+
+  <div class="stage challenge" data-ch-id="cs9-u5" data-target="#cs9-u5-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs9-u5-readbox">
+      <h4>▶ 地球上の水</h4>
+      <p>地球の表面近くにある水は約14億km³です。そのうち約97%は<span class="kw-blank" data-a="海水">海水</span>、2番目は約1.8%の<span class="kw-blank" data-a="氷河">氷河</span>、3番目は約0.7%の<span class="kw-blank" data-a="地下水">地下水</span>です。大気中の水蒸気は約<span class="kw-blank" data-a="0.001">0.001</span>%しかありません。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>地球上の水は ①約97%は<b>海水</b>　②約1.8%の<b>氷河</b>　③約0.7%の<b>地下水</b>　④水蒸気は約<b>0.001</b>%</div>
+      <h4>▶ 海洋と大気による熱の輸送</h4>
+      <p>地球は、赤道付近では受け取る熱が多く、極付近では少なくなっています。そこで、大気と海洋が熱を低緯度から高緯度へ運んでいます。北向きの熱の移動をプラスとすると、</p>
+      <ul>
+        <li>北半球では → <span class="kw-blank" data-a="南">南</span>から<span class="kw-blank" data-a="北">北</span>へ熱が移動します。</li>
+        <li>南半球では → 北から南へ(赤道から南極の方向へ)熱が移動します。</li>
+      </ul>
+      <p>熱の移動量は<span class="kw-blank" data-a="中">中</span>緯度(緯度35〜40°付近)で最も多くなります。大気が運ぶ量のほうが、海洋が運ぶ量より多くなっています。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図5-1　イラスト準備中</div>
+        <div class="fig-ph-title">大気と海洋による熱の輸送</div>
+        <div class="fig-ph-desc">ここに、緯度ごとに大気と海洋が運ぶ熱の量を表すグラフが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+横軸を緯度(左端が南緯90°、中央が赤道0°、右端が北緯90°)、縦軸を北向きの熱の輸送量(上がプラス、下がマイナス、単位は×10¹⁵W、目盛りは−6〜+6)にしたグラフを描く。
+0の線の上を北向き、下を南向きとし、上側に「北向き」、下側に「南向き」と小さく書く。
+3本の曲線を描く。太い黒線(合計):赤道で0、北緯約35°で+5.5の山、南緯約35°で−5.5の谷、両極で0。中くらいの灰色の線:北緯約40°で+4の山、南緯約40°で−4の谷。点線:北緯約20°で+2の山、南緯約20°で−2の谷。
+北半球の山の近くに北向きの矢印、南半球の谷の近くに南向きの矢印を描く。
+3本の曲線の名前のところに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 大気+海洋(合計)　② 大気　③ 海洋</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>地球上の水:海水97%・氷河1.8%・地下水0.7%・水蒸気0.001%</li>
+        <li>大気と海洋が、低緯度から高緯度へ熱を運ぶ</li>
+        <li>北半球は南→北、南半球は北→南へ熱が移動</li>
+        <li>中緯度で熱の移動量が最も多い</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　次図は、海水循環のようすを示している。</div>
+    <div class="fig-real"><img src="img/t9_r_junkan.png" alt="海水循環のようす" style="max-height:200px;"></div>
+    <div class="passage">(1) 次の文の空欄に{ }から適語を選び記入せよ。<br>海洋の表層から深層に向かう流れは、( ① )や塩分の違いによる海水の( ② )により起こる。グリーンランド沖や南極周辺では、冬季に海水の水分だけが凍るため、取り残された海水の塩分は( ③ )する。また低温であるため密度の( ④ )な海水となり、深部に沈み込み、( ⑤ )年をかけて、インド洋や北太平洋に上昇してくる。このような海水の鉛直循環を( ⑥ )循環という。<br>{ 密度差・水温・増加・大き・減少・小さ・深層・表層混合層・水温躍層・50〜100・100〜200・1000〜2000 }</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 水温　② 密度差　③ 増加　④ 大き　⑤ 1000〜2000　⑥ 深層</span></details>
+    <div class="rq">(2) 表層と深層の海水温の差は、赤道付近と、高緯度のグリーンランド付近ではどちらが大きいか。また、その理由を簡単に説明せよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">赤道付近。深層の水温は地球のどこでもほぼ一定だが、赤道付近は表層の水温が高いから。</span></details></div>
+    <div class="passage">(3) 地球の表層の水は約14億km³である。そのうち約97%は( ① )で、2番目は約1.8%の( ② )、3番目は約0.7%の( ③ )である。水蒸気は約( ④ )%である。<br>【語群】{ 地下水・海水・氷河・0.1・0.01・0.001 }</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 海水　② 氷河　③ 地下水　④ 0.001</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>地球上の水で、海水の次に多いものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:地下水</button>
+        <button class="q4-c" data-v="b">イ:氷河</button>
+        <button class="q4-c" data-v="c">ウ:川や湖の水</button>
+        <button class="q4-c" data-v="d">エ:大気中の水蒸気</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。約1.8%です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>南半球では、熱は南から北へ(南極から赤道の方向へ)運ばれる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 熱はあたたかい赤道側から寒い極側へ運ばれるので、南半球では<b>北から南</b>へ移動します。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>大気と海洋による熱の移動量が最も多いのはどこか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:赤道</button>
+        <button class="q4-c" data-v="b">イ:低緯度(緯度10°付近)</button>
+        <button class="q4-c" data-v="c">ウ:中緯度(緯度35〜40°付近)</button>
+        <button class="q4-c" data-v="d">エ:極</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>大気中の水蒸気は、地球上の水全体のわずか約0.001%である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs9-u5" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs9-u5')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(高卒認定試験)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">選択肢をタップすると、すぐに正解と解説が出ます。</p>
+
+  <p style="font-size:14.5px;"><b>1.</b> 次の文と図を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">海水の塩分組成は、どの海域でもほぼ同じであり、塩化ナトリウムが最も多く、次に塩化マグネシウムが多い。しかし、<u>(a)塩分(塩分濃度)</u>は海域によって異なる。低緯度から中緯度にかけては蒸発量と降水量の差が、高緯度では海面の結氷や流氷の融氷が、塩分濃度を左右する。<br><u>(b)海水の温度</u>は、一般的には緯度や季節によって変化する。海面からある程度の深さまでは風や波によって混ぜられるため、深さによる温度差が少ない。これを表層混合層という。その下には、水温が急激に変化する層があり、これを水温躍層(主水温躍層)という。さらに深くなると水深による温度変化がほとんどなくなり、これを深層と呼んでいる。<br>水深400mまでの海水には、図1に示すような海流と呼ばれる流れがある。海流は[ ア ]や、地球の自転の影響によって生じると考えられている。</div>
+  <div class="fig-real"><img src="img/t9_j1.png" alt="図1 世界の海流" style="max-height:300px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>下線部(a)について、海水1kgに含まれる塩分量として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 0.35g</button>
+        <button class="q4-c" data-v="b">② 3.5g</button>
+        <button class="q4-c" data-v="c">③ 35g</button>
+        <button class="q4-c" data-v="d">④ 350g</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+  <div class="ab-row"><div class="fig-real"><img src="img/t9_j1_c12.png" alt="選択肢①②" style="max-height:170px;"></div><div class="fig-real"><img src="img/t9_j1_c34.png" alt="選択肢③④" style="max-height:170px;"></div></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>下線部(b)について、極域、温帯、熱帯における水温の鉛直構造を示した図として最も適当なものを、上の①〜④より選べ。なお、四つの図において水温と水深の目盛りはそれぞれ異なっている。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。極域ほど表層の水温が低く、水温躍層がはっきりしません。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>図1からわかることを述べた文として<b>誤っているもの</b>を選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 太平洋・大西洋などの大洋には、北半球は時計回り、南半球は反時計回りの循環がある。</button>
+        <button class="q4-c" data-v="b">② 太平洋・大西洋などの大洋の西側には暖流が、東側には寒流が存在する。</button>
+        <button class="q4-c" data-v="c">③ 南極大陸の周囲には、南極大陸を一周する東に向かう海流がある。</button>
+        <button class="q4-c" data-v="d">④ 北赤道海流④は貿易風帯を東に向かって、北太平洋海流⑮は偏西風帯を西に向かって流れている。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。北赤道海流は<b>西</b>へ、北太平洋海流は<b>東</b>へ流れています。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>文中の空欄[ ア ]に入る、海流を引き起こす原因として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 海上を吹く大規模な風</button>
+        <button class="q4-c" data-v="b">② 海上での大規模な降水</button>
+        <button class="q4-c" data-v="c">③ 海面付近の水温の南北差</button>
+        <button class="q4-c" data-v="d">④ 海面付近の塩分の南北差</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。風による海流(吹送流)です。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> 海洋には、深層循環(上下方向の循環)と呼ばれる、表層から深層への海水の大循環がある。<u>(a)ある特定の海域</u>で沈み込んだ海水は、図1に示すように、深層をゆっくりと流れ、地球規模の循環を形成している。<u>(b)沈み込んだ海水が再び表層近くへ上昇するまでに約1000〜2000年を要する</u>と考えられている。</p>
+  <div class="fig-real"><img src="img/t9_j2.png" alt="図1 表層から深層への海水の大循環モデル" style="max-height:260px;"></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">2-(1)</span>下線部(a)ある特定の海域として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① インド洋</button>
+        <button class="q4-c" data-v="b">② 赤道大西洋</button>
+        <button class="q4-c" data-v="c">③ 赤道太平洋</button>
+        <button class="q4-c" data-v="d">④ 北大西洋</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。グリーンランド沖(北大西洋)でしずみこみます。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2-(2)</span>深層循環(上下方向の循環)が形成される原因として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 活発な蒸発によって、海水の密度が減少するため。</button>
+        <button class="q4-c" data-v="b">② 海水の一部が凍ることで、残った海水の密度が増加するため。</button>
+        <button class="q4-c" data-v="c">③ 風によって海水がかき混ぜられるため。</button>
+        <button class="q4-c" data-v="d">④ 太陽放射によって海水が暖められるため。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(3)</span>海洋の上下方向の構造について述べた文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 深層の水温は、低緯度でも高緯度でもほぼ一定である。</button>
+        <button class="q4-c" data-v="b">② 深層は風の影響をうけ、海水が常に混ざり合っている層である。</button>
+        <button class="q4-c" data-v="c">③ 水温躍層(主水温躍層)は、深くなるほど水温が上昇する層である。</button>
+        <button class="q4-c" data-v="d">④ 水温躍層(主水温躍層)は、一般に水深2000mより深い場所を指す。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(4)</span>下線部(b)について、この期間を2000年とし、沈み込んだ海水が再び表層近くへ上昇するまでに移動した距離を30000kmとしたとき、この海水の平均移動速度として最も適当なものを選べ。なお、1年は3000万秒として考えよ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 0.5mm/秒</button>
+        <button class="q4-c" data-v="b">② 5mm/秒</button>
+        <button class="q4-c" data-v="c">③ 5cm/秒</button>
+        <button class="q4-c" data-v="d">④ 0.5m/秒</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。30000km = 30000×1000×1000mm = 3×10¹⁰mm。2000年 = 2000×3000万秒 = 6×10¹⁰秒。3×10¹⁰ ÷ 6×10¹⁰ = 0.5mm/秒</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 図1・図2は太平洋を中心とした海水温が、平年と比べてどの程度違うかを示したものである。色の濃淡は平年の海水温からの差を表している。図1は赤道付近の海水温が南米沖からオーストラリアの東部海域にかけて平年より高く、図2は赤道付近の海水温が南米沖からインドネシアの東方海域にかけて平年より低いことを示している。</p>
+  <div class="fig-real"><img src="img/t9_j3.png" alt="図1・図2 平年との海水温の差(気象庁webサイトより)" style="max-height:240px;"></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(1)</span>図1の海水温異常は数年おきに起こる現象である。この現象の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 赤道反流</button>
+        <button class="q4-c" data-v="b">② フェーン</button>
+        <button class="q4-c" data-v="c">③ ラニーニャ</button>
+        <button class="q4-c" data-v="d">④ エルニーニョ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">3-(2)</span>図1の現象は赤道付近の海面上を吹く風が例年に比べ変化することで起こる。この風の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 偏西風</button>
+        <button class="q4-c" data-v="b">② 海陸風</button>
+        <button class="q4-c" data-v="c">③ 貿易風</button>
+        <button class="q4-c" data-v="d">④ ジェット気流</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+  <div class="ab-row"><div class="fig-real"><img src="img/t9_j3_c12.png" alt="選択肢①②" style="max-height:120px;"></div><div class="fig-real"><img src="img/t9_j3_c34.png" alt="選択肢③④" style="max-height:120px;"></div></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">3-(3)</span>図1のX―Yで赤道付近の断面構造を見たとき、海水温の分布と風の関係を表しているものとして最も適当なものを、上の①〜④より選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。エルニーニョ現象のときは東風(貿易風)が弱く、暖水が東(南米側)へ広がります。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(4)</span>海水温に関する説明文A〜Dのうち、正しいものの組合せとして最も適当なものを選べ。<br>A 海水温分布などの衛星による観測データは、コンピューターによる数値予報に用いられ、大雨警報などの防災情報に役立っている。<br>B 海水は陸地よりも暖まりやすく、冷えにくいので、夏の猛暑の予測に役立っている。<br>C 地球の表面積の約7割は海であり、海水温の変動は気象現象と密接な関連があると考えられている。<br>D 図2のような海水温異常が発生しても、日本までの距離は遠いので日本の平均気温に与える影響はないと考えられている。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① AとC</button>
+        <button class="q4-c" data-v="b">② AとD</button>
+        <button class="q4-c" data-v="c">③ BとC</button>
+        <button class="q4-c" data-v="d">④ BとD</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。海水は陸地より<b>暖まりにくく冷えにくい</b>のでBは誤り。Dも日本の天候に影響するので誤りです。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>4.</b> 図1は太平洋赤道域の表面海水温の変化である。図1のグラフはA・Bの海域において、海水温の平年との差を示したものである。これらによると、図1のAの海域である太平洋赤道域の東部で海水温が平年より高い状態が続く期間があり、エルニーニョ現象と呼ばれている。図2は太平洋赤道域の平年の状態を示した模式断面図である。エルニーニョ現象のときには、海上を吹く東寄りの風の変化も関係し、海洋表面の暖水の分布や雲の発生場所、深海からの冷水の上昇が変化する。</p>
+  <div class="ab-row"><div class="fig-real"><img src="img/t9_j4_zu1.png" alt="図1 太平洋赤道域の表面海水温の変化" style="max-height:230px;"><div class="caption">図1</div></div><div class="fig-real"><img src="img/t9_j4_zu2.png" alt="図2 太平洋赤道域の平年の状態" style="max-height:150px;"><div class="caption">図2</div></div></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">4-(1)</span>図1のグラフにおいて、ア〜エの期間のうち、エルニーニョ現象が発生している期間の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ア、イ</button>
+        <button class="q4-c" data-v="b">② ウ、エ</button>
+        <button class="q4-c" data-v="c">③ ア、ウ</button>
+        <button class="q4-c" data-v="d">④ イ、エ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。Aの海域(東部)の水温が平年より高い期間です。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">4-(2)</span>エルニーニョ現象に関係する海上の東寄りの風として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 貿易風</button>
+        <button class="q4-c" data-v="b">② 偏西風</button>
+        <button class="q4-c" data-v="c">③ 海陸風</button>
+        <button class="q4-c" data-v="d">④ 季節風</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">4-(3)</span>エルニーニョ現象に伴う変化を述べた文として<b>誤っているもの</b>を選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 太平洋赤道域の海上を吹く東寄りの風が平年より弱くなる。</button>
+        <button class="q4-c" data-v="b">② 太平洋赤道域で周囲より水温が高い暖水域が平年より東に広がる。</button>
+        <button class="q4-c" data-v="c">③ 太平洋赤道域東部の深海からの冷水の上昇が平年より強くなる。</button>
+        <button class="q4-c" data-v="d">④ 海上における上昇気流の発生位置が変化し、日本でも異常気象が起こりやすい。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。冷水の上昇は<b>弱く</b>なります。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">4-(4)</span>エルニーニョ現象とは反対に、図1のAの太平洋赤道域の東部における海水温が平年より低い状態が続く現象を何と呼ぶか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ヒートアイランド現象</button>
+        <button class="q4-c" data-v="b">② フェーン現象</button>
+        <button class="q4-c" data-v="c">③ デリンジャー現象</button>
+        <button class="q4-c" data-v="d">④ ラニーニャ現象</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第9講、おつかれさま!</h3>
+  <p>海水の成分、海の層構造、海流、深層循環、エルニーニョ現象、地球上の水と熱の輸送を学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="taiki1.html">◀ 第8講 大気の構造へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="taiki1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第8講 大気の構造</span>
+  </a>
+  <a href="kishou1.html" class="next">
+    <span class="label">NEXT ▶</span>
+    <span class="title">第10講 日本の天気</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

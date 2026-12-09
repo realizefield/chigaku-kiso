@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第10講 日本の天気 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:flex-end;}.ab-row .fig-real{flex:0 0 46%;max-width:46%;margin:4px 0;}.ab-row .fig-real img{max-height:170px;max-width:100%;}.ab3 .fig-real{flex:0 0 31%;max-width:31%;}.ken td:first-child{white-space:nowrap;font-weight:bold;color:#3949AB;}.season{border:1px solid #E3E8F5;border-radius:10px;padding:8px 12px;margin:10px 0;background:#FBFCFF;}.season h5{margin:2px 0 6px;font-size:15.5px;color:#283593;}.season .fig-real img{max-height:190px;}.fs{font-size:20px;letter-spacing:-2px;}</style>
+</head>
+<body data-page="kishou1">
+
+<nav class="topnav">
+  <span class="brand">☁️ GAMBA 地学基礎 大気と海洋</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 大気と海洋 / 第10講</div>
+  <h1>日本の天気 <span class="stars">★★☆</span></h1>
+  <p class="sub">天気予報でよく聞く「前線」「台風」「西高東低」とは何でしょう。温帯低気圧と前線、熱帯低気圧と台風、そして日本の四季の天気を、天気図を読みながら学びます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>温帯低気圧と前線</div>
+
+  <div class="stage challenge" data-ch-id="cs10-u1" data-target="#cs10-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs10-u1-readbox">
+      <h4>▶ 温帯低気圧</h4>
+      <p><span class="kw-blank" data-a="温帯">温帯</span>低気圧は、日本の上空を吹く<span class="kw-blank" data-a="偏西風">偏西風</span>の蛇行によって発生する低気圧です。北側から<span class="kw-blank" data-a="寒">寒</span>気が、南側から<span class="kw-blank" data-a="暖">暖</span>気が入りこみます。暖気が上昇し、寒気が下降するときに生じる<span class="kw-blank" data-a="位置">位置</span>エネルギーをエネルギー源として発達します。温帯低気圧は、熱があまっている赤道付近から、熱が足りない極地方へ、熱を運ぶはたらきをしています。</p>
+      <p>暖気と寒気の境目の面を<span class="kw-blank" data-a="前線面">前線面</span>、前線面が地面と交わる線を<span class="kw-blank" data-a="前線">前線</span>といいます。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">温帯低気圧と前線</div>
+        <div class="fig-ph-desc">ここに、温帯低気圧のまわりにできる2つの前線と、雲のでき方を表す立体的なイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+上から見た図(上半分)と、断面図(下半分)を描く。
+上半分:中央上に低気圧の中心「低」を置き、反時計回りの風の矢印を描く。中心から左下(南西)に青い線に三角の記号が並んだ前線、右下(南東)に赤い線に半円の記号が並んだ前線をのばす。2本の前線にはさまれた南側をうすいオレンジ(あたたかい空気)、それ以外をうすい水色(冷たい空気)でぬる。
+下半分:上の図を東西に切った断面。左側では冷たい空気が、あたたかい空気の下にもぐりこみ、急な坂の境目の上に、縦にのびた大きな雲ができて激しい雨が降っている。右側では、あたたかい空気がゆるやかな坂の境目をはい上がり、横に広がった厚い雲からしとしと雨が降り、その先の上空には、すじ状のうすい雲がある。
+左の前線、右の前線、左の縦にのびた雲、右の横に広がった厚い雲、右上のすじ状の雲に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 寒冷前線　② 温暖前線　③ 積乱雲　④ 乱層雲　⑤ 巻雲</pre></details>
+      </div>
+      <div class="scroll-x">
+      <table class="tbl small ken">
+        <thead><tr><th>前線</th><th>記号</th><th>とくちょう</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kw-blank" data-a="寒冷前線">寒冷前線</span></td><td><span class="fs" style="color:#1E5BD8;">▲▲▲</span></td><td class="l">寒気が暖気の下にもぐりこみ、暖気をおし上げる。前線面の傾きが急で、<span class="kw-blank" data-a="積乱">積乱</span>雲がせまい範囲にでき、短い時間に激しい雨が降る。通過後は気温が下がり、風は北寄りになる。</td></tr>
+          <tr><td><span class="kw-blank" data-a="温暖前線">温暖前線</span></td><td><span class="fs" style="color:#D7263D;">●●●</span></td><td class="l">暖気が寒気の上をゆるやかにはい上がる。<span class="kw-blank" data-a="乱層">乱層</span>雲が広い範囲にでき、おだやかな雨が長く降る。前線の前方には巻雲・高層雲が見られる。通過後は気温が上がる。</td></tr>
+          <tr><td><span class="kw-blank" data-a="閉塞前線">閉塞前線</span></td><td><span class="fs" style="color:#7B3FA0;">▲●▲●</span></td><td class="l">寒冷前線は温暖前線より速く進むので、やがて追いついて重なる。こうしてできる前線。「閉」は閉じる、「塞」は塞ぐの意味。</td></tr>
+          <tr><td><span class="kw-blank" data-a="停滞前線">停滞前線</span></td><td><span class="fs"><span style="color:#1E5BD8;">▼</span><span style="color:#D7263D;">●</span><span style="color:#1E5BD8;">▼</span><span style="color:#D7263D;">●</span></span></td><td class="l">寒気と暖気の勢力がほぼつり合い、ほとんど動かない前線。梅雨前線・秋雨前線がその例。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="ab-row"><div class="fig-real"><img src="img/t10_sekiranun.png" alt="積乱雲" style="max-height:150px;"><div class="caption">積乱雲(寒冷前線)</div></div><div class="fig-real"><img src="img/t10_ransouun.png" alt="乱層雲" style="max-height:150px;"><div class="caption">乱層雲(温暖前線)</div></div></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>温帯低気圧</b>は偏西風の蛇行で発生し、南西に<b>寒冷前線</b>(積乱雲・せまい範囲で激しい雨・通過後に気温が下がる)、南東に<b>温暖前線</b>(乱層雲・広い範囲でおだやかな雨・通過後に気温が上がる)をともなう。寒冷前線が追いつくと<b>閉塞前線</b>。動かない前線が<b>停滞前線</b>。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>温帯低気圧:偏西風の蛇行で発生。寒気と暖気の位置エネルギーで発達</li>
+        <li>寒冷前線:積乱雲・激しい雨・通過後は寒くなる</li>
+        <li>温暖前線:乱層雲・おだやかな雨・通過後は暖かくなる</li>
+        <li>閉塞前線:寒冷前線が温暖前線に追いつく。停滞前線:ほとんど動かない(梅雨・秋雨前線)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　次の各問いに答えよ。</div>
+    <p style="margin:4px 0;">下の図は、低気圧のまわりにできた前線を上から見てモデル化したものである。</p>
+    <svg viewBox="0 0 340 230" style="width:100%;max-width:420px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><rect x="0" y="0" width="340" height="230" fill="#F7FBFF" rx="8"/><ellipse cx="160" cy="55" rx="70" ry="40" fill="none" stroke="#999" stroke-dasharray="4 3"/><ellipse cx="160" cy="60" rx="130" ry="80" fill="none" stroke="#bbb" stroke-dasharray="4 3"/><polyline points="160,55 130,95 95,140 55,195" fill="none" stroke="#1E5BD8" stroke-width="3"/><polygon points="155.8,60.6 147.4,71.8 160.0,72.5" fill="#1E5BD8"/><polygon points="139.0,83.0 130.6,94.2 143.2,94.9" fill="#1E5BD8"/><polygon points="122.0,105.3 113.4,116.3 126.0,117.2" fill="#1E5BD8"/><polygon points="104.8,127.4 96.2,138.4 108.8,139.3" fill="#1E5BD8"/><polygon points="87.9,149.7 79.7,161.0 92.3,161.5" fill="#1E5BD8"/><polygon points="71.5,172.3 63.2,183.7 75.9,184.2" fill="#1E5BD8"/><polyline points="160,55 210,85 260,120 305,170" fill="none" stroke="#D7263D" stroke-width="3"/><path d="M166.0,58.6 A7,7 0 0 1 178.0,65.8 Z" fill="#D7263D"/><path d="M190.0,73.0 A7,7 0 0 1 202.0,80.2 Z" fill="#D7263D"/><path d="M213.8,87.7 A7,7 0 0 1 225.3,95.7 Z" fill="#D7263D"/><path d="M236.8,103.7 A7,7 0 0 1 248.3,111.8 Z" fill="#D7263D"/><path d="M259.8,119.7 A7,7 0 0 1 269.1,130.2 Z" fill="#D7263D"/><path d="M278.5,140.6 A7,7 0 0 1 287.9,151.0 Z" fill="#D7263D"/><path d="M297.2,161.4 A7,7 0 0 1 306.6,171.8 Z" fill="#D7263D"/><text x="160" y="50" font-size="18" fill="#C62828" text-anchor="middle" font-weight="bold">低</text><line x1="15" y1="165" x2="330" y2="165" stroke="#1565C0" stroke-width="1.5"/><text x="10" y="170" font-size="13" fill="#1565C0" text-anchor="middle">S</text><text x="334" y="170" font-size="13" fill="#1565C0" text-anchor="middle">T</text><text x="40" y="110" font-size="18" fill="#222" text-anchor="middle">Ⓐ</text><text x="175" y="140" font-size="18" fill="#222" text-anchor="middle">Ⓑ</text><text x="310" y="62" font-size="18" fill="#222" text-anchor="middle">Ⓒ</text><text x="78" y="128" font-size="15" fill="#1E5BD8" text-anchor="middle">Ⓓ</text><text x="280" y="104" font-size="15" fill="#D7263D" text-anchor="middle">Ⓔ</text><g fill="#90A4AE"><circle cx="108" cy="165" r="9"/><circle cx="118" cy="155" r="9"/><circle cx="126" cy="166" r="9"/></g><text x="100" y="198" font-size="12" fill="#222" text-anchor="middle">Ⓕ の雲</text><g fill="#B0BEC5"><circle cx="225" cy="60" r="8"/><circle cx="240" cy="55" r="8"/><circle cx="255" cy="62" r="8"/><circle cx="270" cy="70" r="8"/></g><text x="250" y="45" font-size="12" fill="#222" text-anchor="middle">Ⓖ の雲</text></svg>
+    <div class="rq">(1) Ⓐ・Ⓑ・Ⓒは寒気・暖気のどちらであるか。<br><details class="ans"><summary>答えを見る</summary><span class="a">Ⓐ 寒気　Ⓑ 暖気　Ⓒ 寒気</span></details></div>
+    <div class="rq">(2) Ⓓ・Ⓔの前線の名を書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">Ⓓ 寒冷前線　Ⓔ 温暖前線</span></details></div>
+    <div class="rq">(3) Ⓕ・Ⓖの雲の名を書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">Ⓕ 積乱雲　Ⓖ 乱層雲</span></details></div>
+    <div class="rq">(4) 次のうち、正しいものを1つ選べ。<br>a. 前線は、低気圧のまわりにしかできない。<br>b. 前線は、高気圧、低気圧、どちらにも現われない。<br>c. 前線は、高気圧、低気圧のどちらにもできる。<br>d. 前線は、高気圧の方が、低気圧より現われやすい。<br><details class="ans"><summary>答えを見る</summary><span class="a">a</span></details></div>
+    <div class="rq">(5) S―Tの垂直断面図のうち、正しいものを選べ。(青い線は寒冷前線の前線面、赤い線は温暖前線の前線面)
+<div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;"><div style="flex:1 1 45%;min-width:140px;text-align:center;font-weight:bold;">a.<svg viewBox="0 0 240 85" style="width:100%;max-width:240px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="70" x2="235" y2="70" stroke="#555" stroke-width="2"/><line x1="12" y1="72" x2="6" y2="80" stroke="#aaa"/><line x1="20" y1="72" x2="14" y2="80" stroke="#aaa"/><line x1="28" y1="72" x2="22" y2="80" stroke="#aaa"/><line x1="36" y1="72" x2="30" y2="80" stroke="#aaa"/><line x1="44" y1="72" x2="38" y2="80" stroke="#aaa"/><line x1="52" y1="72" x2="46" y2="80" stroke="#aaa"/><line x1="60" y1="72" x2="54" y2="80" stroke="#aaa"/><line x1="68" y1="72" x2="62" y2="80" stroke="#aaa"/><line x1="76" y1="72" x2="70" y2="80" stroke="#aaa"/><line x1="84" y1="72" x2="78" y2="80" stroke="#aaa"/><line x1="92" y1="72" x2="86" y2="80" stroke="#aaa"/><line x1="100" y1="72" x2="94" y2="80" stroke="#aaa"/><line x1="108" y1="72" x2="102" y2="80" stroke="#aaa"/><line x1="116" y1="72" x2="110" y2="80" stroke="#aaa"/><line x1="124" y1="72" x2="118" y2="80" stroke="#aaa"/><line x1="132" y1="72" x2="126" y2="80" stroke="#aaa"/><line x1="140" y1="72" x2="134" y2="80" stroke="#aaa"/><line x1="148" y1="72" x2="142" y2="80" stroke="#aaa"/><line x1="156" y1="72" x2="150" y2="80" stroke="#aaa"/><line x1="164" y1="72" x2="158" y2="80" stroke="#aaa"/><line x1="172" y1="72" x2="166" y2="80" stroke="#aaa"/><line x1="180" y1="72" x2="174" y2="80" stroke="#aaa"/><line x1="188" y1="72" x2="182" y2="80" stroke="#aaa"/><line x1="196" y1="72" x2="190" y2="80" stroke="#aaa"/><line x1="204" y1="72" x2="198" y2="80" stroke="#aaa"/><line x1="212" y1="72" x2="206" y2="80" stroke="#aaa"/><line x1="220" y1="72" x2="214" y2="80" stroke="#aaa"/><line x1="228" y1="72" x2="222" y2="80" stroke="#aaa"/><line x1="50" y1="70" x2="100" y2="20" stroke="#1E5BD8" stroke-width="2.5"/><line x1="190" y1="70" x2="140" y2="20" stroke="#D7263D" stroke-width="2.5"/><text x="25" y="60" font-size="12" fill="#222" text-anchor="middle">寒気</text><text x="120" y="60" font-size="12" fill="#222" text-anchor="middle">暖気</text><text x="215" y="60" font-size="12" fill="#222" text-anchor="middle">寒気</text></svg></div><div style="flex:1 1 45%;min-width:140px;text-align:center;font-weight:bold;">b.<svg viewBox="0 0 240 85" style="width:100%;max-width:240px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="70" x2="235" y2="70" stroke="#555" stroke-width="2"/><line x1="12" y1="72" x2="6" y2="80" stroke="#aaa"/><line x1="20" y1="72" x2="14" y2="80" stroke="#aaa"/><line x1="28" y1="72" x2="22" y2="80" stroke="#aaa"/><line x1="36" y1="72" x2="30" y2="80" stroke="#aaa"/><line x1="44" y1="72" x2="38" y2="80" stroke="#aaa"/><line x1="52" y1="72" x2="46" y2="80" stroke="#aaa"/><line x1="60" y1="72" x2="54" y2="80" stroke="#aaa"/><line x1="68" y1="72" x2="62" y2="80" stroke="#aaa"/><line x1="76" y1="72" x2="70" y2="80" stroke="#aaa"/><line x1="84" y1="72" x2="78" y2="80" stroke="#aaa"/><line x1="92" y1="72" x2="86" y2="80" stroke="#aaa"/><line x1="100" y1="72" x2="94" y2="80" stroke="#aaa"/><line x1="108" y1="72" x2="102" y2="80" stroke="#aaa"/><line x1="116" y1="72" x2="110" y2="80" stroke="#aaa"/><line x1="124" y1="72" x2="118" y2="80" stroke="#aaa"/><line x1="132" y1="72" x2="126" y2="80" stroke="#aaa"/><line x1="140" y1="72" x2="134" y2="80" stroke="#aaa"/><line x1="148" y1="72" x2="142" y2="80" stroke="#aaa"/><line x1="156" y1="72" x2="150" y2="80" stroke="#aaa"/><line x1="164" y1="72" x2="158" y2="80" stroke="#aaa"/><line x1="172" y1="72" x2="166" y2="80" stroke="#aaa"/><line x1="180" y1="72" x2="174" y2="80" stroke="#aaa"/><line x1="188" y1="72" x2="182" y2="80" stroke="#aaa"/><line x1="196" y1="72" x2="190" y2="80" stroke="#aaa"/><line x1="204" y1="72" x2="198" y2="80" stroke="#aaa"/><line x1="212" y1="72" x2="206" y2="80" stroke="#aaa"/><line x1="220" y1="72" x2="214" y2="80" stroke="#aaa"/><line x1="228" y1="72" x2="222" y2="80" stroke="#aaa"/><line x1="80" y1="70" x2="5" y2="40" stroke="#1E5BD8" stroke-width="2.5"/><line x1="160" y1="70" x2="185" y2="15" stroke="#D7263D" stroke-width="2.5"/><text x="22" y="62" font-size="12" fill="#222" text-anchor="middle">寒気</text><text x="118" y="45" font-size="12" fill="#222" text-anchor="middle">暖気</text><text x="212" y="62" font-size="12" fill="#222" text-anchor="middle">寒気</text></svg></div><div style="flex:1 1 45%;min-width:140px;text-align:center;font-weight:bold;">c.<svg viewBox="0 0 240 85" style="width:100%;max-width:240px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="70" x2="235" y2="70" stroke="#555" stroke-width="2"/><line x1="12" y1="72" x2="6" y2="80" stroke="#aaa"/><line x1="20" y1="72" x2="14" y2="80" stroke="#aaa"/><line x1="28" y1="72" x2="22" y2="80" stroke="#aaa"/><line x1="36" y1="72" x2="30" y2="80" stroke="#aaa"/><line x1="44" y1="72" x2="38" y2="80" stroke="#aaa"/><line x1="52" y1="72" x2="46" y2="80" stroke="#aaa"/><line x1="60" y1="72" x2="54" y2="80" stroke="#aaa"/><line x1="68" y1="72" x2="62" y2="80" stroke="#aaa"/><line x1="76" y1="72" x2="70" y2="80" stroke="#aaa"/><line x1="84" y1="72" x2="78" y2="80" stroke="#aaa"/><line x1="92" y1="72" x2="86" y2="80" stroke="#aaa"/><line x1="100" y1="72" x2="94" y2="80" stroke="#aaa"/><line x1="108" y1="72" x2="102" y2="80" stroke="#aaa"/><line x1="116" y1="72" x2="110" y2="80" stroke="#aaa"/><line x1="124" y1="72" x2="118" y2="80" stroke="#aaa"/><line x1="132" y1="72" x2="126" y2="80" stroke="#aaa"/><line x1="140" y1="72" x2="134" y2="80" stroke="#aaa"/><line x1="148" y1="72" x2="142" y2="80" stroke="#aaa"/><line x1="156" y1="72" x2="150" y2="80" stroke="#aaa"/><line x1="164" y1="72" x2="158" y2="80" stroke="#aaa"/><line x1="172" y1="72" x2="166" y2="80" stroke="#aaa"/><line x1="180" y1="72" x2="174" y2="80" stroke="#aaa"/><line x1="188" y1="72" x2="182" y2="80" stroke="#aaa"/><line x1="196" y1="72" x2="190" y2="80" stroke="#aaa"/><line x1="204" y1="72" x2="198" y2="80" stroke="#aaa"/><line x1="212" y1="72" x2="206" y2="80" stroke="#aaa"/><line x1="220" y1="72" x2="214" y2="80" stroke="#aaa"/><line x1="228" y1="72" x2="222" y2="80" stroke="#aaa"/><line x1="80" y1="70" x2="5" y2="40" stroke="#1E5BD8" stroke-width="2.5"/><line x1="160" y1="70" x2="235" y2="40" stroke="#D7263D" stroke-width="2.5"/><text x="22" y="62" font-size="12" fill="#222" text-anchor="middle">寒気</text><text x="118" y="45" font-size="12" fill="#222" text-anchor="middle">暖気</text><text x="212" y="62" font-size="12" fill="#222" text-anchor="middle">寒気</text></svg></div><div style="flex:1 1 45%;min-width:140px;text-align:center;font-weight:bold;">d.<svg viewBox="0 0 240 85" style="width:100%;max-width:240px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="70" x2="235" y2="70" stroke="#555" stroke-width="2"/><line x1="12" y1="72" x2="6" y2="80" stroke="#aaa"/><line x1="20" y1="72" x2="14" y2="80" stroke="#aaa"/><line x1="28" y1="72" x2="22" y2="80" stroke="#aaa"/><line x1="36" y1="72" x2="30" y2="80" stroke="#aaa"/><line x1="44" y1="72" x2="38" y2="80" stroke="#aaa"/><line x1="52" y1="72" x2="46" y2="80" stroke="#aaa"/><line x1="60" y1="72" x2="54" y2="80" stroke="#aaa"/><line x1="68" y1="72" x2="62" y2="80" stroke="#aaa"/><line x1="76" y1="72" x2="70" y2="80" stroke="#aaa"/><line x1="84" y1="72" x2="78" y2="80" stroke="#aaa"/><line x1="92" y1="72" x2="86" y2="80" stroke="#aaa"/><line x1="100" y1="72" x2="94" y2="80" stroke="#aaa"/><line x1="108" y1="72" x2="102" y2="80" stroke="#aaa"/><line x1="116" y1="72" x2="110" y2="80" stroke="#aaa"/><line x1="124" y1="72" x2="118" y2="80" stroke="#aaa"/><line x1="132" y1="72" x2="126" y2="80" stroke="#aaa"/><line x1="140" y1="72" x2="134" y2="80" stroke="#aaa"/><line x1="148" y1="72" x2="142" y2="80" stroke="#aaa"/><line x1="156" y1="72" x2="150" y2="80" stroke="#aaa"/><line x1="164" y1="72" x2="158" y2="80" stroke="#aaa"/><line x1="172" y1="72" x2="166" y2="80" stroke="#aaa"/><line x1="180" y1="72" x2="174" y2="80" stroke="#aaa"/><line x1="188" y1="72" x2="182" y2="80" stroke="#aaa"/><line x1="196" y1="72" x2="190" y2="80" stroke="#aaa"/><line x1="204" y1="72" x2="198" y2="80" stroke="#aaa"/><line x1="212" y1="72" x2="206" y2="80" stroke="#aaa"/><line x1="220" y1="72" x2="214" y2="80" stroke="#aaa"/><line x1="228" y1="72" x2="222" y2="80" stroke="#aaa"/><line x1="70" y1="70" x2="40" y2="15" stroke="#1E5BD8" stroke-width="2.5"/><line x1="160" y1="70" x2="235" y2="35" stroke="#D7263D" stroke-width="2.5"/><text x="22" y="62" font-size="12" fill="#222" text-anchor="middle">寒気</text><text x="118" y="45" font-size="12" fill="#222" text-anchor="middle">暖気</text><text x="212" y="62" font-size="12" fill="#222" text-anchor="middle">寒気</text></svg></div></div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">d(寒冷前線は傾きが急、温暖前線は傾きがゆるやか。暖気は寒気の上にある)</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　各問に答えよ。</div>
+    <div class="rq">(1) 次の前線の名を書け。(記号がついている側に進む)
+<svg viewBox="0 0 300 235" style="width:100%;max-width:340px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><g transform="translate(0,0)"><text x="75" y="20" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">ア</text><polyline points="20,60 130,60" fill="none" stroke="#1E5BD8" stroke-width="3"/><polygon points="27.0,60.0 41.0,60.0 34.0,49.5" fill="#1E5BD8"/><polygon points="55.0,60.0 69.0,60.0 62.0,49.5" fill="#1E5BD8"/><polygon points="83.0,60.0 97.0,60.0 90.0,49.5" fill="#1E5BD8"/><polygon points="111.0,60.0 125.0,60.0 118.0,49.5" fill="#1E5BD8"/><path d="M75,95 l0,-14 m-5,5 l5,-5 l5,5" stroke="#555" fill="none" stroke-width="1.5"/><text x="75" y="110" font-size="11" fill="#555" text-anchor="middle">進む向き</text></g><g transform="translate(0,0)"><text x="225" y="20" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">イ</text><polyline points="170,60 280,60" fill="none" stroke="#7B3FA0" stroke-width="3"/><polygon points="177.0,60.0 191.0,60.0 184.0,49.5" fill="#7B3FA0"/><path d="M205.0,60.0 A7,7 0 0 1 219.0,60.0 Z" fill="#7B3FA0"/><polygon points="233.0,60.0 247.0,60.0 240.0,49.5" fill="#7B3FA0"/><path d="M261.0,60.0 A7,7 0 0 1 275.0,60.0 Z" fill="#7B3FA0"/><path d="M225,95 l0,-14 m-5,5 l5,-5 l5,5" stroke="#555" fill="none" stroke-width="1.5"/><text x="225" y="110" font-size="11" fill="#555" text-anchor="middle">進む向き</text></g><g transform="translate(0,115)"><text x="75" y="20" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">ウ</text><polyline points="20,60 130,60" fill="none" stroke="#D7263D" stroke-width="3"/><path d="M27.0,60.0 A7,7 0 0 1 41.0,60.0 Z" fill="#D7263D"/><path d="M55.0,60.0 A7,7 0 0 1 69.0,60.0 Z" fill="#D7263D"/><path d="M83.0,60.0 A7,7 0 0 1 97.0,60.0 Z" fill="#D7263D"/><path d="M111.0,60.0 A7,7 0 0 1 125.0,60.0 Z" fill="#D7263D"/><path d="M75,95 l0,-14 m-5,5 l5,-5 l5,5" stroke="#555" fill="none" stroke-width="1.5"/><text x="75" y="110" font-size="11" fill="#555" text-anchor="middle">進む向き</text></g><g transform="translate(0,115)"><text x="225" y="20" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">エ</text><polyline points="170,60 280,60" fill="none" stroke="#1E5BD8" stroke-width="3"/><polygon points="177.0,60.0 191.0,60.0 184.0,70.5" fill="#1E5BD8"/><path d="M205.0,60.0 A7,7 0 0 1 219.0,60.0 Z" fill="#D7263D"/><polygon points="233.0,60.0 247.0,60.0 240.0,70.5" fill="#1E5BD8"/><path d="M261.0,60.0 A7,7 0 0 1 275.0,60.0 Z" fill="#D7263D"/><path d="M225,95 l0,-14 m-5,5 l5,-5 l5,5" stroke="#555" fill="none" stroke-width="1.5"/><text x="225" y="110" font-size="11" fill="#555" text-anchor="middle">ほとんど動かない</text></g></svg>
+      <details class="ans"><summary>答えを見る</summary><span class="a">ア 寒冷前線　イ 閉塞前線　ウ 温暖前線　エ 停滞前線</span></details></div>
+    <p style="margin:8px 0 4px;">(2) 下の天気図では、PA・PBに前線が見られた。問いに答えよ。</p>
+    <svg viewBox="0 0 320 220" style="width:100%;max-width:380px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><rect x="0" y="0" width="320" height="220" fill="#F7FBFF" rx="8"/><ellipse cx="160" cy="70" rx="60" ry="40" fill="none" stroke="#999"/><ellipse cx="160" cy="85" rx="120" ry="90" fill="none" stroke="#bbb"/><polyline points="160,55 130,100 95,150 60,200" fill="none" stroke="#1E5BD8" stroke-width="3"/><polygon points="156.1,60.8 148.4,72.5 161.0,72.5" fill="#1E5BD8"/><polygon points="140.6,84.1 132.8,95.8 145.4,95.8" fill="#1E5BD8"/><polygon points="124.9,107.3 116.9,118.8 129.5,119.1" fill="#1E5BD8"/><polygon points="108.8,130.2 100.8,141.7 113.4,142.0" fill="#1E5BD8"/><polygon points="92.8,153.2 84.7,164.7 97.4,164.9" fill="#1E5BD8"/><polygon points="76.7,176.1 68.7,187.6 81.3,187.9" fill="#1E5BD8"/><polyline points="160,55 205,95 240,140 265,195" fill="none" stroke="#D7263D" stroke-width="3"/><path d="M165.2,59.7 A7,7 0 0 1 175.7,69.0 Z" fill="#D7263D"/><path d="M186.2,78.3 A7,7 0 0 1 196.6,87.6 Z" fill="#D7263D"/><path d="M206.7,97.2 A7,7 0 0 1 215.3,108.3 Z" fill="#D7263D"/><path d="M223.9,119.3 A7,7 0 0 1 232.5,130.4 Z" fill="#D7263D"/><path d="M240.7,141.6 A7,7 0 0 1 246.5,154.4 Z" fill="#D7263D"/><path d="M252.3,167.1 A7,7 0 0 1 258.1,179.9 Z" fill="#D7263D"/><text x="160" y="48" font-size="16" fill="#C62828" text-anchor="middle" font-weight="bold">P</text><text x="50" y="210" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">A</text><text x="275" y="210" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">B</text><line x1="80" y1="105" x2="125" y2="150" stroke="#333" stroke-width="2"/><text x="74" y="104" font-size="13" fill="#222" text-anchor="middle">C</text><text x="132" y="160" font-size="13" fill="#222" text-anchor="middle">D</text><line x1="205" y1="140" x2="255" y2="110" stroke="#333" stroke-width="2"/><text x="198" y="152" font-size="13" fill="#222" text-anchor="middle">E</text><text x="263" y="110" font-size="13" fill="#222" text-anchor="middle">F</text><circle cx="285" cy="80" r="3.5" fill="#000"/><text x="295" y="76" font-size="13" fill="#222" text-anchor="middle">Q</text><circle cx="150" cy="120" r="3.5" fill="#000"/><text x="160" y="124" font-size="13" fill="#222" text-anchor="middle">R</text><circle cx="70" cy="80" r="3.5" fill="#000"/><text x="60" y="76" font-size="13" fill="#222" text-anchor="middle">S</text></svg>
+    <div class="rq">ア) Pは、高気圧・低気圧のどちらか。<br><details class="ans"><summary>答えを見る</summary><span class="a">低気圧</span></details></div>
+    <div class="rq">イ) PA・PBの前線名を書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">PA 寒冷前線　PB 温暖前線</span></details></div>
+    <div class="rq">ウ) C―D、E―Fの垂直断面の形を、それぞれ次から選べ。
+<div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;"><div style="flex:1 1 22%;min-width:120px;text-align:center;font-weight:bold;">a.<svg viewBox="0 0 160 75" style="width:100%;max-width:170px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="60" x2="155" y2="60" stroke="#555" stroke-width="2"/><line x1="12" y1="62" x2="6" y2="70" stroke="#aaa"/><line x1="20" y1="62" x2="14" y2="70" stroke="#aaa"/><line x1="28" y1="62" x2="22" y2="70" stroke="#aaa"/><line x1="36" y1="62" x2="30" y2="70" stroke="#aaa"/><line x1="44" y1="62" x2="38" y2="70" stroke="#aaa"/><line x1="52" y1="62" x2="46" y2="70" stroke="#aaa"/><line x1="60" y1="62" x2="54" y2="70" stroke="#aaa"/><line x1="68" y1="62" x2="62" y2="70" stroke="#aaa"/><line x1="76" y1="62" x2="70" y2="70" stroke="#aaa"/><line x1="84" y1="62" x2="78" y2="70" stroke="#aaa"/><line x1="92" y1="62" x2="86" y2="70" stroke="#aaa"/><line x1="100" y1="62" x2="94" y2="70" stroke="#aaa"/><line x1="108" y1="62" x2="102" y2="70" stroke="#aaa"/><line x1="116" y1="62" x2="110" y2="70" stroke="#aaa"/><line x1="124" y1="62" x2="118" y2="70" stroke="#aaa"/><line x1="132" y1="62" x2="126" y2="70" stroke="#aaa"/><line x1="140" y1="62" x2="134" y2="70" stroke="#aaa"/><line x1="148" y1="62" x2="142" y2="70" stroke="#aaa"/><defs><marker id="aha" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs><line x1="70" y1="60" x2="150" y2="15" stroke="#333" stroke-width="2"/><path d="M15,52 Q60,48 120,25" stroke="#222" stroke-width="2.5" fill="none" marker-end="url(#aha)"/></svg></div><div style="flex:1 1 22%;min-width:120px;text-align:center;font-weight:bold;">b.<svg viewBox="0 0 160 75" style="width:100%;max-width:170px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="60" x2="155" y2="60" stroke="#555" stroke-width="2"/><line x1="12" y1="62" x2="6" y2="70" stroke="#aaa"/><line x1="20" y1="62" x2="14" y2="70" stroke="#aaa"/><line x1="28" y1="62" x2="22" y2="70" stroke="#aaa"/><line x1="36" y1="62" x2="30" y2="70" stroke="#aaa"/><line x1="44" y1="62" x2="38" y2="70" stroke="#aaa"/><line x1="52" y1="62" x2="46" y2="70" stroke="#aaa"/><line x1="60" y1="62" x2="54" y2="70" stroke="#aaa"/><line x1="68" y1="62" x2="62" y2="70" stroke="#aaa"/><line x1="76" y1="62" x2="70" y2="70" stroke="#aaa"/><line x1="84" y1="62" x2="78" y2="70" stroke="#aaa"/><line x1="92" y1="62" x2="86" y2="70" stroke="#aaa"/><line x1="100" y1="62" x2="94" y2="70" stroke="#aaa"/><line x1="108" y1="62" x2="102" y2="70" stroke="#aaa"/><line x1="116" y1="62" x2="110" y2="70" stroke="#aaa"/><line x1="124" y1="62" x2="118" y2="70" stroke="#aaa"/><line x1="132" y1="62" x2="126" y2="70" stroke="#aaa"/><line x1="140" y1="62" x2="134" y2="70" stroke="#aaa"/><line x1="148" y1="62" x2="142" y2="70" stroke="#aaa"/><defs><marker id="ahb" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs><line x1="90" y1="60" x2="10" y2="15" stroke="#333" stroke-width="2"/><path d="M145,52 Q100,48 40,25" stroke="#222" stroke-width="2.5" fill="none" marker-end="url(#ahb)"/></svg></div><div style="flex:1 1 22%;min-width:120px;text-align:center;font-weight:bold;">c.<svg viewBox="0 0 160 75" style="width:100%;max-width:170px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="60" x2="155" y2="60" stroke="#555" stroke-width="2"/><line x1="12" y1="62" x2="6" y2="70" stroke="#aaa"/><line x1="20" y1="62" x2="14" y2="70" stroke="#aaa"/><line x1="28" y1="62" x2="22" y2="70" stroke="#aaa"/><line x1="36" y1="62" x2="30" y2="70" stroke="#aaa"/><line x1="44" y1="62" x2="38" y2="70" stroke="#aaa"/><line x1="52" y1="62" x2="46" y2="70" stroke="#aaa"/><line x1="60" y1="62" x2="54" y2="70" stroke="#aaa"/><line x1="68" y1="62" x2="62" y2="70" stroke="#aaa"/><line x1="76" y1="62" x2="70" y2="70" stroke="#aaa"/><line x1="84" y1="62" x2="78" y2="70" stroke="#aaa"/><line x1="92" y1="62" x2="86" y2="70" stroke="#aaa"/><line x1="100" y1="62" x2="94" y2="70" stroke="#aaa"/><line x1="108" y1="62" x2="102" y2="70" stroke="#aaa"/><line x1="116" y1="62" x2="110" y2="70" stroke="#aaa"/><line x1="124" y1="62" x2="118" y2="70" stroke="#aaa"/><line x1="132" y1="62" x2="126" y2="70" stroke="#aaa"/><line x1="140" y1="62" x2="134" y2="70" stroke="#aaa"/><line x1="148" y1="62" x2="142" y2="70" stroke="#aaa"/><defs><marker id="ahc" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs><path d="M20,20 Q75,25 82,60" stroke="#333" stroke-width="2" fill="none"/><line x1="30" y1="52" x2="72" y2="52" stroke="#222" stroke-width="2.5" marker-end="url(#ahc)"/><path d="M92,55 Q96,40 92,15" stroke="#222" stroke-width="2.5" fill="none" marker-end="url(#ahc)"/></svg></div><div style="flex:1 1 22%;min-width:120px;text-align:center;font-weight:bold;">d.<svg viewBox="0 0 160 75" style="width:100%;max-width:170px;display:block;margin:6px auto;" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="5" y1="60" x2="155" y2="60" stroke="#555" stroke-width="2"/><line x1="12" y1="62" x2="6" y2="70" stroke="#aaa"/><line x1="20" y1="62" x2="14" y2="70" stroke="#aaa"/><line x1="28" y1="62" x2="22" y2="70" stroke="#aaa"/><line x1="36" y1="62" x2="30" y2="70" stroke="#aaa"/><line x1="44" y1="62" x2="38" y2="70" stroke="#aaa"/><line x1="52" y1="62" x2="46" y2="70" stroke="#aaa"/><line x1="60" y1="62" x2="54" y2="70" stroke="#aaa"/><line x1="68" y1="62" x2="62" y2="70" stroke="#aaa"/><line x1="76" y1="62" x2="70" y2="70" stroke="#aaa"/><line x1="84" y1="62" x2="78" y2="70" stroke="#aaa"/><line x1="92" y1="62" x2="86" y2="70" stroke="#aaa"/><line x1="100" y1="62" x2="94" y2="70" stroke="#aaa"/><line x1="108" y1="62" x2="102" y2="70" stroke="#aaa"/><line x1="116" y1="62" x2="110" y2="70" stroke="#aaa"/><line x1="124" y1="62" x2="118" y2="70" stroke="#aaa"/><line x1="132" y1="62" x2="126" y2="70" stroke="#aaa"/><line x1="140" y1="62" x2="134" y2="70" stroke="#aaa"/><line x1="148" y1="62" x2="142" y2="70" stroke="#aaa"/><defs><marker id="ahd" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs><path d="M140,20 Q85,25 78,60" stroke="#333" stroke-width="2" fill="none"/><line x1="130" y1="52" x2="88" y2="52" stroke="#222" stroke-width="2.5" marker-end="url(#ahd)"/><path d="M68,55 Q64,40 68,15" stroke="#222" stroke-width="2.5" fill="none" marker-end="url(#ahd)"/></svg></div></div><p style="font-size:12.5px;color:#666;text-align:center;margin:0;">(左が西、右が東。矢印は空気の動き)</p>
+      <details class="ans"><summary>答えを見る</summary><span class="a">C―D:c　E―F:a</span></details></div>
+    <div class="rq">エ) Q・R地点の人は、前線通過後どのような天気の変化をうけるか。それぞれa〜dから選べ。<br>a. しばらくおだやかな雨が降り続いていたが、急に寒くなり、激しい雨が降り出した。<br>b. 気温が急に下がるとともに、激しいにわか雨が降った。<br>c. しばらくおだやかな雨が降り続いていたが、急に暖かくなり晴れた。<br>d. 雨はほとんど降っておらず、天気は晴れていて、特に変化は見られなかった。<br><details class="ans"><summary>答えを見る</summary><span class="a">Q地点:c(温暖前線が通過)　R地点:b(寒冷前線が通過)</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>寒冷前線の付近にできる雲はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:乱層雲</button>
+        <button class="q4-c" data-v="b">イ:積乱雲</button>
+        <button class="q4-c" data-v="c">ウ:巻雲</button>
+        <button class="q4-c" data-v="d">エ:高層雲</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>温暖前線が通過すると、気温が上がる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問3</span>梅雨前線のように、ほとんど動かない前線はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:寒冷前線</button>
+        <button class="q4-c" data-v="b">イ:温暖前線</button>
+        <button class="q4-c" data-v="c">ウ:閉塞前線</button>
+        <button class="q4-c" data-v="d">エ:停滞前線</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>温帯低気圧は、赤道付近の熱帯の海で発生する。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 温帯低気圧は、中緯度で<b>偏西風の蛇行</b>によって発生します。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs10-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs10-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>熱帯低気圧と台風</div>
+
+  <div class="stage challenge" data-ch-id="cs10-u2" data-target="#cs10-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs10-u2-readbox">
+      <h4>▶ 熱帯低気圧</h4>
+      <p><span class="kw-blank" data-a="熱帯">熱帯</span>低気圧は、熱帯で発生した低気圧です。寒気をともなわないので、前線はありません。海からの水蒸気が<span class="kw-blank" data-a="凝結">凝結</span>して水滴になるときに出す熱(<span class="kw-blank" data-a="潜熱">潜熱</span>)をエネルギー源にしています。</p>
+      <ul>
+        <li>海面水温がおよそ26〜27℃以上のあたたかい海で発生します。</li>
+        <li>赤道上では<span class="kw-blank" data-a="転向力">転向力</span>がはたらかないので、発生しません。</li>
+      </ul>
+      <p>北太平洋の西部で発生した熱帯低気圧のうち、最大風速が<span class="kw-blank" data-a="17.2">17.2</span>m/秒以上のものを<span class="kw-blank" data-a="台風">台風</span>といいます。</p>
+      <h4>▶ 台風のつくり</h4>
+      <p>台風の半径は300〜500km、高さは約15km(対流圏の上端まで)です。下層では暖かく湿った空気が<span class="kw-blank" data-a="反時計">反時計</span>まわりに中心へ流れこみ、上空では<span class="kw-blank" data-a="時計">時計</span>まわりにふき出します。中心には弱い下降気流があるので、雲がほとんどない<span class="kw-blank" data-a="台風の目">台風の目</span>ができます。</p>
+      <div class="ab-row"><div class="fig-real"><img src="img/t10_taifu_danmen.png" alt="台風の断面" style="max-height:150px;"><div class="caption">台風の断面</div></div><div class="fig-real"><img src="img/t10_taifu_shinro.png" alt="台風の進路" style="max-height:170px;"><div class="caption">月ごとの台風の進路</div></div></div>
+      <h4>▶ 台風の進路</h4>
+      <p>① 熱帯で台風が発生 → ② <span class="kw-blank" data-a="北太平洋">北太平洋</span>高気圧(太平洋高気圧)のふちに沿って、西から北へ進む → ③ 中緯度に入ると<span class="kw-blank" data-a="偏西風">偏西風</span>に流されて、北東へ進む。上陸すると、エネルギー源の水蒸気が減るので勢力は弱まります。</p>
+      <h4>▶ 台風による災害</h4>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="高潮">高潮</span></span>気圧が1hPa下がると、海面は約<span class="kw-blank" data-a="1">1</span>cm上がります。満潮のときに台風が来ると、海面が上がって堤防をこえ、大きな被害が出ることがあります。</li>
+        <li><span class="t"><span class="kw-blank" data-a="危険半円">危険半円</span></span>台風の進む方向の<span class="kw-blank" data-a="右">右</span>側では、台風に流れこむ風と、台風を進める風の向きが同じになるので、風が強くなります。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">台風の危険半円</div>
+        <div class="fig-ph-desc">ここに、台風の進む向きと、右側で風が強くなるようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+上から見た台風の渦を中央に描く(反時計回りの雲の渦、中心に目)。
+台風の進む向き(北)を、渦の上に太い黒い矢印で示す。
+渦の右半分をうすい赤、左半分をうすい青でぬる。
+右半分には、渦の風の矢印と進む向きの矢印が同じ向きに重なって、太く長い矢印になっているようすを描く。左半分では、2つの矢印が逆向きで、細く短い矢印になっている。
+右半分、左半分、中心の目、進む向きの矢印に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 危険半円(風が強い)　② 可航半円(風が比較的弱い)　③ 台風の目　④ 台風の進行方向</pre></details>
+      </div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>台風</b>:最大風速<b>17.2m/秒</b>以上の熱帯低気圧。エネルギー源は水蒸気の<b>潜熱</b>。前線はない。中心は<b>台風の目</b>。進路は<b>太平洋高気圧のふち → 偏西風で北東へ</b>。進む方向の<b>右側が危険半円</b>。1hPaで海面約1cm上昇 → <b>高潮</b>。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>熱帯低気圧:前線なし。エネルギー源は水蒸気の潜熱</li>
+        <li>台風:最大風速17.2m/秒以上。下層は反時計回りに流れこむ</li>
+        <li>進路:太平洋高気圧のふち → 偏西風で北東へ</li>
+        <li>右側が危険半円。1hPaで海面1cm上昇 → 高潮</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>台風のエネルギー源はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:寒気と暖気の位置エネルギー</button>
+        <button class="q4-c" data-v="b">イ:偏西風のエネルギー</button>
+        <button class="q4-c" data-v="c">ウ:水蒸気が凝結するときに出す熱</button>
+        <button class="q4-c" data-v="d">エ:地球内部の熱</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>台風には、寒冷前線と温暖前線がともなう。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 熱帯低気圧(台風)は寒気をともなわないので、<b>前線はありません</b>。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問3</span>台風の進む方向に対して、風が強くなるのはどちら側か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:左側</button>
+        <button class="q4-c" data-v="b">イ:右側</button>
+        <button class="q4-c" data-v="c">ウ:前方</button>
+        <button class="q4-c" data-v="d">エ:後方</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>気圧が下がると海面が持ち上がり、高潮の原因になる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。1hPaで約1cm上がります。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs10-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs10-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>日本の天気と四季</div>
+
+  <div class="stage challenge" data-ch-id="cs10-u3" data-target="#cs10-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs10-u3-readbox">
+      <p>日本のまわりの4つの大きな高気圧が、日本の四季の天気に影響をあたえています。</p>
+      <div class="fig-real"><img src="img/t10_kikoudan.png" alt="日本のまわりの4つの高気圧" style="max-height:200px;"><div class="caption">日本のまわりの4つの高気圧 A〜D</div></div>
+      <div class="scroll-x">
+      <table class="tbl small ken">
+        <thead><tr><th></th><th>高気圧</th><th>とくちょう</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td><span class="kw-blank" data-a="シベリア">シベリア</span>高気圧</td><td>大陸・北 → 乾燥・寒冷</td></tr>
+          <tr><td>B</td><td><span class="kw-blank" data-a="揚子江">揚子江</span>高気圧</td><td>大陸・南 → 乾燥・温暖</td></tr>
+          <tr><td>C</td><td><span class="kw-blank" data-a="北太平洋">北太平洋</span>(小笠原)高気圧</td><td>海上・南 → 湿潤・温暖</td></tr>
+          <tr><td>D</td><td><span class="kw-blank" data-a="オホーツク海">オホーツク海</span>高気圧</td><td>海上・北 → 湿潤・寒冷</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>大陸の上の高気圧(A・B)は<span class="kw-blank" data-a="乾いた">乾いた</span>高気圧、海の上の高気圧(C・D)は<span class="kw-blank" data-a="湿った">湿った</span>高気圧です。北にあるA・Dは冷たく、南にあるB・Cはあたたかい高気圧です。</p>
+      <h4>▶ 日本の四季</h4>
+      <div class="season"><h5>【1】冬</h5><p>冬には<span class="kw-blank" data-a="シベリア">シベリア</span>高気圧が発達し、<span class="kw-blank" data-a="北西">北西</span>の季節風がふきます。冷たい空気が日本海をわたるときに水蒸気をふくんで湿り、日本海側に大量の雪を降らせます。西に高気圧、東に低気圧がある<span class="kw-blank" data-a="西高東低">西高東低</span>の気圧配置で、等圧線が日本列島を南北につらぬきます。</p><div class="fig-real"><img src="img/t10_fuyu.jpg" alt="冬の天気図(西高東低)" style="max-height:190px;"><div class="caption">冬の天気図(西高東低)</div></div></div>
+      <div class="season"><h5>【2】春</h5><p>春には、<span class="kw-blank" data-a="揚子江">揚子江</span>高気圧からちぎれた移動性高気圧と、低気圧が交互に日本列島を通ります。そのため天気がかわりやすいのが特徴です。「春一番」など、強い南風がふくこともあります。</p><div class="fig-real"><img src="img/t10_haru.jpg" alt="春の天気図(移動性高気圧と低気圧)" style="max-height:190px;"><div class="caption">春の天気図(移動性高気圧と低気圧)</div></div></div>
+      <div class="season"><h5>【3】梅雨(6月〜7月)</h5><p>6月〜7月ごろの長雨を梅雨(つゆ・ばいう)といいます。北の<span class="kw-blank" data-a="オホーツク海">オホーツク海</span>高気圧と、南の北太平洋高気圧の間に、<span class="kw-blank" data-a="停滞">停滞</span>前線(梅雨前線)ができます。やがて北太平洋高気圧が発達して、この前線は北におされ、「梅雨明け」となります。</p><div class="fig-real"><img src="img/t10_tsuyu.jpg" alt="梅雨の天気図(停滞前線)" style="max-height:190px;"><div class="caption">梅雨の天気図(停滞前線)</div></div></div>
+      <div class="season"><h5>【4】夏</h5><p>夏には<span class="kw-blank" data-a="北太平洋">北太平洋</span>高気圧(小笠原高気圧)が発達して日本列島にはり出し、南東の湿った季節風をもたらします。気圧配置は<span class="kw-blank" data-a="南高北低">南高北低</span>になり、むし暑い日が続きます。<br><b>やませ</b>:夏になってもオホーツク海高気圧の勢力が衰えないと、東北地方の太平洋側に北東の冷たい風「<span class="kw-blank" data-a="やませ">やませ</span>」がふきこむことがあります。すると東北地方は冷夏となり、作物の収穫に影響が出ることがあります。</p><div class="fig-real"><img src="img/t10_natsu.jpg" alt="夏の天気図(南高北低)" style="max-height:190px;"><div class="caption">夏の天気図(南高北低)</div></div></div>
+      <div class="season"><h5>【5】秋</h5><p>秋には、ふたたび北のオホーツク海高気圧と、南の北太平洋高気圧の間に<span class="kw-blank" data-a="秋雨">秋雨</span>前線ができ、長雨を降らせます。夏から秋にかけては<span class="kw-blank" data-a="台風">台風</span>が日本に近づくことが多くなります。冬が近づくとシベリア高気圧が発達し、秋雨前線をおし下げて、冬になります。</p></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>冬:<b>シベリア高気圧・西高東低・北西の季節風</b>(日本海側に雪)。春:<b>移動性高気圧</b>で天気が変わりやすい。梅雨:<b>オホーツク海高気圧と北太平洋高気圧</b>の間に停滞前線。夏:<b>北太平洋高気圧・南高北低</b>。<b>やませ</b>はオホーツク海高気圧からの冷たい北東風(東北の冷夏)。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>A シベリア(乾燥・寒冷)、B 揚子江(乾燥・温暖)、C 北太平洋(湿潤・温暖)、D オホーツク海(湿潤・寒冷)</li>
+        <li>冬:西高東低・北西の季節風</li>
+        <li>梅雨・秋雨:北と南の高気圧の間に停滞前線</li>
+        <li>夏:南高北低。やませ = 東北の冷たい北東風</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　次の各問いに答えよ。</div>
+    <div class="fig-real"><img src="img/t10_r_kikoudan.png" alt="4つの高気圧 A〜D" style="max-height:190px;"></div>
+    <div class="rq">(1) A・B・C・Dの4つの高気圧の名を書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">A シベリア高気圧　B 揚子江高気圧　C 北太平洋(小笠原)高気圧　D オホーツク海高気圧</span></details></div>
+    <div class="rq">(2) (1)の高気圧で乾燥している高気圧を2つあげよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">シベリア高気圧、揚子江高気圧</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　次の各問いに答えよ。</div>
+    <div class="rq">(1) 冬に発達する高気圧は何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">シベリア高気圧</span></details></div>
+    <div class="rq">(2) 春に移動性高気圧・低気圧を交互にもたらし、日本列島に不安定な季節をつくる高気圧は何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">揚子江高気圧</span></details></div>
+    <div class="rq">(3) 夏の直前に、日本列島に梅雨前線をもたらす2つの高気圧の名を書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">北太平洋高気圧、オホーツク海高気圧</span></details></div>
+    <div class="rq">(4) 夏に発達し、(3)の前線を北上させる高気圧は何高気圧か。<br><details class="ans"><summary>答えを見る</summary><span class="a">北太平洋高気圧</span></details></div>
+    <div class="rq">(5) 冬の気圧配置を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">西高東低</span></details></div>
+    <div class="rq">(6) 夏の気圧配置を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">南高北低</span></details></div>
+    <div class="rq">(7) 次の天気図ア〜ウの季節を{ 梅雨・夏・冬・春 }から選べ。
+      <div class="ab-row ab3"><div class="fig-real"><img src="img/t10_r4a.jpg" alt="ア" style="max-height:150px;"><div class="caption">ア</div></div><div class="fig-real"><img src="img/t10_r4b.jpg" alt="イ" style="max-height:150px;"><div class="caption">イ</div></div><div class="fig-real"><img src="img/t10_r4c.jpg" alt="ウ" style="max-height:150px;"><div class="caption">ウ</div></div></div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">ア 夏　イ 冬　ウ 梅雨</span></details></div>
+    <div class="rq">(8) 夏にオホーツク海高気圧の勢力が衰えないと、東北地方に北東の冷たい風が吹き込み、冷害をもたらすことがある。この風を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">やませ</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習5　次の各問いに答えよ。</div>
+    <div class="rq">(1) 次の天気図a〜cは順序がばらばらである。正しい順に並べよ。
+      <div class="ab-row ab3"><div class="fig-real"><img src="img/t10_r5_1a.jpg" alt="a" style="max-height:150px;"><div class="caption">a</div></div><div class="fig-real"><img src="img/t10_r5_1b.jpg" alt="b" style="max-height:150px;"><div class="caption">b</div></div><div class="fig-real"><img src="img/t10_r5_1c.jpg" alt="c" style="max-height:150px;"><div class="caption">c</div></div></div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">c → b → a(低気圧は偏西風によって西から東へ移動する)</span></details></div>
+    <div class="rq">(2) 次の天気図a〜cを正しい順に並べよ。
+      <div class="ab-row ab3"><div class="fig-real"><img src="img/t10_r5_2a.jpg" alt="a" style="max-height:150px;"><div class="caption">a</div></div><div class="fig-real"><img src="img/t10_r5_2b.jpg" alt="b" style="max-height:150px;"><div class="caption">b</div></div><div class="fig-real"><img src="img/t10_r5_2c.jpg" alt="c" style="max-height:150px;"><div class="caption">c</div></div></div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">b → c → a</span></details></div>
+    <div class="rq">(3) 熱帯低気圧には、前線がないのはどうしてか。<br><details class="ans"><summary>答えを見る</summary><span class="a">寒気の流入がないから</span></details></div>
+    <div class="rq">(4) 熱帯低気圧が発達するエネルギー源は何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">水蒸気が凝結するときに生じる熱エネルギー(潜熱)</span></details></div>
+    <div class="passage">(5) 熱帯低気圧のうち風速が( ① )m/秒以上のものを( ② )といい、( ② )の進路は、低緯度地域では( ③ )高気圧の西側を北上していくが、高緯度地域では( ④ )の影響を受け北東へ進む。( ② )の中心を( ⑤ )といい、弱い( ⑥ )降気流により、( ⑤ )は雲がなく無風状態となる。( ② )の下方では中心に向かって( ⑦ )まわりに空気が流入し、( ② )の中心上空では、中心から( ⑧ )まわりに空気が放出される。( ② )の( ⑨ )半分を危険半円といい、進行方向と同方向に( ② )の中心に向かって空気が流入するから強風となりやすい。( ② )が満潮時の沿岸部海上に来ると、1hPaあたり海面が( ⑩ )cm上昇するため堤防を海水が越え、被害をもたらす( ⑪ )の害がおこることがある。( ② )は、上陸すると、エネルギー源となる( ⑫ )の流入が減るため勢力は弱まる。<br>【語群】17.2・15.2・21.2・熱帯低気圧・温帯低気圧・台風・北太平洋高気圧・オホーツク海高気圧・貿易風・偏西風・台風の足・台風の目・上・下・時計・反時計・右・左・1・2・3・高潮・津波・暴風・二酸化炭素・水蒸気</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 17.2　② 台風　③ 北太平洋　④ 偏西風　⑤ 台風の目　⑥ 下　⑦ 反時計　⑧ 時計　⑨ 右　⑩ 1　⑪ 高潮　⑫ 水蒸気</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>冬の日本付近の気圧配置はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:西高東低</button>
+        <button class="q4-c" data-v="b">イ:南高北低</button>
+        <button class="q4-c" data-v="c">ウ:東高西低</button>
+        <button class="q4-c" data-v="d">エ:北高南低</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>梅雨前線は、オホーツク海高気圧と北太平洋高気圧の間にできる停滞前線である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>夏に東北地方へ冷たい北東風「やませ」をもたらす高気圧はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:シベリア高気圧</button>
+        <button class="q4-c" data-v="b">イ:揚子江高気圧</button>
+        <button class="q4-c" data-v="c">ウ:オホーツク海高気圧</button>
+        <button class="q4-c" data-v="d">エ:北太平洋高気圧</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>シベリア高気圧は、海の上にできる湿った高気圧である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× シベリア高気圧は大陸の上にできる<b>乾いた冷たい</b>高気圧です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs10-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs10-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(高卒認定試験)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">選択肢をタップすると、すぐに正解と解説が出ます。</p>
+
+  <p style="font-size:14.5px;"><b>1.</b> 次の文と図を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">2020年の台風10号は、1959年に日本に甚大な被害をもたらした伊勢湾台風に匹敵するような勢力で、日本に接近することが予測された。図1は、台風10号が九州地方に接近した9月6日の天気図である。<u>(a)台風10号は7日にかけて九州地方の西側を北上し、7日9時に朝鮮半島の南に上陸した</u>。台風10号が伊勢湾台風以上の勢力に発達することはなかった。しかし、強い勢力を維持したまま日本近海を通過し、雨・風を中心として日本に甚大な被害をもたらした。<br>一方、図2は、1959年の伊勢湾台風の経路を示している。伊勢湾台風は、9月後半に日本に接近した台風である。日本の南海上から近畿・東海地方に接近し、<u>(b)列島を縦断しながら進路を東に変え、太平洋に抜けている</u>様子が分かる。</div>
+  <div class="fig-real"><img src="img/t10_j1.png" alt="図1 2020年9月6日9時の天気図　図2 伊勢湾台風の経路(気象庁webサイトより作成)" style="max-height:230px;"></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>台風について説明した文として<b>適切でないもの</b>を選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 主に日本の南の海水温が高い領域で発生する。</button>
+        <button class="q4-c" data-v="b">② 中心気圧は発生したときに最も低く、徐々に高くなる。</button>
+        <button class="q4-c" data-v="c">③ 日本列島に上陸すると勢力が弱まる傾向がある。</button>
+        <button class="q4-c" data-v="d">④ 初夏よりも初秋に日本列島に上陸する傾向がある。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。台風は海の上で発達しながら中心気圧が下がっていきます。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>下線部(a)について、2020年9月6日9時から翌日7日9時にかけての、福岡市の風向の変化として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 南 → 東 → 北</button>
+        <button class="q4-c" data-v="b">② 南 → 西 → 北</button>
+        <button class="q4-c" data-v="c">③ 北 → 東 → 南</button>
+        <button class="q4-c" data-v="d">④ 北 → 西 → 南</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。台風は反時計回りに風がふきこみます。福岡市は台風の進路の右側(東側)にあたるので、風向は時計回りに変わります。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>下線部(b)について、この伊勢湾台風の動きに強く影響した風として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 北西の季節風</button>
+        <button class="q4-c" data-v="b">② 貿易風</button>
+        <button class="q4-c" data-v="c">③ 海陸風</button>
+        <button class="q4-c" data-v="d">④ 偏西風</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>台風が接近したときに発生する災害として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 液状化現象</button>
+        <button class="q4-c" data-v="b">② 冷害</button>
+        <button class="q4-c" data-v="c">③ 干ばつ</button>
+        <button class="q4-c" data-v="d">④ 高潮</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> 次の文を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">日本列島は中緯度に位置し、四季がはっきりしている。加えて、春から夏に移り変わる時期に<u>梅雨</u>があることも大きな特徴である。そして、日本列島の中央部に山脈があるため、[ A ]が吹くと、山脈を境に風上側と風下側で天気が異なることが多い。また、夏から秋にかけて日本列島付近を通過する[ B ]が大雨や強風をもたらす。日本の四季は、日本の豊かな文化を育んできた。一方で、さまざまな気象現象は私たちに脅威を与え、大きな災害を引き起こすこともある。</div>
+  <div class="fig-real"><img src="img/t10_j2_zu1.png" alt="図1 アジア地上天気図(気象庁webサイトより)" style="max-height:260px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(1)</span>図1の気圧配置はどの時期に特徴的に見られるものか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 1月</button>
+        <button class="q4-c" data-v="b">② 4月</button>
+        <button class="q4-c" data-v="c">③ 7月</button>
+        <button class="q4-c" data-v="d">④ 10月</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。西高東低の冬型の気圧配置です。</div>
+    </div>
+  <div class="fig-real"><img src="img/t10_j2_tbl2.png" alt="梅雨をもたらす高気圧の組合せ" style="max-height:110px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">2-(2)</span>下線部梅雨について、梅雨をもたらす高気圧の組合せとして最も適当なものを、上の表の①〜④より選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。オホーツク海高気圧と、太平洋高気圧(北太平洋高気圧)です。</div>
+    </div>
+  <div class="fig-real"><img src="img/t10_j2_tbl3.png" alt="AとBの組合せ" style="max-height:150px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(3)</span>文中のAとBに当てはまる語句の組合せとして最も適当なものを、上の表の①〜④より選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① A 季節風　B 台風</button>
+        <button class="q4-c" data-v="b">② A 季節風　B 高気圧</button>
+        <button class="q4-c" data-v="c">③ A 貿易風　B 台風</button>
+        <button class="q4-c" data-v="d">④ A 貿易風　B 高気圧</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">2-(4)</span>日本の気象とそれに伴う災害について述べた文として<b>誤っているもの</b>を選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 梅雨の末期に、南西側から流れ込む暖かく湿った空気が集中豪雨をもたらすことがある。</button>
+        <button class="q4-c" data-v="b">② 冬に日本海側では降雪が多く、豪雪による被害が出ることがある。</button>
+        <button class="q4-c" data-v="c">③ エルニーニョ現象のとき、冬は寒さが厳しくなる傾向がある。</button>
+        <button class="q4-c" data-v="d">④ 大雨が降ると、土石流によって甚大な被害が出ることがある。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。エルニーニョ現象のとき、日本の冬は<b>暖冬</b>になりやすいです。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 次の文を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">気象庁では、気象衛星「ひまわり」を用いて、雲などの観測を宇宙から行っている。気象衛星の画像により台風や低気圧といった気象現象を連続して観測することができるようになり、気象予報の精度が上がってきている。図1は平成26年8月20日午前3時の地上天気図であり、<u>(a)前線</u>が北海道から日本海を通り、台湾の北側にかけてのびている。図2は同時刻の気象衛星の画像である。平成25年8月には気象警報の中に『特別警報』が新設された。特別警報は<u>(b)大きな災害が予想される場合</u>に発令される。</div>
+  <div class="fig-real"><img src="img/t10_j3.png" alt="図1 地上天気図　図2 気象衛星の画像(気象庁webサイトより作成)" style="max-height:230px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(1)</span>下線部(a)前線について、前線とその付近で生じる現象として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 冷たい空気と暖かい空気が接するので、暖気が押し上げられて雲が発生しやすい。</button>
+        <button class="q4-c" data-v="b">② 空気が乾燥しているので、火事が起こりやすい。</button>
+        <button class="q4-c" data-v="c">③ 空気があまり動かないので、強い日差しがあると光化学スモッグを起こしやすい。</button>
+        <button class="q4-c" data-v="d">④ 気温が低下するので、オーロラが出現しやすい。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">3-(2)</span>図1の地上天気図に描かれている前線のうち、アの部分の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 寒冷前線</button>
+        <button class="q4-c" data-v="b">② 温暖前線</button>
+        <button class="q4-c" data-v="c">③ 停滞前線</button>
+        <button class="q4-c" data-v="d">④ 閉塞前線</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">3-(3)</span>図1および図2から読み取れることを説明した文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 北海道東部は、北海道の東方海上にある高気圧の影響で晴天である。</button>
+        <button class="q4-c" data-v="b">② 東北地方の太平洋側には、北東の季節風が吹いている。</button>
+        <button class="q4-c" data-v="c">③ 関東地方は、太平洋に発達した高気圧の影響で晴天である。</button>
+        <button class="q4-c" data-v="d">④ 沖縄地方は、台風の影響で暴風雨になっている。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(4)</span>下線部(b)について、とるべき行動として<b>誤っているもの</b>を選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 慌てずに周囲の状況や市町村から発表される避難指示などの情報に注意して、避難所へ避難する。</button>
+        <button class="q4-c" data-v="b">② すでに外出が危険な状態に達している場合には、無理をせずに家の中のより安全な場所にとどまる。</button>
+        <button class="q4-c" data-v="c">③ 激しい豪雨や暴風など、異常な現象が起きる状況であるため、ただちに命を守る行動をとる。</button>
+        <button class="q4-c" data-v="d">④ この数十年間、災害発生の経験がない地域では、危険はないと判断してよい。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第10講、おつかれさま!</h3>
+  <p>温帯低気圧と前線、熱帯低気圧と台風、日本のまわりの高気圧と四季の天気を学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="kaiyou1.html">◀ 第9講 海洋の運動へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="kaiyou1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第9講 海洋の運動</span>
+  </a>
+  <a href="index.html" class="next">
+    <span class="label">単元表 ▶</span>
+    <span class="title">全単元一覧へ</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第8講 大気の構造 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:flex-end;}.ab-row .fig-real{flex:0 0 46%;max-width:46%;margin:4px 0;}.ab-row .fig-real img{max-height:150px;max-width:100%;}.ken td:first-child{white-space:nowrap;font-weight:bold;color:#3949AB;}.calc{background:#F3F6FF;border-left:4px solid #5C6BC0;padding:8px 12px;border-radius:6px;font-size:14.5px;margin:8px 0;}</style>
+</head>
+<body data-page="taiki1">
+
+<nav class="topnav">
+  <span class="brand">☁️ GAMBA 地学基礎 大気と海洋</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 大気と海洋 / 第8講</div>
+  <h1>大気の構造 <span class="stars">★★☆</span></h1>
+  <p class="sub">地球をつつむ空気(大気)は、何でできていて、上に行くとどう変わるのでしょうか。気圧のしくみと、対流圏・成層圏・中間圏・熱圏という4つの層を学びます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>大気の組成と気圧</div>
+
+  <div class="stage challenge" data-ch-id="cs8-u1" data-target="#cs8-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs8-u1-readbox">
+      <h4>▶ 大気の組成</h4>
+      <p>地球の大気は、上空約<span class="kw-blank" data-a="80">80</span>kmの<span class="kw-blank" data-a="中間圏">中間圏</span>までは、成分の割合(組成)がほぼ一定です。これは、上空80kmまでは大気がよく動いて、かき混ぜられているからです。この組成をもった気体を「<span class="kw-blank" data-a="空気">空気</span>」といいます。</p>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>成分</th><th>体積の割合</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kw-blank" data-a="窒素">窒素</span>(N₂)</td><td>約78%</td></tr>
+          <tr><td><span class="kw-blank" data-a="酸素">酸素</span>(O₂)</td><td>約21%</td></tr>
+          <tr><td><span class="kw-blank" data-a="アルゴン">アルゴン</span>(Ar)</td><td>約0.9%</td></tr>
+          <tr><td><span class="kw-blank" data-a="二酸化炭素">二酸化炭素</span>(CO₂)</td><td>約0.04%</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p><span class="kw-blank" data-a="水蒸気">水蒸気</span>は、海の上か陸の上か、緯度(場所)によって量が大きく変わるので、この表には入れません。</p>
+      <h4>▶ 大気の圧力(気圧)</h4>
+      <p>気圧とは、底面積が1m²の空気の柱が、その底を押す力のことです。</p>
+      <ul class="term-list">
+        <li><span class="t">地上の気圧</span>標準大気(1気圧)は<span class="kw-blank" data-a="1013">1013</span>hPa。これは高さ約<span class="kw-blank" data-a="10">10</span>mの水の柱が押す力と同じです。</li>
+        <li><span class="t">高さと気圧</span>地上近くでは、10m上がるごとに約<span class="kw-blank" data-a="1">1</span>hPa下がります。約5.5km上がるごとに、気圧は約<span class="kw-blank" data-a="2分の1">2分の1</span>になります。</li>
+      </ul>
+      <div class="calc">【計算】5.5km上空では、5500m ÷ 10m = 550 なので、約550hPa下がります。1013 − 550 = 463hPa で、地上の約半分です。</div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>大気の組成:<b>窒素78%・酸素21%・アルゴン0.9%・二酸化炭素0.04%</b>(上空約80kmまで一定)。地上の気圧は<b>1013hPa</b>(水柱約10m)。上空約<b>5.5km</b>で気圧は約<b>半分</b>。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">大気の組成と気圧</div>
+        <div class="fig-ph-desc">ここに、大気の成分の割合と、高さによって気圧が下がるようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左半分に、正方形を100マスに分けた図を描き、78マスを青、21マスを緑、残り1マスをグレーにぬり分ける。
+右半分に、地面から空へのびる高い空気の柱(底面積1m²の四角い柱)を描く。柱の下のほうは点(空気のつぶ)をこく、上に行くほどうすくする。
+柱の横に、地上(0km)・5.5km・11kmの目盛りをつけ、それぞれの高さに気圧の数字(1013hPa・約500hPa・約250hPa)を書く。
+青の部分、緑の部分、柱の地上の位置に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 窒素(約78%)　② 酸素(約21%)　③ 1013hPa(地上の気圧)</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>大気は<b>窒素78%・酸素21%</b>(上空約80kmまで組成は一定)</li>
+        <li>水蒸気は場所によって量が変わるので表に入れない</li>
+        <li>地上の気圧 <b>1013hPa</b> = 水柱約10m</li>
+        <li>10m上がると約1hPa下がる。5.5kmで約<b>半分</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>地表付近の大気で、窒素の次に多い成分はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:二酸化炭素</button>
+        <button class="q4-c" data-v="b">イ:酸素</button>
+        <button class="q4-c" data-v="c">ウ:アルゴン</button>
+        <button class="q4-c" data-v="d">エ:水素</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。窒素約78%、酸素約21%です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>大気の組成は、地上から熱圏の上のほうまで、どこでも同じである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 組成がほぼ一定なのは、上空約<b>80km</b>(中間圏)までです。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>地上の気圧が1013hPaのとき、上空約5.5kmの気圧はおよそいくらか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:約1000hPa</button>
+        <button class="q4-c" data-v="b">イ:約800hPa</button>
+        <button class="q4-c" data-v="c">ウ:約500hPa</button>
+        <button class="q4-c" data-v="d">エ:約100hPa</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。5.5km上がると気圧は約半分になります。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>1気圧(1013hPa)は、高さ約10mの水の柱が押す力とほぼ同じである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs8-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs8-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>大気の層構造</div>
+
+  <div class="stage challenge" data-ch-id="cs8-u2" data-target="#cs8-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs8-u2-readbox">
+      <p>大気は、高さによる気温の変わり方のちがいから、下から順に4つの層に分けられます。</p>
+      <div class="scroll-x">
+      <table class="tbl small ken">
+        <thead><tr><th>層</th><th>高さ(約)</th><th>上に行くと気温は</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kw-blank" data-a="熱圏">熱圏</span></td><td>80〜700km</td><td>上がる</td></tr>
+          <tr><td><span class="kw-blank" data-a="中間圏">中間圏</span></td><td>50〜80km</td><td>下がる</td></tr>
+          <tr><td><span class="kw-blank" data-a="成層圏">成層圏</span></td><td>11〜50km</td><td>(11〜20kmは一定)上がる</td></tr>
+          <tr><td><span class="kw-blank" data-a="対流圏">対流圏</span></td><td>0〜11km</td><td>下がる</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">大気の層構造と気温の変化</div>
+        <div class="fig-ph-desc">ここに、高さによって気温がどう変わるかのグラフと、4つの層の名前を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+縦軸を高さ(0〜120km)、横軸を気温(−100〜+40℃)にしたグラフを描く。
+地上15℃から11kmで約−55℃まで右下がりの直線、11〜20kmはまっすぐ上(一定)、20〜50kmは右上がりで50kmで約0℃、50〜80kmは右下がりで80kmで約−85℃、80km より上は右上がり。
+高さ0〜11km、11〜50km、50〜80km、80km以上の4つの帯を、下から黄・水色・うす紫・オレンジでうすくぬる。
+25km付近にオゾン層を表すうすい緑の帯、100km付近にオーロラの絵、80km付近に流星、熱圏のあたりに人工衛星を小さく描く。
+4つの帯の名前のところと、オゾン層の帯に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 熱圏　② 中間圏　③ 成層圏　④ オゾン層　⑤ 対流圏</pre></details>
+      </div>
+      <h4>▶ 対流圏(0〜約11km)</h4>
+      <p>雲ができたり雨が降ったりする、天気の変化が起こる層です。上に行くほど気温が下がり、その割合(気温減率)は100mにつき約<span class="kw-blank" data-a="0.65">0.65</span>℃です。対流圏のいちばん上(対流圏界面)の高さは、地表の温度が高いほど高く、赤道付近で約17km、両極で約10km、中緯度では季節によって変わりますが10数kmです。</p>
+      <div class="calc">【計算】11km上空では、11km × 6.5℃/km = 71.5℃ 下がります。地上が20℃なら、20 − 71.5 = −51.5℃ です。</div>
+      <h4>▶ 成層圏(約11〜50km)</h4>
+      <p>11〜20kmは気温がほぼ一定で、20kmより上では高くなるほど気温が上がります。これは、高さ約25km付近に<span class="kw-blank" data-a="オゾン層">オゾン層</span>があり、オゾンが太陽からの<span class="kw-blank" data-a="紫外線">紫外線</span>を吸収して、まわりの空気をあたためるからです。成層圏のいちばん上(成層圏界面、約50km)では約0℃になります。</p>
+      <p><b>オゾン層の減少</b>:以前はクーラーや冷蔵庫に、冷媒として<span class="kw-blank" data-a="フロン">フロン</span>ガスを使っていました(今は使用が禁止されています)。フロンガスが紫外線を受けると<span class="kw-blank" data-a="塩素">塩素</span>を出し、この塩素がオゾンをこわしたことが原因の一つといわれています。</p>
+      <h4>▶ 中間圏(約50〜80km)</h4>
+      <p>高くなるにつれて気温が下がり、中間圏界面(約80km)では約−85℃になります。空気の密度は地上の1万分の1程度ですが、宇宙から飛びこんだちりが空気とこすれて光る<span class="kw-blank" data-a="流星">流星</span>が見られます。高緯度では、宇宙から来た細かいちりのまわりに氷がつき、横から太陽の光を受けて光る<span class="kw-blank" data-a="夜光雲">夜光雲</span>が見られることもあります。</p>
+      <h4>▶ 熱圏(約80〜700km)</h4>
+      <p>窒素分子や酸素分子が、太陽からの紫外線やX線を吸収して高温になり、窒素原子・酸素原子に分かれています。400km上空では<span class="kw-blank" data-a="1000">1000</span>℃をこえます。しかし空気がとてもうすいので、熱としてはほとんど感じません。約400km上空を回る国際宇宙ステーションも平気です。</p>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="オーロラ">オーロラ</span></span>極地方で、太陽から飛んできた電子などのつぶが、大気の分子とぶつかって光る現象。</li>
+        <li><span class="t"><span class="kw-blank" data-a="電離層">電離層</span></span>90kmより上で、原子が紫外線やX線を吸収し、イオンと電子に分かれている層。<span class="kw-blank" data-a="電波">電波</span>を反射します。</li>
+      </ul>
+      <div class="ab-row"><div class="fig-real"><img src="img/t8_yakouun.png" alt="夜光雲" style="max-height:150px;"><div class="caption">夜光雲</div></div><div class="fig-real"><img src="img/t8_aurora.png" alt="オーロラ" style="max-height:150px;"><div class="caption">オーロラ</div></div></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>大気の層:下から<b>対流圏(0〜11km)→成層圏(〜50km)→中間圏(〜80km)→熱圏</b>。対流圏の気温減率は<b>0.65℃/100m</b>。成層圏は<b>オゾン層</b>が紫外線を吸収するので上ほど暖かい。熱圏には<b>オーロラ</b>と<b>電離層</b>(電波を反射)。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>対流圏:天気の変化が起こる。気温減率 0.65℃/100m</li>
+        <li>成層圏:オゾン層が紫外線を吸収 → 上ほど暖かい。フロンがオゾン層をこわした</li>
+        <li>中間圏:上ほど寒い(約−85℃)。流星・夜光雲</li>
+        <li>熱圏:上ほど高温(1000℃以上)。オーロラ・電離層(電波を反射)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　次の【語群】から選び、適語を記入しなさい。</div>
+    <div class="gogun">【語群】−85　−85　0　1　−0.65　11　50　80　80　80　80　1000　夜光雲　熱圏　オーロラ　電離層　電離層　一定　酸素　空気　流星　オゾン　オゾン層　中間圏　対流圏</div>
+    <div class="passage">(1) 地上から約( ① )kmまで、極地方では10km程度、赤道付近では17km、中緯度では季節により変動するが10数kmの高さまでを( ② )といい、気温減率は( ③ )℃/100mである。対流圏界面は、気温減率により計算すると約−50〜−60℃となる。<br>大気の気圧は10m上昇するごとに( ④ )hPa減少する。よって地上の気圧を1013hPaとすると、5.5km上空では 5.5×10³m÷10m＝550 で550hPa減少し、1013−550＝463hPaで地上の約2分の1の気圧となる。<br>(2) 上空11km〜50kmまでを成層圏という。11〜20kmまでは( ⑤ )の温度となるが、20km以上では次第に気温は上昇する。これは、25km上空には( ⑥ )があり、太陽からの紫外線を( ⑦ )が吸収して、( ⑧ )分子に変化しているため温度が上昇する。成層圏界面では( ⑨ )℃となる。<br>(3) 上空( ⑩ )km〜( ⑪ )kmまでを( ⑫ )という。空気の密度は地上の1万分の1以下となる。高くなると温度が下がり、中間圏界面( ⑬ )kmの上空は( ⑭ )℃程度に下がる。<br>また、中間圏界面付近(上空( ⑮ )km)までは、大気の成分は窒素・酸素・アルゴン・二酸化炭素の組成はかわらない。大気はよく循環している(かきまぜられている)と考えられる。この区間の大気を( ⑯ )という。この区間の空気は密度が小さいけれど( ⑰ )は摩擦で発光する。高緯度地域では、宇宙から飛び込んでくる細かい粒子(宇宙塵)のまわりに氷が付着し、横から太陽光を受けると光って見える( ⑱ )が見られることもある。<br>(4) 上空( ⑲ )km〜700kmまでを( ⑳ )という。中間圏界面の温度は( ㉑ )℃であるが、太陽からの紫外線やエックス線により窒素分子・酸素分子が高温になり、窒素原子・酸素原子に分離しているので上に行くほど高温となる。400km上空で( ㉒ )℃を超える。極地方では、太陽から放出された電子などの粒子と大気の分子とが衝突し発光する( ㉓ )がみられる。90km以上では、窒素原子や酸素原子がさらに紫外線やエックス線を吸収し、イオンと電子に分離している( ㉔ )がある。( ㉕ )は電波を反射する。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 11　② 対流圏　③ −0.65　④ 1　⑤ 一定　⑥ オゾン層　⑦ オゾン　⑧ 酸素　⑨ 0　⑩ 50　⑪ 80　⑫ 中間圏　⑬ 80<br>⑭ −85　⑮ 80　⑯ 空気　⑰ 流星　⑱ 夜光雲　⑲ 80　⑳ 熱圏　㉑ −85　㉒ 1000　㉓ オーロラ　㉔ 電離層　㉕ 電離層</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　以下の問いに答えなさい。</div>
+    <div class="rq">(1) 地表付近の大気の組成に関する右の表のア〜ウにあてはまる、最も適当な成分(気体名)を答えなさい。
+      <table class="tbl small" style="max-width:260px;margin:6px auto;"><tbody><tr><td>( ア )</td><td>約78%</td></tr><tr><td>( イ )</td><td>約21%</td></tr><tr><td>アルゴン</td><td>約0.9%</td></tr><tr><td>( ウ )</td><td>約0.04%</td></tr></tbody></table>
+      <details class="ans"><summary>答えを見る</summary><span class="a">ア 窒素　イ 酸素　ウ 二酸化炭素</span></details></div>
+    <div class="rq">(2) 季節・地域によって大きく変化するため、通常、上のような表の中に記載されない成分(気体名)とは何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">水蒸気</span></details></div>
+    <div class="rq">(3) 大気の構造の表の( )に適当な語句・数値を記入せよ。気温の変化(キ)〜(コ)については、下の【語群】から選び、記号で答えよ。<br>【語群】A.高度とともに高くなる　B.高度とともに低くなる
+      <div class="fig-real"><img src="img/t8_r_kouzou.jpg" alt="大気の構造の表"></div>
+      <details class="ans"><summary>答えを見る</summary><span class="a">ア 成層　イ 中間　ウ 熱　エ 50　オ 80　カ 1013<br>キ B　ク A　ケ B　コ A</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>雲ができたり雨が降ったりする、天気の変化が起こる層はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:対流圏</button>
+        <button class="q4-c" data-v="b">イ:成層圏</button>
+        <button class="q4-c" data-v="c">ウ:中間圏</button>
+        <button class="q4-c" data-v="d">エ:熱圏</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>成層圏で上に行くほど気温が上がるのは、オゾンが紫外線を吸収するからである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問3</span>オーロラや電離層が見られる層はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:対流圏</button>
+        <button class="q4-c" data-v="b">イ:成層圏</button>
+        <button class="q4-c" data-v="c">ウ:中間圏</button>
+        <button class="q4-c" data-v="d">エ:熱圏</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>中間圏では、高くなるほど気温が上がる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 中間圏では、高くなるほど気温が<b>下がり</b>ます(約−85℃まで)。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs8-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs8-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(高卒認定試験)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">選択肢をタップすると、すぐに正解と解説が出ます。</p>
+
+  <p style="font-size:14.5px;"><b>1.</b> 富山県の立山黒部アルペンルートを旅したときの話です。(a)標高が上がるほど寒くなり、(b)地表に近いところでは10m上がるごとに気圧が1hPa下がります。図3は大観峰で、ふくらんだポテトチップスの袋です。図4は高度による気温の変化、図5は高度による気圧の変化を示しています。</p>
+  <div class="fig-real"><img src="img/t8_j1.png" alt="図3 大観峰でのポテトチップスの袋　図4 高度による気温の変化　図5 高度による気圧の変化" style="max-height:360px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>下線部(a)について、地表(高度0km)の気温が25℃のとき、アルペンルートの最高地点である「室堂」の気温は約何℃になるか。ただし、「室堂」の高度は2500m(2.5km)とし、気温減率は地表の気温が15℃の場合のグラフである図4と同じであるとする。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① −10℃</button>
+        <button class="q4-c" data-v="b">② 0℃</button>
+        <button class="q4-c" data-v="c">③ 10℃</button>
+        <button class="q4-c" data-v="d">④ 20℃</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。図4では、地表15℃が高度2.5kmで約0℃になるので、2.5kmで約15〜16℃下がります。地表が25℃なら、25 − 15 = 約10℃です。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>下線部(b)について、「室堂」の高度が2500m(2.5km)とすると、「室堂」の気圧は地表(高度0km)の何%になるか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 55%</button>
+        <button class="q4-c" data-v="b">② 65%</button>
+        <button class="q4-c" data-v="c">③ 75%</button>
+        <button class="q4-c" data-v="d">④ 85%</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。2500 ÷ 10 = 250 で、250hPa下がります。(1013 − 250) ÷ 1013 = 763 ÷ 1013 ≒ 0.75 → 75%</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>図4で高度20〜50kmは、高度が増加するほど気温が上昇している(点線部分)。この原因に関係があるものとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① オゾン</button>
+        <button class="q4-c" data-v="b">② 地球磁場</button>
+        <button class="q4-c" data-v="c">③ 太陽風</button>
+        <button class="q4-c" data-v="d">④ オーロラ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。オゾンが太陽の紫外線を吸収して、空気をあたためます。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>図4・図5から、高度によって気温・気圧は大きく変化することがわかるが、地表から高度80kmまでの範囲で、ほとんど変化しないものは何か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 水蒸気の量</button>
+        <button class="q4-c" data-v="b">② 窒素と酸素の体積比</button>
+        <button class="q4-c" data-v="c">③ 紫外線の強さ</button>
+        <button class="q4-c" data-v="d">④ 大気の密度</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。上空約80kmまでは大気がかき混ぜられているので、組成(成分の割合)はほぼ一定です。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第8講、おつかれさま!</h3>
+  <p>大気の組成と気圧、対流圏・成層圏・中間圏・熱圏の4つの層のとくちょうを学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="chishitsu1.html">◀ 第7講 地質年代へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="chishitsu1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第7講 地質年代</span>
+  </a>
+  <a href="kaiyou1.html" class="next">
+    <span class="label">NEXT ▶</span>
+    <span class="title">第9講 海洋の運動</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
