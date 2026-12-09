@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第5講 地球の構造 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.tl-tbl td{vertical-align:top;}.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:flex-end;}.ab-row .fig-real{flex:0 1 46%;max-width:46%;margin:4px 0;}.ab-row .fig-real img{max-width:100%;}.formula{text-align:center;font-size:17px;margin:8px 0;}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 4px;}.frac span:first-child{border-bottom:1.5px solid #333;padding:0 4px;}</style>
+</head>
+<body data-page="chikyu1">
+
+<nav class="topnav">
+  <span class="brand">🌏 GAMBA 地学基礎 地球</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 地球の構造と活動 / 第5講</div>
+  <h1>地球の構造 <span class="stars">★★☆</span></h1>
+  <p class="sub">地球はどんな形で、どのくらいの大きさなのでしょう。また、だれも行ったことのない地球の内部が、どうしてわかるのでしょう。地震の波を手がかりに、地殻・マントル・核のつくりを学びます。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>地球の形と大きさ</div>
+
+  <div class="stage challenge" data-ch-id="ck5-u1" data-target="#ck5-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ck5-u1-readbox">
+      <h4>▶ エラトステネスの測定</h4>
+      <p>紀元前230年ごろ、ギリシアの<span class="kw-blank" data-a="エラトステネス">エラトステネス</span>は、地球が球の形をしていると考えて、はじめて地球の大きさを求めました。</p>
+      <p>夏至の日の正午、エジプトの<span class="kw-blank" data-a="シエネ">シエネ</span>では太陽が真上に来て、深い井戸の底まで日光が届きました。同じ時刻、シエネの北にある<span class="kw-blank" data-a="アレキサンドリア">アレキサンドリア</span>では、太陽が真上から約<span class="kw-blank" data-a="7.2°">7.2°</span>かたむいていました。太陽の光はほぼ平行に届くので、この7.2°は、地球の中心から見た2つの町の間の角度(緯度の差)と同じになります。</p>
+      <p>2つの町の間の距離は約900kmです。「7.2°で900km」なら「360°では何km?」と比で考えます。</p>
+      <div class="formula">360° : ℓ = 7.2° : 900km　→　ℓ × 7.2 = 900 × 360　→　ℓ = 約<span class="kw-blank" data-a="45000">45000</span>km</div>
+      <div class="info-note"><span class="label">💡 比の計算のコツ</span>a : b = c : d のとき、「外側どうし(a×d)」と「内側どうし(b×c)」のかけ算が等しくなります。例えば 2:3 = 4:6 なら、2×6 = 3×4 = 12 です。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">エラトステネスの測定</div>
+        <div class="fig-ph-desc">ここに、シエネとアレキサンドリアで太陽の光の入り方がちがうことから地球の大きさを求める方法を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+大きな円で地球の断面を描き、中心に点Oを置く。
+円周の上の方にアレキサンドリア、その少し下(南)にシエネを置く。
+左から平行な太陽光線を何本か描く。シエネには深い井戸があり、光が井戸の底まで真っすぐ届いている。アレキサンドリアには垂直な棒を立て、光が棒に対してかたむいて当たり、影ができている。
+中心Oからアレキサンドリアとシエネへ線を引き、その間の角度θを示す。棒と光線の間の角度も同じθであることを示す。
+2つの町の間の弧に距離を示す。
+アレキサンドリア、シエネ、太陽光線、中心の角度、棒と光の角度、2地点間の距離に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① アレキサンドリア　② シエネ(深い井戸)　③ 太陽光線(平行)　④ 7.2°(棒と光の角度)　⑤ 7.2°(中心の角度)　⑥ 約900km</pre></details>
+      </div>
+
+      <h4>▶ 地球楕円体</h4>
+      <p>イギリスの科学者<span class="kw-blank" data-a="ニュートン">ニュートン</span>は、地球は自転しているので、外へ向かう<span class="kw-blank" data-a="遠心力">遠心力</span>がはたらき、<span class="kw-blank" data-a="赤道">赤道</span>方向にふくらんだ形になっていると考えました。地球の形にもっとも近い、横に少しつぶれた回転楕円体を<span class="kw-blank" data-a="地球楕円体">地球楕円体</span>といいます。</p>
+      <div class="fig-real"><img src="img/t5_daentai.jpg" alt="地球楕円体(赤道半径と極半径)" style="max-height:240px;"><div class="caption">地球楕円体(わかりやすく、つぶれ方を大きくかいています)</div></div>
+      <p>実際に測ってみると、緯度1°あたりの子午線(経線)の長さは、赤道の近くより<span class="kw-blank" data-a="極">極</span>の近くのほうが長いことがわかりました。極の近くは丸みがゆるやか(平ら)なので、同じ1°でも長くなるのです。これが、地球が赤道方向にふくらんでいる証拠です。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-2　イラスト準備中</div>
+        <div class="fig-ph-title">地球楕円体の証拠(緯度1°の長さ)</div>
+        <div class="fig-ph-desc">ここに、極付近と赤道付近で緯度1°あたりの子午線の長さがちがうことを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+横長にふくらんだ楕円で地球の断面を描く(上が北極、下が南極、左右が赤道)。
+北極に近いところで、緯度1°の分の短い弧を太い線で示し、その弧の両端から、丸みに合わせて内側の点へ向かう線を描く(線は長く、中心より遠くで交わる)。
+赤道に近いところでも同じように緯度1°の弧を示す(弧は短く、線は短い)。
+極付近の弧の横に「長い」、赤道付近の弧の横に「短い」ことがわかる長さの比較の矢印をつける。
+北極、赤道、極付近の1°の弧、赤道付近の1°の弧に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 北極　② 赤道　③ 極付近の緯度1°の長さ(長い)　④ 赤道付近の緯度1°の長さ(短い)</pre></details>
+      </div>
+
+      <h4>▶ 偏平率</h4>
+      <p>楕円体のつぶれぐあいを表す数を<span class="kw-blank" data-a="偏平率">偏平率</span>といいます。</p>
+      <div class="formula">偏平率 = <span class="frac"><span>赤道半径 − 極半径</span><span>赤道半径</span></span></div>
+      <p>地球の赤道半径は約<span class="kw-blank" data-a="6378">6378</span>km、極半径は約<span class="kw-blank" data-a="6357">6357</span>kmなので、その差は約<span class="kw-blank" data-a="21">21</span>kmです。</p>
+      <div class="formula">偏平率 = <span class="frac"><span>6378 − 6357</span><span>6378</span></span> ≒ <span class="frac"><span>1</span><span>300</span></span>(約0.0034)</div>
+      <p>偏平率は0〜1の数で、大きいほどつぶれています。地球の偏平率はとても小さいので、地球はほとんど球に近い形です。なお、木星や土星は自転が速く、遠心力が大きいので、偏平率は地球より<span class="kw-blank" data-a="大きく">大きく</span>なります。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>地球の偏平率 = 約<b>1/300</b>　(赤道半径 約6378km、極半径 約6357km、差は約<b>21km</b>)</div>
+
+      <h4>▶ 地球の表面</h4>
+      <p>地球の表面のうち、海は約<span class="kw-blank" data-a="70">70</span>%、陸は約<span class="kw-blank" data-a="30">30</span>%です。</p>
+      <ul class="term-list">
+        <li><span class="t">大陸地域</span>水深1kmより高い地域。</li>
+        <li><span class="t">海洋地域</span>水深1kmより低い(深い)地域。</li>
+        <li><span class="t">大陸棚</span>大陸地域の一部で、海岸から深さ130〜140mくらいまで続く、ゆるやかな斜面を<span class="kw-blank" data-a="大陸棚">大陸棚</span>といいます。</li>
+      </ul>
+      <p>陸地の平均の高さは約<span class="kw-blank" data-a="840">840</span>m、海底の平均の深さは約<span class="kw-blank" data-a="3800">3800</span>mです。下のグラフのように、高さごとの面積には、陸地(0〜1km)と深海底(4〜5km)の2つの山(ピーク)があります。</p>
+      <div class="fig-real"><img src="img/t5_hyoumen.png" alt="地球表面の高さと面積の分布" style="max-height:260px;"><div class="caption">高さ別の面積の分布(陸の平均840m・海の平均3800m)</div></div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>エラトステネス:2地点の緯度差と距離から地球の周囲を求めた(約45000km)</li>
+        <li>地球は赤道方向にふくらんだ<b>地球楕円体</b>(原因は自転による遠心力)</li>
+        <li>偏平率 =(赤道半径−極半径)÷赤道半径 ≒ <b>1/300</b></li>
+        <li>緯度1°の長さは<b>極付近の方が長い</b></li>
+        <li>海70%・陸30%、陸の平均高さ840m、海の平均深さ3800m</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　[  ]に適語を記入しなさい。</div>
+    <div class="passage">(1) 地球の赤道半径は[ ① ]km、極半径は[ ② ]km。<br>(2) 地球楕円体の偏平率は約[ ③ ]。<br>(3) 地球の表面のうち、海は約[ ④ ]%、陸は約[ ⑤ ]%。<br>(4) 地球の表面について、水深1kmより高い地域を[ ⑥ ]地域、水深1kmより低い地域を[ ⑦ ]地域という。<br>(5) 大陸地域の一部で、海岸から深さ130〜140mまでのゆるい傾斜面を[ ⑧ ]という。<br>(6) 陸地の平均の高さは[ ⑨ ]mで、海底の平均の深さは[ ⑩ ]mである。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 6378　② 6357　③ 1/300　④ 70　⑤ 30　⑥ 大陸　⑦ 海洋　⑧ 大陸棚　⑨ 840　⑩ 3800</span></details>
+    <div class="rq">(7) 【例題】アレキサンドリアとシエネの緯度の差は7.2°、2地点間の距離は約900kmであった。地球の周囲の長さは何kmか。<br><details class="ans"><summary>答えを見る</summary><span class="a">約45000km<span class="k">360°:ℓ = 7.2°:900km より、ℓ×7.2 = 900×360、ℓ = 45000km</span></span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　次の文を読み、問いに答えよ。</div>
+    <div class="passage">地球の形は<u>回転楕円体</u>で近似でき、その赤道半径は、極半径より約20km長い。一方、重力は、地球の引力と地球の( ア )による遠心力とを合成したものであり、地球の形とも関連している。重力は、( イ )になる。</div>
+    <div class="rq">問1 ア・イに入れる語句の組合せとして最も適当なものを選べ。<br>① ア 公転　イ 赤道で最大、極で最小　② ア 公転　イ 赤道で最小、極で最大<br>③ ア 自転　イ 赤道で最大、極で最小　④ ア 自転　イ 赤道で最小、極で最大<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+    <div class="rq">問2 下線部の回転楕円体を地球楕円体という。地球楕円体の偏平率はどれか。<br>① 1/30　② 1/100　③ 1/300　④ 1/1000<br><details class="ans"><summary>答えを見る</summary><span class="a">③</span></details></div>
+    <div class="rq">問3 地球の形について述べた文の組合せとして最も適当なものを選べ。<br>a 極半径と赤道半径の差は約20kmである。　b 極半径と赤道半径の差は約200kmである。<br>c 子午線に沿う周囲の長さは赤道に沿う周囲の長さよりも長い。　d 子午線に沿う周囲の長さは赤道に沿う周囲の長さよりも短い。<br>① aとc　② aとd　③ bとc　④ bとd<br><details class="ans"><summary>答えを見る</summary><span class="a">②<span class="k">赤道方向にふくらんでいるので、赤道に沿った一周のほうが長くなります。</span></span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　次の文を読み、問いに答えよ。</div>
+    <div class="passage">地球を完全な球と仮定すると、子午線(経線)に沿った2地点間の<u>緯度差と距離(弧の長さ)から地球の周囲の長さを推定</u>することができる。精密な測量を行うと、地球の形は、( ア )半径が( イ )半径より20kmほど大きい回転楕円体に近いことがわかる。この長さの違いは、地球の自転による遠心力が作用した結果生じたものである。そのため、地球の( ウ )に沿った周囲の長さは、( エ )に沿った周囲の長さとくらべて長くなっている。</div>
+    <div class="rq">問1 下線部について、同じ子午線上にある2地点間の緯度差を a〔°〕、距離を d〔km〕としたとき、地球の周囲の長さ L〔km〕を求める式として正しいものを選べ。<br>① L = ad/360　② L = 360a/d　③ L = 360d/a　④ L = a/(360d)<br><details class="ans"><summary>答えを見る</summary><span class="a">③<span class="k">a : d = 360 : L より、aL = 360d、L = 360d/a</span></span></details></div>
+    <div class="rq">問2 ア〜エに入れる語の組合せとして最も適当なものを選べ。<br>① ア 極　イ 赤道　ウ 子午線　エ 赤道　② ア 極　イ 赤道　ウ 赤道　エ 子午線<br>③ ア 赤道　イ 極　ウ 子午線　エ 赤道　④ ア 赤道　イ 極　ウ 赤道　エ 子午線<br><details class="ans"><summary>答えを見る</summary><span class="a">④</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　次の文中のア〜ウに入れる語句と式の組合せとして最も適当なものを選べ。</div>
+    <div class="passage">日本国内の観測点を利用し、地球は球形であると近似して地球の大きさを求めることを考える。ある2地点で同日に太陽が真南に来たときの太陽高度を測定したとする。太陽は( ア )ので、2地点に到達する太陽光線は平行になる。したがって、同じ( イ )上にある2地点の太陽高度の差は、その2地点間の角距離(中心角)となる。角距離 a(度)と距離 s がわかると、地球の周りの長さが( ウ )となるので、これを円周率で割ることにより地球の直径が求まる。</div>
+    <div class="rq">① ア 地球からはるかに離れている　イ 緯度　ウ as/360<br>② ア 地球からはるかに離れている　イ 緯度　ウ 360s/a<br>③ ア 地球からはるかに離れている　イ 経度　ウ as/360<br>④ ア 地球からはるかに離れている　イ 経度　ウ 360s/a<br>⑤ ア 地球よりはるかに大きい　イ 緯度　ウ as/360<br>⑥ ア 地球よりはるかに大きい　イ 緯度　ウ 360s/a<br>⑦ ア 地球よりはるかに大きい　イ 経度　ウ as/360<br>⑧ ア 地球よりはるかに大きい　イ 経度　ウ 360s/a<br><details class="ans"><summary>答えを見る</summary><span class="a">④<span class="k">太陽はとても遠いので光は平行。同じ経度(同じ子午線)の上の2地点で比べます。地球の周を L とすると a : s = 360 : L より L = 360s/a。</span></span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>エラトステネスが地球の大きさを求めるために使ったものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:2地点の経度の差と時差</button>
+        <button class="q4-c" data-v="b">イ:月食のときの地球の影</button>
+        <button class="q4-c" data-v="c">ウ:2地点の太陽の高度の差と距離</button>
+        <button class="q4-c" data-v="d">エ:人工衛星の写真</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>地球は、極の方向にのびた楕円体の形をしている。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 地球は自転の遠心力で<b>赤道方向</b>にふくらんでいます。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問3</span>地球楕円体の偏平率に最も近いものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:1/30</button>
+        <button class="q4-c" data-v="b">イ:1/300</button>
+        <button class="q4-c" data-v="c">ウ:1/3000</button>
+        <button class="q4-c" data-v="d">エ:1/3</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>緯度1°あたりの子午線の長さは、赤道付近より極付近の方が長い。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。地球楕円体の証拠です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問5</span>海底の平均の深さに最も近いものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:約3800m</button>
+        <button class="q4-c" data-v="b">イ:約840m</button>
+        <button class="q4-c" data-v="c">ウ:約10000m</button>
+        <button class="q4-c" data-v="d">エ:約140m</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。陸の平均の高さは約840mです。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ck5-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ck5-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>地球の重力</div>
+
+  <div class="stage challenge" data-ch-id="ck5-u2" data-target="#ck5-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ck5-u2-readbox">
+      <p>地上の物体には、地球が物体を引きつける<span class="kw-blank" data-a="万有引力">万有引力</span>と、地球の自転によって生じる、地球からはなれようとする<span class="kw-blank" data-a="遠心力">遠心力</span>の2つの力がはたらいています。この2つを合わせた力が<span class="kw-blank" data-a="重力">重力</span>です。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>物体にかかる<b>重力</b> = <b>万有引力</b> + <b>遠心力</b>(2つの力を合わせたもの)</div>
+      <ul class="term-list">
+        <li><span class="t">万有引力</span>質量のある物体どうしが引き合う力。地球の中心に向かってはたらきます。式で表すと f = G<span style="font-size:12px;">×</span>Mm / R²(G:万有引力定数、M:地球の質量、m:物体の質量、R:地球の中心からの距離)。中心からの距離 R が小さいほど大きくなります。</li>
+        <li><span class="t">遠心力</span>回っている物体にはたらく、回転の軸から遠ざかろうとする力。式で表すと f = mrω²(r:回転軸からの距離、ω:角速度)。回転軸からの距離 r が大きいほど大きくなります。</li>
+      </ul>
+      <h4>▶ 緯度による重力のちがい</h4>
+      <p>地球の自転の軸は北極と南極を通っています。<span class="kw-blank" data-a="赤道">赤道</span>は回転軸からいちばん遠いので遠心力が<span class="kw-blank" data-a="最大">最大</span>、極は回転軸の上なので遠心力は<span class="kw-blank" data-a="0">0</span>です。遠心力は、重力を少し弱めるようにはたらきます。また、地球は赤道方向にふくらんでいるので、極のほうが地球の中心に近く、万有引力は極でやや大きくなります。</p>
+      <p>そのため、重力は<span class="kw-blank" data-a="極">極</span>で最大、<span class="kw-blank" data-a="赤道">赤道</span>で最小になります。</p>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th></th><th>万有引力</th><th>遠心力</th><th>重力</th></tr></thead>
+        <tbody>
+          <tr><th>極</th><td>最大</td><td>0</td><td><b>最大</b></td></tr>
+          <tr><th>赤道</th><td>最小</td><td>最大</td><td><b>最小</b></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">重力 = 万有引力 + 遠心力</div>
+        <div class="fig-ph-desc">ここに、極・中緯度・赤道で、万有引力と遠心力と重力の向きと大きさを比べるイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地球を円で描き、北極と南極を通る縦の回転軸(点線)と、自転の向きの矢印を描く。
+地表の3か所(北極、中緯度、赤道)に小さな物体を置く。
+それぞれの物体から、地球の中心へ向かう矢印(万有引力)と、回転軸から真横に外へ向かう矢印(遠心力)を描く。遠心力の矢印は北極では無く、中緯度では短く、赤道ではいちばん長くする。
+中緯度では、2つの矢印を合わせた矢印(重力)を太い線で描く。
+回転軸、万有引力の矢印、遠心力の矢印、重力の矢印、北極、赤道に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 自転の軸　② 万有引力　③ 遠心力　④ 重力　⑤ 北極(遠心力0・重力最大)　⑥ 赤道(遠心力最大・重力最小)</pre></details>
+      </div>
+      <div class="info-note"><span class="label">💡 木星や土星は?</span>自転が速いと遠心力が大きくなり、赤道方向に大きくふくらみます。だから木星や土星は、地球よりずっとつぶれた形をしています。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>重力 = 万有引力 + 遠心力</li>
+        <li>遠心力は<b>赤道で最大</b>、<b>極で0</b></li>
+        <li>重力は<b>極で最大</b>、<b>赤道で最小</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問1</span>重力は、万有引力と遠心力を合わせた力である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問2</span>遠心力が最も大きいところはどこか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:北極</button>
+        <button class="q4-c" data-v="b">イ:南極</button>
+        <button class="q4-c" data-v="c">ウ:北緯45°</button>
+        <button class="q4-c" data-v="d">エ:赤道</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。回転軸から最も遠いからです。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>重力は赤道で最大、極で最小である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 重力は<b>極で最大</b>、<b>赤道で最小</b>です。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問4</span>遠心力の原因となっているものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:地球の公転</button>
+        <button class="q4-c" data-v="b">イ:地球の自転</button>
+        <button class="q4-c" data-v="c">ウ:月の引力</button>
+        <button class="q4-c" data-v="d">エ:太陽の引力</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ck5-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ck5-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>地震波と地殻</div>
+
+  <div class="stage challenge" data-ch-id="ck5-u3" data-target="#ck5-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ck5-u3-readbox">
+      <h4>▶ P波とS波</h4>
+      <p>地震の発生源である<span class="kw-blank" data-a="震源">震源</span>からは、<span class="kw-blank" data-a="P波">P波</span>と<span class="kw-blank" data-a="S波">S波</span>の2つの波が同時に出ます。P波のほうが速いので、観測地には先にP波が着き、あとからS波が着きます。P波による小さなゆれを<span class="kw-blank" data-a="初期微動">初期微動</span>、S波による大きなゆれを<span class="kw-blank" data-a="主要動">主要動</span>といいます。</p>
+      <div class="fig-real"><img src="img/t5_jishinkei.jpg" alt="地震計の記録" style="max-height:150px;"><div class="caption">地震計の記録:はじめの小さなゆれ(初期微動)のあとに、大きなゆれ(主要動)が来る</div></div>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th></th><th>P波</th><th>S波</th></tr></thead>
+        <tbody>
+          <tr><th>名前の意味</th><td>Primary(最初の)</td><td>Secondary(2番目の)</td></tr>
+          <tr><th>波の種類</th><td><span class="kw-blank" data-a="縦波">縦波</span>(疎密波)</td><td><span class="kw-blank" data-a="横波">横波</span>(ねじれ波)</td></tr>
+          <tr><th>ゆれの向き</th><td>進む向きと<span class="kw-blank" data-a="平行">平行</span></td><td>進む向きと<span class="kw-blank" data-a="垂直">垂直</span></td></tr>
+          <tr><th>速さ(地殻)</th><td><span class="kw-blank" data-a="5〜7">5〜7</span>km/s</td><td><span class="kw-blank" data-a="3〜4">3〜4</span>km/s</td></tr>
+          <tr><th>伝わるもの</th><td>固体・液体・気体</td><td><span class="kw-blank" data-a="固体">固体</span>のみ</td></tr>
+          <tr><th>起こすゆれ</th><td>初期微動</td><td>主要動</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>S波は固体しか伝わらない</b>(液体・気体は伝わらない)。P波は固体・液体・気体すべてを伝わる。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">P波(縦波)とS波(横波)</div>
+        <div class="fig-ph-desc">ここに、ばねとロープで縦波と横波のちがいを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+上下2段で描く。
+上の段:横に置いたばね(つるまきばね)の左端を手で前後に押したり引いたりして、ばねの輪が密な所とまばらな所が右へ進んでいくようす。波の進む向きの矢印(右向き)と、ばねがゆれる向きの矢印(左右、進む向きと同じ)を描く。
+下の段:横に張ったロープの左端を手で上下にふり、ロープの山と谷が右へ進んでいくようす。波の進む向きの矢印(右向き)と、ロープがゆれる向きの矢印(上下、進む向きに垂直)を描く。
+上の段の波の名前、下の段の波の名前、上の段のゆれの向き、下の段のゆれの向き、波の進む向きに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① P波(縦波・疎密波)　② S波(横波・ねじれ波)　③ ゆれの向き(進む向きと平行)　④ ゆれの向き(進む向きと垂直)　⑤ 波の進む向き</pre></details>
+      </div>
+
+      <h4>▶ 地震波の屈折</h4>
+      <p>地震波は、硬いものほど速く伝わります。地震波がちがう物質の境目を通ると、光のように<span class="kw-blank" data-a="屈折">屈折</span>します(曲がります)。地下深くなるほど速く伝わる場合、地震波は下に向かってふくらむ(下に凸の)道すじで進みます。</p>
+
+      <h4>▶ 走時曲線</h4>
+      <p>地震が震源で起きてから、観測地に届くまでの時間を<span class="kw-blank" data-a="走時">走時</span>といいます。震央からの距離を横軸、走時を縦軸にとったグラフを<span class="kw-blank" data-a="走時曲線">走時曲線</span>といいます。かたむきが急なほうが、速さの遅いS波です。</p>
+
+      <h4>▶ 直接波と屈折波 ― モホロビチッチ不連続面</h4>
+      <p>地殻の下のマントルは、地殻より硬く、地震波が<span class="kw-blank" data-a="速く">速く</span>伝わります。震源に近いところでは、地殻の中をまっすぐ進む<span class="kw-blank" data-a="直接波">直接波</span>が先に着きます。ところが、ある距離(<span class="kw-blank" data-a="屈折点">屈折点</span>)より遠くなると、いったん下のマントルにもぐって速く進み、ふたたび地上に出てくる<span class="kw-blank" data-a="屈折波">屈折波</span>のほうが先に着くようになります。</p>
+      <p>このため、走時曲線は屈折点で折れ曲がります。これは、地下に地震波を速く伝える層があることを示しています。この地震波の速さが急に変わる境目を<span class="kw-blank" data-a="モホロビチッチ不連続面">モホロビチッチ不連続面</span>(モホ面)といい、これより上を<span class="kw-blank" data-a="地殻">地殻</span>、下を<span class="kw-blank" data-a="マントル">マントル</span>といいます。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-2　イラスト準備中</div>
+        <div class="fig-ph-title">直接波と屈折波(モホロビチッチ不連続面)</div>
+        <div class="fig-ph-desc">ここに、地殻の中を進む波とマントルを通って遠回りする波、そして折れ曲がった走時曲線を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+上半分:地下の断面図。上に地殻(うすい茶色)、下にマントル(オレンジ色)、その境目を太い横線で描く。
+地表の左端近くの地下に震源(星マーク)を置き、地表に観測点をいくつか並べる。
+震源から近い観測点へ、地殻の中をまっすぐ進む線(実線)を描く。
+震源から斜め下へ進み、境目で曲がって境目に沿って進み、また斜め上へ曲がって遠い観測点に届く線(点線)を描く。
+下半分:横軸を震央距離、縦軸を走時とするグラフ。原点から急なかたむきの直線が、ある点で折れ曲がってゆるやかなかたむきになる。折れ曲がった点に印をつける。
+地殻、マントル、境目の線、震源、まっすぐ進む波、遠回りする波、グラフの折れ曲がった点に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 地殻　② マントル　③ モホロビチッチ不連続面　④ 震源　⑤ 直接波　⑥ 屈折波　⑦ 屈折点</pre></details>
+      </div>
+
+      <h4>▶ 地殻の厚さ</h4>
+      <p>走時曲線の屈折点までの震央距離が遠いほど、モホ面は深い、つまり地殻は厚いことになります。地殻の厚さは大陸と海洋でちがい、大陸地殻は<span class="kw-blank" data-a="厚く">厚く</span>、海洋地殻は<span class="kw-blank" data-a="薄い">薄い</span>ことがわかっています。</p>
+      <ul class="term-list">
+        <li><span class="t">大陸地殻</span>厚さ約30〜60km(平均約<span class="kw-blank" data-a="35">35</span>km)</li>
+        <li><span class="t">海洋地殻</span>厚さ約5〜10km(平均約5km)</li>
+      </ul>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>地殻とマントルの境目 = <b>モホロビチッチ不連続面</b>。大陸地殻は<b>厚く</b>(30〜60km)、海洋地殻は<b>薄い</b>(5〜10km)。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>P波:縦波・速い・固体液体気体 → 初期微動</li>
+        <li>S波:横波・遅い・<b>固体のみ</b> → 主要動</li>
+        <li>走時曲線が折れ曲がる点 = 屈折点。遠くでは<b>屈折波</b>が先に着く</li>
+        <li>地殻とマントルの境目 = <b>モホロビチッチ不連続面</b></li>
+        <li>大陸地殻は厚く(平均35km)、海洋地殻は薄い(平均5km)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えよ。</div>
+    <div class="rq">(1) P波とS波について、表の①〜⑧に入る語句を、下の語群から選べ。
+    <div class="scroll-x"><table class="tbl small"><thead><tr><th></th><th>波の種類</th><th>速さ</th><th>起こすゆれ</th><th>伝わるもの</th></tr></thead><tbody>
+    <tr><th>P波</th><td>①</td><td>②</td><td>③</td><td>④</td></tr><tr><th>S波</th><td>⑤</td><td>⑥</td><td>⑦</td><td>⑧</td></tr></tbody></table></div>
+    <div class="gogun">【語群】固体のみ　固体・液体・気体　主要動を起こす　初期微動を起こす　3〜4km/s　5〜7km/s　疎密波(縦波)　ねじれ波(横波)</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 疎密波(縦波)　② 5〜7km/s　③ 初期微動を起こす　④ 固体・液体・気体<br>⑤ ねじれ波(横波)　⑥ 3〜4km/s　⑦ 主要動を起こす　⑧ 固体のみ</span></details></div>
+    <div class="rq">(2) 地殻とマントルの密度と硬さについて、正しい方を選べ。<br>地殻の密度より、マントルの密度が{小さく・大きく}、{軟らかい・硬い}ので、地震波の速度は{地殻・マントル}内の方が速い。<br><details class="ans"><summary>答えを見る</summary><span class="a">大きく・硬い・マントル</span></details></div>
+    <div class="rq">(3) [  ]に適語を入れよ。{  }は正しい方を選べ。
+    <div class="passage">a. 地震が震源で発生して、観測地に届くまでの時間を[ ① ]という。<br>b. 震央からの距離と走時の関係を表したグラフを[ ② ]という。<br>c. ②が折れ曲がる点を[ ③ ]といい、これより短い震央距離で先に届く地震波は[ ④ ]であり、これより長い震央距離で先に届く地震波は[ ⑤ ]である。これは、地下に地震波を速く伝える層があることを示している。地震波の速さが変化する不連続面を[ ⑥ ]面といい、これより上を[ ⑦ ]、下を[ ⑧ ]という。<br>d. 地殻の厚さは、大陸と海洋では異なり、大陸地殻は{厚く・薄く}、海洋地殻は{厚い・薄い}。<br>e. 大陸地殻の厚さは約[ ⑨ ]〜[ ⑩ ]km、平均[ ⑪ ]km、海洋地殻の厚さは約[ ⑫ ]〜[ ⑬ ]km、平均[ ⑭ ]kmである。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 走時　② 走時曲線　③ 屈折点　④ 直接波　⑤ 屈折波　⑥ モホロビチッチ不連続　⑦ 地殻　⑧ マントル<br>d 厚く・薄い　⑨ 30　⑩ 60　⑪ 35　⑫ 5　⑬ 10　⑭ 5</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>S波について正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:固体しか伝わらない</button>
+        <button class="q4-c" data-v="b">イ:P波より速い</button>
+        <button class="q4-c" data-v="c">ウ:縦波である</button>
+        <button class="q4-c" data-v="d">エ:初期微動を起こす</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>P波は、進む向きと平行にゆれる縦波である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>震源から遠い観測点でも、地殻の中をまっすぐ進む直接波がいつも先に届く。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 屈折点より遠いところでは、マントルを通る<b>屈折波</b>が先に届きます。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問4</span>地殻とマントルの境目の名前はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:グーテンベルク不連続面</button>
+        <button class="q4-c" data-v="b">イ:レーマン不連続面</button>
+        <button class="q4-c" data-v="c">ウ:モホロビチッチ不連続面</button>
+        <button class="q4-c" data-v="d">エ:プレート境界</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問5</span>海洋地殻の平均の厚さに最も近いものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:約0.5km</button>
+        <button class="q4-c" data-v="b">イ:約5km</button>
+        <button class="q4-c" data-v="c">ウ:約35km</button>
+        <button class="q4-c" data-v="d">エ:約100km</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。大陸地殻は平均約35kmです。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ck5-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ck5-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">4</span>地球をつくる物質とアイソスタシー</div>
+
+  <div class="stage challenge" data-ch-id="ck5-u4" data-target="#ck5-u4-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ck5-u4-readbox">
+      <h4>▶ 地殻とマントルをつくる岩石</h4>
+      <p>地殻をつくる岩石は、穴をほるボーリングなどで確かめられています。</p>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>場所</th><th>おもな岩石</th><th>平均密度</th></tr></thead>
+        <tbody>
+          <tr><td>大陸地殻の上部</td><td><span class="kw-blank" data-a="花こう岩">花こう岩</span>質岩石</td><td>約<span class="kw-blank" data-a="2.7">2.7</span>g/cm³</td></tr>
+          <tr><td>大陸地殻の下部・海洋地殻</td><td><span class="kw-blank" data-a="玄武岩">玄武岩</span>質岩石</td><td>約<span class="kw-blank" data-a="3.0">3.0</span>g/cm³</td></tr>
+          <tr><td>上部マントル</td><td><span class="kw-blank" data-a="かんらん岩">かんらん岩</span>質岩石</td><td>約<span class="kw-blank" data-a="3.3">3.3</span>g/cm³</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>地球全体の平均密度は約<span class="kw-blank" data-a="5.5">5.5</span>g/cm³です。地表の岩石(2.7〜3.3)よりずっと大きいので、地球の中心部にはもっと重いもの(鉄など)があると考えられます。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図4-1　イラスト準備中</div>
+        <div class="fig-ph-title">地殻とマントルのつくり</div>
+        <div class="fig-ph-desc">ここに、大陸と海洋の地下の断面で、地殻とマントルの岩石と密度を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+横長の断面図。左が大陸、右が海洋(上に青い海)。
+大陸の下の地殻は厚く、上の層(明るいピンク)と下の層(灰色)の2層に分ける。海洋の下の地殻は薄く、灰色の1層だけにする。
+その下全体にマントル(緑がかった色)を描く。
+大陸地殻の厚さ(縦の矢印)と海洋地殻の厚さ(縦の矢印)を示す。
+大陸地殻の上の層、大陸地殻の下の層、海洋地殻、マントル、大陸地殻の厚さ、海洋地殻の厚さに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 花こう岩質岩石(2.7g/cm³)　② 玄武岩質岩石(3.0g/cm³)　③ 玄武岩質岩石(海洋地殻)　④ かんらん岩質岩石(上部マントル・3.3g/cm³)　⑤ 約30〜60km　⑥ 約5〜10km</pre></details>
+      </div>
+
+      <h4>▶ 地球をつくる元素</h4>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>場所</th><th>多い順の元素</th><th>覚え方</th></tr></thead>
+        <tbody>
+          <tr><td>地殻</td><td><span class="kw-blank" data-a="O">O</span>(酸素)・<span class="kw-blank" data-a="Si">Si</span>(ケイ素)・Al(アルミニウム)・Fe(鉄)・Ca(カルシウム)・Na(ナトリウム)・Mg(マグネシウム)・K(カリウム)</td><td>おっ(O)しゃ(Si)られ(Al)て(Fe)貸そうか(Ca)ナ(Na)マグ(Mg)カップ(K)</td></tr>
+          <tr><td>マントル</td><td>O・<span class="kw-blank" data-a="Mg">Mg</span>・Si・Fe・Ca・Al</td><td>お(O)前(Mg)知っ(Si)てる(Fe)か(Ca)あ?(Al)</td></tr>
+          <tr><td>核</td><td><span class="kw-blank" data-a="Fe">Fe</span>(鉄)・<span class="kw-blank" data-a="Ni">Ni</span>(ニッケル)・S(イオウ)・O</td><td>て(Fe)に(Ni)ソ(S)ープ(O)</td></tr>
+          <tr><td>地球全体</td><td>Fe・O・Si・Mg</td><td>て(Fe)お(O)し(Si)ぐるマ(Mg)</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>地殻の元素:<b>O > Si > Al > Fe</b>…　核:<b>Fe(鉄)とNi(ニッケル)</b>が主成分　地球全体:<b>Fe > O > Si > Mg</b></div>
+
+      <h4>▶ アイソスタシー</h4>
+      <p>地殻は、マントルより密度が小さいので、氷が水にうくように、マントルの上にういてつり合っていると考えられます(アルキメデスの原理)。そのため、ある深さ(基準面)では、どこでも上にのっている岩石の重さが等しく、圧力が等しくなります。この考え方を<span class="kw-blank" data-a="アイソスタシー">アイソスタシー</span>といいます。</p>
+      <p>高い山の下では地殻が厚く、深くまで根をおろしています。厚い木が水に深くしずむのと同じです。</p>
+      <div class="formula">地殻の密度 ρ、マントルの密度 ρ′ のとき　ρ × (h + h′) = ρ′ × h′</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図4-2　イラスト準備中</div>
+        <div class="fig-ph-title">アイソスタシー</div>
+        <div class="fig-ph-desc">ここに、水にうく厚さのちがう木と、マントルにうく地殻を比べて、アイソスタシーを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左に、水そうの水に、厚さのちがう3つの木のブロックがういているようすを描く(厚いブロックほど、上にも高く出て、下にも深くしずんでいる)。
+右に、同じ考え方で地下の断面を描く。高い山の下では地殻が厚く、マントルに深く入りこんでいる。平野の下では地殻はふつう、海の下では地殻は薄い。
+右の図の下の方に、横の点線(基準面)を引き、その上の柱の重さが等しいことを、同じ太さの縦の柱(角柱)を3本描いて示す。
+地殻、マントル、山の根、基準面に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 地殻(密度が小さい)　② マントル(密度が大きい)　③ 山の根(厚い地殻)　④ 基準面(圧力が等しい)</pre></details>
+      </div>
+      <div class="info-note"><span class="label">💡 スカンジナビア半島が上がっている!</span>スカンジナビア半島は、氷期には厚い氷河におおわれ、その重さでしずんでいました。氷がとけて軽くなると、つり合いを取りもどそうとして、今でも少しずつ<span class="kw-blank" data-a="隆起">隆起</span>しています。</div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>大陸地殻上部 = 花こう岩質(2.7)、下部・海洋地殻 = 玄武岩質(3.0)、マントル = かんらん岩質(3.3)</li>
+        <li>地球の平均密度 = <b>5.5g/cm³</b></li>
+        <li>地殻の元素:O・Si・Al・Fe…「おっしゃられて貸そうかナマグカップ」</li>
+        <li>核はFe・Ni、地球全体はFe・O・Si・Mg</li>
+        <li><b>アイソスタシー</b>:地殻はマントルにういてつり合っている</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えよ。</div>
+    <div class="passage">(1) 地球の平均密度は[ ① ]g/cm³。大陸地殻の上部は[ ② ]質岩石で平均密度は[ ③ ]g/cm³、大陸地殻の下部は[ ④ ]質岩石で平均密度は[ ⑤ ]g/cm³、海洋地殻は[ ⑥ ]質岩石で平均密度は[ ⑦ ]g/cm³、マントルは[ ⑧ ]質岩石で平均密度は[ ⑨ ]g/cm³である。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 5.5　② 花こう岩　③ 2.7　④ 玄武岩　⑤ 3.0　⑥ 玄武岩　⑦ 3.0　⑧ かんらん岩　⑨ 3.3</span></details>
+    <div class="rq">(2) 地球全体の構成元素を、多い順に元素記号で4つ書きなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">Fe　O　Si　Mg</span></details></div>
+    <div class="rq">(3) 地殻の構成元素を、多い順に元素記号で8つ書きなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">O　Si　Al　Fe　Ca　Na　Mg　K</span></details></div>
+    <div class="rq">(4) マントルの構成元素を、多い順に元素記号で6つ書きなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">O　Mg　Si　Fe　Ca　Al</span></details></div>
+    <div class="rq">(5) 核の構成元素を、多い順に元素記号で4つ書きなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">Fe　Ni　S　O</span></details></div>
+    <div class="rq">(6) 密度の大きいマントルの上に、密度の小さい地殻がういた状態でつり合いを保ち、地下のある一定の深さで圧力が等しくなっているという考え方を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">アイソスタシー</span></details></div>
+    <div class="rq">(7) スカンジナビア半島では、氷期に厚い氷河におおわれていたが、氷がとけ始めると、土地が{隆起・沈降}した。<br><details class="ans"><summary>答えを見る</summary><span class="a">隆起</span></details></div>
+    <div class="rq">(8) 【例題】大陸域で40km、海洋域で7kmの厚さの地殻をもつモデルを考える。海水の質量は考えない。地殻の密度は2.7g/cm³、マントルの密度は3.3g/cm³とする。アイソスタシーが成り立ち、大陸地殻の底(深さ40km)を基準面とすると、底面積が等しい2つの角柱a(大陸)・b(海洋)は等しい質量をもつ。海洋地殻の上面が大陸地殻の上面より h km 低いとすると、h は何kmか。<br>① 1　② 2　③ 4　④ 6<br>
+    <details class="ans"><summary>答えを見る</summary><span class="a">④<span class="k">aの質量:2.7×40 = 108<br>bは地殻7km、マントル部分は(40−h−7)kmなので、bの質量:2.7×7+3.3×(40−h−7)<br>2.7×7+3.3×(33−h) = 108 → 18.9+108.9−3.3h = 108 → 3.3h = 19.8 → h = 6</span></span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>大陸地殻の上部をつくるおもな岩石はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:玄武岩質岩石</button>
+        <button class="q4-c" data-v="b">イ:花こう岩質岩石</button>
+        <button class="q4-c" data-v="c">ウ:かんらん岩質岩石</button>
+        <button class="q4-c" data-v="d">エ:石灰岩</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問2</span>地殻に最も多くふくまれる元素はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:酸素(O)</button>
+        <button class="q4-c" data-v="b">イ:ケイ素(Si)</button>
+        <button class="q4-c" data-v="c">ウ:鉄(Fe)</button>
+        <button class="q4-c" data-v="d">エ:アルミニウム(Al)</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>核のおもな成分は、ケイ素と酸素である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 核のおもな成分は<b>鉄(Fe)とニッケル(Ni)</b>です。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>アイソスタシーが成り立つとき、基準面ではどこでも圧力が等しい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問5</span>地球全体の平均密度に最も近いものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:1.0g/cm³</button>
+        <button class="q4-c" data-v="b">イ:2.7g/cm³</button>
+        <button class="q4-c" data-v="c">ウ:5.5g/cm³</button>
+        <button class="q4-c" data-v="d">エ:13g/cm³</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ck5-u4" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ck5-u4')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">5</span>マントルと核</div>
+
+  <div class="stage challenge" data-ch-id="ck5-u5" data-target="#ck5-u5-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="ck5-u5-readbox">
+      <h4>▶ 震央角距離</h4>
+      <p>地球全体で地震波を調べるときは、震央と観測地の距離を、地球の中心から見た角度で表します。これを<span class="kw-blank" data-a="震央角距離">震央角距離</span>といいます(震央の反対側は180°)。</p>
+      <h4>▶ シャドーゾーンからわかること</h4>
+      <p>マントルは深くなるほど硬くなるので、地震波は下に凸の道すじで進みます。ところが、地球の内部には、地震波の届き方が大きく変わる境目があります。</p>
+      <ul class="term-list">
+        <li><span class="t">S波のシャドーゾーン</span>震央角距離<span class="kw-blank" data-a="103°">103°</span>より遠く(103°〜180°)には、S波が届きません。S波は固体しか伝わらないので、マントルの下に<span class="kw-blank" data-a="液体">液体</span>の層があることがわかります。これが<span class="kw-blank" data-a="外核">外核</span>です。</li>
+        <li><span class="t">P波のシャドーゾーン</span>P波は液体の外核に入ると急に<span class="kw-blank" data-a="遅く">遅く</span>なり、大きく内側に屈折します。そのため、震央角距離103°〜<span class="kw-blank" data-a="143°">143°</span>にはP波が届きません。</li>
+        <li><span class="t">弱いP波</span>震央角距離110°付近で、弱いP波が観測されます。これは、外核の内側に、P波を速く伝える<span class="kw-blank" data-a="固体">固体</span>の<span class="kw-blank" data-a="内核">内核</span>があり、そこで曲げられたP波が届くためです。</li>
+      </ul>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>境目</th><th>名前</th><th>深さ</th></tr></thead>
+        <tbody>
+          <tr><td>地殻とマントル</td><td>モホロビチッチ不連続面</td><td>大陸 約30〜60km/海洋 約5〜10km</td></tr>
+          <tr><td>マントルと外核</td><td><span class="kw-blank" data-a="グーテンベルク">グーテンベルク</span>不連続面</td><td>約<span class="kw-blank" data-a="2900">2900</span>km</td></tr>
+          <tr><td>外核と内核</td><td><span class="kw-blank" data-a="レーマン">レーマン</span>不連続面</td><td>約<span class="kw-blank" data-a="5100">5100</span>km</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>地球の中心までは、極半径で約6357km、赤道半径で約6378km(約6400km)です。マントルは固体、外核は液体、内核は固体です。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>地殻(固体)/マントル(固体)/<b>外核(液体)</b>/内核(固体)。境目は、モホロビチッチ・<b>グーテンベルク(2900km)</b>・<b>レーマン(5100km)</b>。P波のシャドーゾーン = <b>103°〜143°</b>、S波は103°より遠くに届かない。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図5-1　イラスト準備中</div>
+        <div class="fig-ph-title">地球の内部構造とシャドーゾーン</div>
+        <div class="fig-ph-desc">ここに、地球の断面で層構造と、P波・S波が届かない範囲を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地球の大きな断面図を描く。外側から、うすい地殻、厚いマントル(オレンジ)、外核(黄色)、内核(赤)の順に色分けする。
+左の地表(真上)に震源(星マーク)を置く。そこから、マントルの中を下に凸の曲線で進むP波の線を何本も描く。外核に入るP波は大きく内側へ曲がる。
+地表に沿って、震源からの角度103°と143°の位置に印をつけ、103°〜143°の間の地表を色をつけた帯で示す(P波が届かない)。
+さらに、103°〜180°の範囲に別の色の帯を描く(S波が届かない)。
+深さ約2900kmと約5100kmの位置を示す。
+地殻、マントル、外核、内核、2つの境目、2つの帯に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 地殻　② マントル(固体)　③ 外核(液体)　④ 内核(固体)　⑤ グーテンベルク不連続面(約2900km)　⑥ レーマン不連続面(約5100km)　⑦ P波のシャドーゾーン(103°〜143°)　⑧ S波が届かない範囲(103°〜180°)</pre></details>
+      </div>
+
+      <h4>▶ 地球内部の温度</h4>
+      <p>地下の温度は、深さ100mあたり約<span class="kw-blank" data-a="2〜3">2〜3</span>℃ずつ上がります(地下増温率)。マントルと核の境目では約2000〜3000℃、地球の中心では約5000〜6000℃と考えられています。</p>
+      <ul class="term-list">
+        <li><span class="t">マントル</span>かんらん岩がとける温度(融点)のほうが、まわりの温度より高いので、とけずに<span class="kw-blank" data-a="固体">固体</span>です。</li>
+        <li><span class="t">外核</span>まわりの温度が鉄の融点より高いので、鉄がとけて<span class="kw-blank" data-a="液体">液体</span>です。</li>
+        <li><span class="t">内核</span>ものすごい圧力で鉄の融点が上がり、まわりの温度より高くなるので、<span class="kw-blank" data-a="固体">固体</span>です。</li>
+      </ul>
+
+      <h4>▶ リソスフェアとアセノスフェア</h4>
+      <p>マントルの上の方(深さ約100〜250km)では、かんらん岩の融点とまわりの温度が近く、岩石の一部がとけています。ここは地震波が遅くなるので、<span class="kw-blank" data-a="低速度層">低速度層</span>とよばれます。</p>
+      <p>地球の内部は、かたさ(流れやすさ)でも分けることができます。</p>
+      <ul class="term-list">
+        <li><span class="t">リソスフェア</span>地殻と上部マントルの上の部分を合わせた、硬い岩石の層(厚さ約100km)。<span class="kw-blank" data-a="プレート">プレート</span>ともよばれます。</li>
+        <li><span class="t">アセノスフェア</span>リソスフェアの下の、軟らかく流れやすいマントルの層(低速度層をふくむ)。</li>
+        <li><span class="t">メソスフェア</span>アセノスフェアより下のマントル。</li>
+      </ul>
+      <p>また、マントルは物質のちがいで、深さ約<span class="kw-blank" data-a="660">660</span>kmを境に<span class="kw-blank" data-a="上部マントル">上部マントル</span>と<span class="kw-blank" data-a="下部マントル">下部マントル</span>に分けられます。下部マントルは、高い圧力でかんらん岩の結晶のつくりが変わった物質(MgSiO₃が主成分)でできていると考えられています。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図5-2　イラスト準備中</div>
+        <div class="fig-ph-title">リソスフェアとアセノスフェア</div>
+        <div class="fig-ph-desc">ここに、地球表面近くの断面で、物質による分け方と、かたさによる分け方を並べて比べるイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+縦長の断面図を左右2列で並べる(上が地表、下が深い方)。左右で深さの目盛りをそろえる(0km、約100km、約250km、約660km)。
+左の列(物質による分け方):上から地殻(うすい層)、上部マントル、下部マントル。
+右の列(かたさによる分け方):上から硬い層(地殻と上部マントルの上の部分をふくむ。灰色の板のように描く)、軟らかい層(少し波打つように描き、一部とけた岩石を小さな点で表す)、その下の層。
+右の列の軟らかい層の上の方に、地震波が遅くなる層を帯で示す。
+左右それぞれの層と帯に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 地殻　② 上部マントル　③ 下部マントル　④ リソスフェア(硬い・プレート)　⑤ アセノスフェア(軟らかい)　⑥ 低速度層(一部とけている)　⑦ メソスフェア</pre></details>
+      </div>
+
+      <h4>▶ 深さと物理量の変化</h4>
+      <ul class="term-list">
+        <li><span class="t">温度</span>深くなるほど高温。</li>
+        <li><span class="t">密度</span>マントル → 外核 → 内核と、境目で急に(不連続に)大きくなります。</li>
+        <li><span class="t">圧力</span>深くなるにつれて、なめらかに(連続的に)大きくなります。</li>
+        <li><span class="t">地震波の速さ</span>マントルの中では深くなるほど密度が大きく硬くなり、速くなります。外核に入るとP波は急に<span class="kw-blank" data-a="遅く">遅く</span>なり、S波は伝わらなくなります(外核が液体だから)。</li>
+      </ul>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>S波は震央角距離103°より遠くに届かない → <b>外核は液体</b></li>
+        <li>P波のシャドーゾーン = <b>103°〜143°</b>、110°付近の弱いP波 → <b>内核は固体</b></li>
+        <li>グーテンベルク不連続面 = 約<b>2900km</b>、レーマン不連続面 = 約<b>5100km</b></li>
+        <li><b>リソスフェア</b>(硬い・プレート)の下に<b>アセノスフェア</b>(軟らかい)</li>
+        <li>密度は境目で不連続に、圧力は連続的に増加</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えよ。</div>
+    <div class="passage">(1) 震央角距離[ ① ]°から[ ② ]°の範囲には、P波が屈折して届かない。この範囲を[ ③ ]という。<br>(2) 震央角距離[ ④ ]°から180°の範囲には、S波が届かない。この範囲を[ ⑤ ]という。<br>(3) 震央角距離110°付近では弱いP波が観測される。このことから、外核と内核の間に不連続面があることがわかる。この不連続面を[ ⑥ ]という。<br>(4) 次の境目を何というか。地殻とマントル[ ⑦ ]、マントルと核[ ⑧ ]、外核と内核[ ⑨ ]</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 103　② 143　③ P波のシャドーゾーン　④ 103　⑤ S波のシャドーゾーン　⑥ レーマン不連続面<br>⑦ モホロビチッチ不連続面　⑧ グーテンベルク不連続面　⑨ レーマン不連続面</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　[  ]に適語を入れよ。</div>
+    <div class="passage">(1) 地表から外核までの深さは[ ① ]km、地表から内核までの深さは[ ② ]km。地表から地球の中心までは、極半径で[ ③ ]km、赤道半径で[ ④ ]km。<br>(2) マントルと核の境目の温度は[ ⑤ ]℃〜[ ⑥ ]℃、地球の中心の温度は[ ⑦ ]℃〜[ ⑧ ]℃。<br>(3) マントル上部(地下約100km〜250km)には、かんらん岩質岩石の一部がとけて、地震波の速さが遅くなる層がある。これを[ ⑨ ]という。<br>(4) 深さ約660kmより上のマントルを[ ⑩ ]といい、下のマントルを[ ⑪ ]という。<br>(5) 地殻と上部マントルの上部をふくむ硬い部分を[ ⑫ ]といい、それより下の軟らかい部分を[ ⑬ ]という。それより下のマントルを[ ⑭ ]という。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 2900　② 5100　③ 6357　④ 6378　⑤ 2000　⑥ 3000　⑦ 5000　⑧ 6000　⑨ 低速度層<br>⑩ 上部マントル　⑪ 下部マントル　⑫ リソスフェア　⑬ アセノスフェア　⑭ メソスフェア</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　地球内部の構造について述べた次の文a〜cの正誤の組合せとして最も適当なものを選べ。</div>
+    <div class="rq">a 日本列島の地下約10kmの場所は、おもにかんらん岩で構成される。<br>b アセノスフェアはマントルの一部である。<br>c 外核はおもに金属で構成される。<br>① 正 正 正　② 正 正 誤　③ 正 誤 正　④ 正 誤 誤　⑤ 誤 正 正　⑥ 誤 正 誤　⑦ 誤 誤 正　⑧ 誤 誤 誤<br><details class="ans"><summary>答えを見る</summary><span class="a">⑤<span class="k">a 日本列島(大陸地殻)の地殻は約30kmの厚さがあるので、地下10kmはまだ地殻(花こう岩質・玄武岩質)です。</span></span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　次の文中の( ア )( イ )に入れる数値の組合せとして最も適当なものを選べ。</div>
+    <div class="rq">地球の半径は約6400kmで、地球の平均密度は約( ア )g/cm³である。地球の内部は地殻・マントル・核からなっており、核の半径は約( イ )kmである。<br>① ア 3.3　イ 1300　② ア 3.3　イ 3500　③ ア 3.3　イ 5100<br>④ ア 5.5　イ 1300　⑤ ア 5.5　イ 3500　⑥ ア 5.5　イ 5100<br><details class="ans"><summary>答えを見る</summary><span class="a">⑤<span class="k">核の半径 = 6400 − 2900 = 約3500km</span></span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>S波が震央角距離103°より遠くに届かないことからわかることはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:内核が固体である</button>
+        <button class="q4-c" data-v="b">イ:マントルが液体である</button>
+        <button class="q4-c" data-v="c">ウ:外核が液体である</button>
+        <button class="q4-c" data-v="d">エ:地殻が硬い</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。S波は液体を伝わりません。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問2</span>マントルと外核の境目(グーテンベルク不連続面)の深さはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:約660km</button>
+        <button class="q4-c" data-v="b">イ:約2900km</button>
+        <button class="q4-c" data-v="c">ウ:約5100km</button>
+        <button class="q4-c" data-v="d">エ:約6400km</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>内核は液体の鉄でできている。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 内核は、ものすごい圧力のため<b>固体</b>です。液体なのは外核です。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>リソスフェア(プレート)は、地殻と上部マントルの上の部分をふくむ硬い層である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問5</span>深くなるにつれて、なめらか(連続的)に増えていくものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:地震波の速さ</button>
+        <button class="q4-c" data-v="b">イ:密度</button>
+        <button class="q4-c" data-v="c">ウ:S波の届く範囲</button>
+        <button class="q4-c" data-v="d">エ:圧力</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。密度は境目で不連続に増えます。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-ck5-u5" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('ck5-u5')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(センター試験・大学入試)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">【実戦問題1】は選択肢をタップすると、すぐに正解と解説が出ます。【実戦問題2】は「答えを見る」で確認しましょう。</p>
+
+  <h4>【実戦問題1】</h4>
+  <p style="font-size:14.5px;"><b>1.</b> 次の文章を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">地球の内部は、ある意味では、月よりも遠い世界である。月には人類が降り立ったが、地球の内部へのボーリングは最も深いものでも12km程度である。それでも、地震波を観測することや、超高圧実験などで、地球の内部の構造や構成物質を推定することができる。<br>横軸に震央距離を、縦軸に地震波が伝わる時間をとってグラフにしたものを走時曲線という。地球規模で走時曲線を描くと次の図1のようになる。これにもっと詳しいデータを加えて解析すると、地球の内部が図2のような層構造をしていることが推定される。図1、図2に見られるように、震央距離103°から143°のところにはP波が届かない。この理由は、深さ約( ア )kmのところにマントルと外核との境界があり、P波がマントルから外核に入ると速度が急激に( イ )なるためである。</div>
+  <div class="fig-real"><img src="img/t5_soji_naibu.png" alt="図1 走時曲線　図2 地球の内部構造とP波の伝わり方" style="max-height:280px;"></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>あまり深いボーリングができない原因のひとつには、深くなると温度が上昇することが挙げられる。この温度上昇と最も関係の深いものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 温室効果</button>
+        <button class="q4-c" data-v="b">② 太陽放射</button>
+        <button class="q4-c" data-v="c">③ 深発地震面</button>
+        <button class="q4-c" data-v="d">④ 地殻熱流量</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。地球内部の熱が地表へ流れ出ている量を地殻熱流量といいます。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>文中の( ア )( イ )に入れる数値と語句の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ア 2900　イ 速く</button>
+        <button class="q4-c" data-v="b">② ア 2900　イ 遅く</button>
+        <button class="q4-c" data-v="c">③ ア 5100　イ 速く</button>
+        <button class="q4-c" data-v="d">④ ア 5100　イ 遅く</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>図1で、震央角距離143°より遠くにP波は届いているのに、S波が届いていない理由として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 内核は液体でS波を通さない。</button>
+        <button class="q4-c" data-v="b">② 内核は固体でS波を通さない。</button>
+        <button class="q4-c" data-v="c">③ 外核は液体でS波を通さない。</button>
+        <button class="q4-c" data-v="d">④ 外核は固体でS波を通さない。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>マントルの主要な構成元素の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① Mg Fe Si O</button>
+        <button class="q4-c" data-v="b">② Al Ca Si O</button>
+        <button class="q4-c" data-v="c">③ Ni Fe S O</button>
+        <button class="q4-c" data-v="d">④ K Al Si O</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。③は核、④は地殻に多い元素です。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> 地球内部の圧力・密度と深さの関係を示す図として最も適当なものを、次の①〜④のうちから一つ選べ。</p>
+  <div class="fig-real"><img src="img/t5_atsuryoku.png" alt="深さと圧力・密度のグラフ①〜④" style="max-height:300px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">2</span>(2)の答えを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。圧力は深さとともに連続的に増え、密度はマントルと外核の境(約2900km)と、外核と内核の境(約5100km)で不連続に増えます。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 平均的な厚さのリソスフェアが地球の断面に対して占める割合を示した図として最も適当なものを、次の①〜④のうちから一つ選べ。ただし、黒く塗った部分をリソスフェアとする。</p>
+  <div class="fig-real"><img src="img/t5_lithosphere.png" alt="リソスフェアの厚さ①〜④" style="max-height:260px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3</span>(3)の答えを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。リソスフェアの厚さは約100kmで、地球の半径約6400kmの約1/60しかありません。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>4.</b> 地球全体に対する外核と内核の大きさを表した図として最も適当なものを、次の①〜④のうちから一つ選べ。</p>
+  <div class="fig-real"><img src="img/t5_kaku.png" alt="外核と内核の大きさ①〜④" style="max-height:300px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">4</span>(4)の答えを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。外核の上面は深さ約2900km(半径約3500km)、内核の上面は深さ約5100km(半径約1300km)です。</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+
+  <h4 style="margin-top:26px;">【実戦問題2】</h4>
+  <div class="renshu">
+    <div class="renshu-title">1. 地球の形について、次の問いに答えよ。</div>
+    <div class="rq">(1) 地球の形を回転楕円体とみなしたとき、その偏平率はおよそいくらか。また、偏平率を表す式を、赤道半径 a と極半径 b を使って書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">約1/300　偏平率 =(a − b)/a</span></details></div>
+    <div class="rq">(2) 地球が赤道方向にふくらんだ形をしている理由を、簡単に説明せよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">地球の自転による遠心力が、赤道で最も大きくはたらくから。</span></details></div>
+    <div class="rq">(3) 重力が極で最大、赤道で最小となる理由を、「遠心力」という言葉を使って説明せよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">遠心力は回転軸から遠い赤道で最大、極で0になり、重力を弱めるようにはたらくから。(また、極の方が地球の中心に近く、万有引力も大きいから。)</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">2. 地震波と地球の内部について、次の問いに答えよ。</div>
+    <div class="rq">(1) S波が液体を伝わらないことと、S波のシャドーゾーンから、外核について何がわかるか。<br><details class="ans"><summary>答えを見る</summary><span class="a">外核は液体である。</span></details></div>
+    <div class="rq">(2) 震央角距離110°付近で弱いP波が観測されることから、何がわかるか。<br><details class="ans"><summary>答えを見る</summary><span class="a">外核の内側に、P波を速く伝える固体の内核がある(レーマン不連続面がある)。</span></details></div>
+    <div class="rq">(3) 大陸と海洋で、走時曲線の屈折点までの震央距離はどちらが遠いか。理由とともに答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">大陸。大陸地殻の方が厚く、モホロビチッチ不連続面が深いから。</span></details></div>
+  </div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第5講、おつかれさま!</h3>
+  <p>地球の形と大きさ、重力、地震波からわかる地球の内部(地殻・マントル・核)のつくりを学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="uchu1.html">◀ 第4講 宇宙の誕生と銀河へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="uchu1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第4講 宇宙の誕生と銀河</span>
+  </a>
+  <a href="jishin1.html" class="next">
+    <span class="label">NEXT ▶</span>
+    <span class="title">第6講 地球の活動と地震</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第7講 地質年代 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:flex-end;}.ab-row .fig-real{flex:0 0 46%;max-width:46%;margin:4px 0;}.ab-row .fig-real img{max-height:130px;max-width:100%;}.tl-tbl td{vertical-align:top;}.tl-tbl td:first-child{white-space:nowrap;font-weight:bold;color:#3949AB;}.goro{font-size:16px;font-weight:bold;color:#D84315;text-align:center;margin:8px 0;}</style>
+</head>
+<body data-page="chishitsu1">
+
+<nav class="topnav">
+  <span class="brand">🌏 GAMBA 地学基礎 地球</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 地球の構造と活動 / 第7講</div>
+  <h1>地質年代 ― 地球と生命の歴史 <span class="stars">★★☆</span></h1>
+  <p class="sub">46億年の地球の歴史を、化石を手がかりに「先カンブリア時代・古生代・中生代・新生代」に分けて見ていきます。どんな生き物が現れ、栄え、絶滅したのか。地球の環境の変化とあわせて学びましょう。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>地質時代の区分と化石</div>
+
+  <div class="stage challenge" data-ch-id="cs7-u1" data-target="#cs7-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs7-u1-readbox">
+      <h4>▶ 地質時代の区分</h4>
+      <p>地球が誕生してから今までを、化石からわかる生物の出現や絶滅をもとに区切ったものを地質時代といいます。大きく4つに分けられます。</p>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>代</th><th>紀</th><th>年代(約)</th></tr></thead>
+        <tbody>
+          <tr><td><span class="kw-blank" data-a="先カンブリア">先カンブリア</span>時代</td><td class="l">冥王代・太古代・原生代</td><td>46億〜5.4億年前</td></tr>
+          <tr><td><span class="kw-blank" data-a="古生代">古生代</span></td><td class="l">カンブリア紀・オルドビス紀・シルル紀・デボン紀・石炭紀・ペルム紀</td><td>5.4億〜2.5億年前</td></tr>
+          <tr><td><span class="kw-blank" data-a="中生代">中生代</span></td><td class="l">三畳紀・ジュラ紀・白亜紀</td><td>2.5億〜6600万年前</td></tr>
+          <tr><td><span class="kw-blank" data-a="新生代">新生代</span></td><td class="l">古第三紀・新第三紀・第四紀</td><td>6600万年前〜現在</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>【ゴロ合わせ】で順番を覚えましょう。</p>
+      <div class="goro">先の寒ブリ、明太子減少。古くから顔知るボンボン、咳(せき)、痰(たん)、ペッ。中三自白しさんざんよ。</div>
+      <p style="font-size:13.5px;color:#555;">先(先カンブリア)の寒ブリ(カンブリア)、明太子(冥王代・太古代・原生代)… 古く(古生代)から顔(カンブリア)知る(オルドビス・シルル)ボンボン(デボン)、咳・痰(石炭)、ペッ(ペルム)。中(中生代)三(三畳)自(ジュラ)白(白亜)、しさんざん(新生代:古第三・新第三・第四)</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>地質時代:<b>先カンブリア時代 → 古生代 → 中生代 → 新生代</b>。古生代は<b>カンブリア・オルドビス・シルル・デボン・石炭・ペルム</b>紀、中生代は<b>三畳・ジュラ・白亜</b>紀、新生代は<b>古第三・新第三・第四</b>紀。</div>
+      <h4>▶ 示相化石と示準化石</h4>
+      <ul class="term-list">
+        <li><span class="t"><span class="kw-blank" data-a="示相化石">示相化石</span></span>その地層ができたときの<b>環境</b>(水温・水深・気候など)を示す化石。せまい範囲の決まった環境で、長い期間生きた生物の化石です。例:サンゴ(暖かくて浅い海)</li>
+        <li><span class="t"><span class="kw-blank" data-a="示準化石">示準化石</span></span>その地層ができた<b>時代</b>を決めるのに役立つ化石。広い範囲にたくさんすんでいて、短い期間で絶滅した生物の化石です。例:三葉虫(古生代)、アンモナイト・恐竜(中生代)</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">地質時代と生物の移り変わり</div>
+        <div class="fig-ph-desc">ここに、地球の歴史を1本の帯にして、それぞれの時代の代表的な生物を並べたイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左から右へ時間が流れる横長の帯を描き、4つの区間に分けて色分けする。区間の長さは実際の長さの比に近づけ、いちばん左の区間をとても長くする(全体の約9割)。
+各区間の上に、その時代の代表的な生物を描く:左の長い区間にドーム状の岩(ストロマトライト)とクラゲのような平たい生物、2番目に三葉虫と大きなシダの森、3番目に恐竜とアンモナイト、4番目にマンモスのような哺乳類と人。
+帯の下に、区切りの年代(46億年前、5.4億年前、2.5億年前、6600万年前、現在)を書く。
+4つの区間の名前のところに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 先カンブリア時代　② 古生代　③ 中生代　④ 新生代</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>先カンブリア時代 → 古生代 → 中生代 → 新生代</li>
+        <li>ゴロ「先の寒ブリ、明太子減少。古くから顔知るボンボン、咳、痰、ペッ。中三自白しさんざんよ」</li>
+        <li><b>示相化石</b> = 環境を示す(サンゴ)</li>
+        <li><b>示準化石</b> = 時代を決める(三葉虫・アンモナイト)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>古生代の紀を古い順に並べたものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:カンブリア→シルル→オルドビス→デボン→ペルム→石炭</button>
+        <button class="q4-c" data-v="b">イ:オルドビス→カンブリア→シルル→デボン→石炭→ペルム</button>
+        <button class="q4-c" data-v="c">ウ:カンブリア→オルドビス→シルル→デボン→石炭→ペルム</button>
+        <button class="q4-c" data-v="d">エ:カンブリア→オルドビス→デボン→シルル→石炭→ペルム</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>サンゴの化石は、地層ができた時代を決めるのに役立つ示準化石である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× サンゴは暖かく浅い海を示す<b>示相化石</b>です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問3</span>示準化石に適した生物の条件はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:広い範囲にすみ、短い期間で絶滅した</button>
+        <button class="q4-c" data-v="b">イ:せまい範囲にすみ、長い期間生きた</button>
+        <button class="q4-c" data-v="c">ウ:個体数がとても少ない</button>
+        <button class="q4-c" data-v="d">エ:今も生きている</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>中生代は、三畳紀・ジュラ紀・白亜紀に分けられる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs7-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs7-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>先カンブリア時代</div>
+
+  <div class="stage challenge" data-ch-id="cs7-u2" data-target="#cs7-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs7-u2-readbox">
+      <p>先カンブリア時代は、地球が誕生した約<span class="kw-blank" data-a="46億">46億</span>年前から約5.4億年前までの、とても長い時代です(地球の歴史の約9割)。冥王代・太古代・原生代に分けられます。</p>
+      <div class="scroll-x">
+      <table class="tbl small tl-tbl">
+        <thead><tr><th>時代</th><th>できごと</th></tr></thead>
+        <tbody>
+          <tr><td>冥王代</td><td class="l">微惑星がぶつかったエネルギーで、地表はどろどろにとけた<span class="kw-blank" data-a="マグマオーシャン">マグマオーシャン</span>におおわれました。岩石や地層はまだ見つかっていません。</td></tr>
+          <tr><td>太古代</td><td class="l">地表が冷えると、大気中の水蒸気が雨となって<span class="kw-blank" data-a="海">海</span>ができました。<br>・最古の岩石:カナダ北部の約40億年前の<span class="kw-blank" data-a="片麻岩">片麻岩</span><br>・海があった証拠:グリーンランドの約38億年前の<span class="kw-blank" data-a="枕状溶岩">枕状溶岩</span>(水中でふき出した溶岩)<br>・最初の生命は、海底の<span class="kw-blank" data-a="熱水噴出孔">熱水噴出孔</span>の近くで生まれたと考えられています。最古の化石はオーストラリアの約35億年前の微生物(酸素を使わない原核生物)です。<br>・約27億年前、光合成をする<span class="kw-blank" data-a="シアノバクテリア">シアノバクテリア</span>が現れ、<span class="kw-blank" data-a="酸素">酸素</span>を出し始めました。</td></tr>
+          <tr><td>原生代</td><td class="l">・シアノバクテリアが集まってできたドーム状の岩、<span class="kw-blank" data-a="ストロマトライト">ストロマトライト</span>がたくさんでき、大量の酸素が出ました。<br>・海水中の鉄が酸素と結びついて海底にしずみ、<span class="kw-blank" data-a="縞状鉄鉱層">縞状鉄鉱層</span>ができました(今の鉄鉱石のもと)。<br>・約23億年前と約7億年前、地球全体が氷におおわれる<span class="kw-blank" data-a="全球凍結">全球凍結</span>が起こりました。<br>・核膜をもつ真核生物や、多細胞生物が現れました。<br>・約6億年前、からをもたない平たい大型の生物、<span class="kw-blank" data-a="エディアカラ生物群">エディアカラ生物群</span>が現れました(例:ディッキンソニア)。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="ab-row"><div class="fig-real"><img src="img/t7_magma.png" alt="マグマオーシャン(想像図)" style="max-height:130px;"><div class="caption">マグマオーシャン(想像図)</div></div><div class="fig-real"><img src="img/t7_cyano.png" alt="シアノバクテリア" style="max-height:130px;"><div class="caption">シアノバクテリア</div></div><div class="fig-real"><img src="img/t7_stroma.png" alt="ストロマトライト(オーストラリア)" style="max-height:130px;"><div class="caption">ストロマトライト(オーストラリア)</div></div><div class="fig-real"><img src="img/t7_shimajo.jpg" alt="縞状鉄鉱層" style="max-height:130px;"><div class="caption">縞状鉄鉱層</div></div><div class="fig-real"><img src="img/t7_dickinsonia.png" alt="ディッキンソニアの化石" style="max-height:130px;"><div class="caption">ディッキンソニアの化石</div></div><div class="fig-real"><img src="img/t7_ediacara.png" alt="エディアカラ生物群(想像図)" style="max-height:130px;"><div class="caption">エディアカラ生物群(想像図)</div></div></div>
+      <h4>▶ 全球凍結とその終わり</h4>
+      <p>光合成で二酸化炭素が減ると、温室効果が弱まって寒くなり、極の氷が広がります。氷は太陽の光をはね返すので、さらに寒くなり、地球全体が凍りました。しかし、氷の下でも火山活動は続いていて、火山から出る二酸化炭素や、メタン菌がつくった<span class="kw-blank" data-a="メタンガス">メタンガス</span>の温室効果で、ふたたび暖かくなったと考えられています。</p>
+      <p>約10億年前には超大陸<span class="kw-blank" data-a="ロディニア">ロディニア</span>ができました。火山活動がおだやかになって二酸化炭素が減り、約7億年前にふたたび全球凍結が起こりました。約6億年前に大陸が分かれると、海嶺の火山から二酸化炭素が多く出て暖かくなり、全球凍結は終わりました。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>シアノバクテリア(約27億年前)→ <b>ストロマトライト</b>・大量の酸素 → <b>縞状鉄鉱層</b>。<b>全球凍結</b>(約23億年前・約7億年前)。約6億年前 <b>エディアカラ生物群</b>。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">酸素の増加と縞状鉄鉱層</div>
+        <div class="fig-ph-desc">ここに、シアノバクテリアが出した酸素が、海水中の鉄と結びついて海底にしずみ、縞状鉄鉱層ができるようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+浅い海の断面図。海岸近くの海底に、ドーム状の岩がいくつも並び、そこから小さな泡(酸素)が出ている。
+海の中に、小さな点(鉄)と泡が結びついて、赤さび色の粒になり、海底へしずんでいくようすを描く。
+海底に、赤と灰色のしま模様の地層が積み重なっている。
+空には、酸素が大気に広がっていくようすを矢印で示す。
+ドーム状の岩、泡、赤さび色の粒、しま模様の地層に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① ストロマトライト(シアノバクテリアの集まり)　② 酸素　③ 酸化した鉄　④ 縞状鉄鉱層</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>冥王代:マグマオーシャン</li>
+        <li>太古代:最古の岩石(40億年前・片麻岩)、海の証拠(38億年前・枕状溶岩)、シアノバクテリア(27億年前)</li>
+        <li>原生代:ストロマトライト・縞状鉄鉱層・<b>全球凍結</b>・真核生物・多細胞生物</li>
+        <li>約6億年前:<b>エディアカラ生物群</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　空欄に適語を入れよ。</div>
+    <div class="gogun">【語群】46億　40億　38億　23億　7億　5.4億　片麻岩　マグマオーシャン　ストロマトライト　原生　太古　冥王　枕状　シアノバクテリア　縞状鉄鉱層　酸素　メタンガス　二酸化炭素　ロディニア　エディアカラ生物群　全球凍結</div>
+    <div class="passage">先カンブリア時代は、地球が誕生した約( ① )年前から約( ② )年前までをいう。<br>( ③ )代 → いん石の衝突により、地球の表面がマグマでおおわれる( ④ )があった。<br>( ⑤ )代 → 次第に冷えてくると、大気中の水蒸気が雨となり海ができた。最古の岩石は、カナダ北部で発見された約( ⑥ )年前の( ⑦ )で、海ができた証拠として、グリーンランドで発見された約( ⑧ )年前の( ⑨ )溶岩がある。( ⑩ )が誕生し、光合成により酸素が生じた。<br>( ⑪ )代 → ⑩が集まってできた( ⑫ )が大量に発生し、光合成により( ⑬ )を吸収し( ⑭ )を生じた。海水中の鉄イオンが酸素と結びつき、( ⑮ )をつくった。約( ⑯ )年前、二酸化炭素の減少により温室効果が弱まり( ⑰ )が起きた。氷の下の火山活動は続き、メタン菌が有機物を分解して( ⑱ )が発生し、温室効果を高めて⑰は終わったと考えられている。約10億年前に超大陸( ⑲ )ができ、約( ⑳ )年前に再び⑰が起きた。約6億年前、からをもたない大型の生物である( ㉑ )が出現した。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 46億　② 5.4億　③ 冥王　④ マグマオーシャン　⑤ 太古　⑥ 40億　⑦ 片麻岩　⑧ 38億　⑨ 枕状　⑩ シアノバクテリア<br>⑪ 原生　⑫ ストロマトライト　⑬ 二酸化炭素　⑭ 酸素　⑮ 縞状鉄鉱層　⑯ 23億　⑰ 全球凍結　⑱ メタンガス　⑲ ロディニア　⑳ 7億　㉑ エディアカラ生物群</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　次の文の空欄に適する語句を答えよ。</div>
+    <div class="ab-row"><div class="fig-real"><img src="img/t7_stroma2.jpg" alt="写真A" style="max-height:150px;"><div class="caption">写真A</div></div><div class="fig-real"><img src="img/t7_shimajo.jpg" alt="写真B" style="max-height:150px;"><div class="caption">写真B</div></div></div>
+    <div class="passage">約( ① )億年前には、地球上で最初に光合成をはじめた( ② )が出現した。写真Aは、( ② )の群集によって形成されるドーム状の構造物で、( ③ )とよばれる。光合成によって酸素が大量に放出されるようになると、海水中にとけこんだ酸素が海水中の( ④ )を酸化し、写真Bのような縞状の( ⑤ )が形成された。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 27　② シアノバクテリア　③ ストロマトライト　④ 鉄　⑤ 縞状鉄鉱層</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　空欄を埋めよ。</div>
+    <div class="passage">生命が誕生した約40億年前から約25億年前までの時代を( ① )代という。地球上で最初に誕生した生命は、核膜をもたない( ② )生物であると考えられている。①代に続く( ③ )代には、核膜をもつ( ④ )生物が出現し、約19億年前の縞状鉄鉱層から化石が発見されている。また、カナダで発見された最古の( ⑤ )生物の化石は約12億年前のものである。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 太古(始生)　② 原核　③ 原生　④ 真核　⑤ 多細胞</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　空欄を埋めよ。</div>
+    <div class="passage">原生代の地層から、世界各地で氷河堆積物が見つかっている。このことから、地球全体が氷河におおわれる( ① )が起きた時期があったと考えられている。原生代末期には、平たい形でかたい組織をもたない( ② )が出現しているが、これは約7億年前の①の直後に出現したことから、①に関係している可能性があると指摘されている。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 全球凍結　② エディアカラ生物群</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>最古の岩石として知られる、カナダ北部の約40億年前の岩石はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:枕状溶岩</button>
+        <button class="q4-c" data-v="b">イ:片麻岩</button>
+        <button class="q4-c" data-v="c">ウ:石灰岩</button>
+        <button class="q4-c" data-v="d">エ:花こう岩</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>縞状鉄鉱層は、海水中の鉄が酸素と結びついてできた。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問3</span>約6億年前に現れた、からをもたない大型の生物群はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:バージェス動物群</button>
+        <button class="q4-c" data-v="b">イ:シアノバクテリア</button>
+        <button class="q4-c" data-v="c">ウ:三葉虫</button>
+        <button class="q4-c" data-v="d">エ:エディアカラ生物群</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>地球で最初に酸素をつくり出したのは、陸上の植物である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 最初に光合成で酸素を出したのは、海の中の<b>シアノバクテリア</b>です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs7-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs7-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>古生代</div>
+
+  <div class="stage challenge" data-ch-id="cs7-u3" data-target="#cs7-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs7-u3-readbox">
+      <p>古生代は、約5.4億年前から約<span class="kw-blank" data-a="2.5億">2.5億</span>年前までです。</p>
+      <div class="scroll-x">
+      <table class="tbl small tl-tbl">
+        <thead><tr><th>紀</th><th>できごと</th></tr></thead>
+        <tbody>
+          <tr><td>カンブリア紀</td><td class="l">短い期間に多くの種類の動物が現れました。これを「<span class="kw-blank" data-a="カンブリア紀の大爆発">カンブリア紀の大爆発</span>」といいます。かたいからをもつ動物が現れ、カナダのバージェスで見つかった<span class="kw-blank" data-a="バージェス動物群">バージェス動物群</span>(アノマロカリス、オパビニアなど)や<span class="kw-blank" data-a="三葉虫">三葉虫</span>がいました。</td></tr>
+          <tr><td>オルドビス紀</td><td class="l">藻類がふえて酸素がふえ、上空に<span class="kw-blank" data-a="オゾン層">オゾン層</span>ができました。オゾン層が生物に有害な<span class="kw-blank" data-a="紫外線">紫外線</span>を吸収するので、生物が陸に上がれるようになりました。海にはウミユリや筆石がいました。</td></tr>
+          <tr><td>シルル紀</td><td class="l"><span class="kw-blank" data-a="クックソニア">クックソニア</span>をはじめとする植物が陸上に進出しました。茎と葉の区別があり、維管束をもつ<span class="kw-blank" data-a="シダ植物">シダ植物</span>が現れました。</td></tr>
+          <tr><td>デボン紀</td><td class="l">【3つのボンボンボン】①<span class="kw-blank" data-a="魚類">魚類</span>が栄えました(カッチュウ魚、シーラカンス)。②魚類から<span class="kw-blank" data-a="両生類">両生類</span>が進化しました(イクチオステガ、アカントステガ)。③種子をつくる<span class="kw-blank" data-a="裸子植物">裸子植物</span>が現れました。</td></tr>
+          <tr><td>石炭紀</td><td class="l">ロボク・リンボク・フウインボクなど大型のシダ植物の大森林ができ、これが今の<span class="kw-blank" data-a="石炭">石炭</span>のもとになりました。酸素がふえ、昆虫が大型化しました。は虫類が現れました。</td></tr>
+          <tr><td>ペルム紀</td><td class="l"><span class="kw-blank" data-a="フズリナ">フズリナ</span>(紡錘虫)が栄えました。末期(約2.5億年前)には、超大陸<span class="kw-blank" data-a="パンゲア">パンゲア</span>ができ、大規模な火山活動などで酸素が足りなくなり、海の生物の約90%以上が絶滅する、地球の歴史上最大の<span class="kw-blank" data-a="大量絶滅">大量絶滅</span>が起こりました。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="ab-row"><div class="fig-real"><img src="img/t7_anomalo.jpg" alt="アノマロカリス(想像模型)" style="max-height:130px;"><div class="caption">アノマロカリス(想像模型)</div></div><div class="fig-real"><img src="img/t7_sanyou.png" alt="三葉虫の化石" style="max-height:130px;"><div class="caption">三葉虫の化石</div></div><div class="fig-real"><img src="img/t7_cooksonia.png" alt="クックソニア" style="max-height:130px;"><div class="caption">クックソニア</div></div><div class="fig-real"><img src="img/t7_kacchu.png" alt="カッチュウ魚(甲冑魚)" style="max-height:130px;"><div class="caption">カッチュウ魚(甲冑魚)</div></div><div class="fig-real"><img src="img/t7_coela.png" alt="シーラカンス" style="max-height:130px;"><div class="caption">シーラカンス</div></div><div class="fig-real"><img src="img/t7_ichthyo.png" alt="イクチオステガ" style="max-height:130px;"><div class="caption">イクチオステガ</div></div><div class="fig-real"><img src="img/t7_roboku.png" alt="ロボク" style="max-height:130px;"><div class="caption">ロボク</div></div><div class="fig-real"><img src="img/t7_fusulina.jpg" alt="フズリナの化石" style="max-height:130px;"><div class="caption">フズリナの化石</div></div><div class="fig-real"><img src="img/t7_pangea.png" alt="超大陸パンゲア" style="max-height:130px;"><div class="caption">超大陸パンゲア</div></div></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>古生代の示準化石:<b>三葉虫</b>・<b>フズリナ</b>。オルドビス紀に<b>オゾン層</b> → 生物の上陸。石炭紀のシダ植物の森 → <b>石炭</b>。ペルム紀末に<b>最大の大量絶滅</b>。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">生物の上陸</div>
+        <div class="fig-ph-desc">ここに、オゾン層ができて紫外線がさえぎられ、植物や動物が海から陸に上がっていくようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左上に太陽を描き、太陽から地上へ向かう紫色の矢印(紫外線)を描く。上空にうすい青の層を描き、矢印がその層でさえぎられて止まっているようにする。
+下の地上は、左側が海、右側が陸。
+海から陸へ、左から順に:海の中の藻、波打ちぎわの小さな植物(枝分かれした茎だけの植物)、陸の大きなシダの森、水辺から陸へはい上がる手足のある魚のような動物を描く。
+上空の層、紫外線、小さな植物、シダの森、手足のある動物に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① オゾン層　② 紫外線　③ クックソニア(最初の陸上植物)　④ シダ植物の森林　⑤ 両生類(イクチオステガ)</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>カンブリア紀:<b>カンブリア紀の大爆発</b>・バージェス動物群・三葉虫</li>
+        <li>オルドビス紀:<b>オゾン層</b> → シルル紀:植物の上陸(クックソニア)・シダ植物</li>
+        <li>デボン紀:魚類の繁栄・両生類・裸子植物(ボンボンボン)</li>
+        <li>石炭紀:シダ植物の大森林 → 石炭</li>
+        <li>ペルム紀:フズリナ・パンゲア・<b>最大の大量絶滅</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　次の問いに答えよ。</div>
+    <div class="fig-real"><img src="img/t7_anomalo2.png" alt="図の生物" style="max-height:120px;"></div>
+    <div class="rq">図の生物は、( ① )紀に大量に出現した動物群のなかまで、( ② )という生物である。②をふくむ動物群は、発見された場所から( ③ )動物群とよばれ、かたいからや骨をもっていた。<br><details class="ans"><summary>答えを見る</summary><span class="a">① カンブリア　② アノマロカリス　③ バージェス</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　①〜⑫を答えよ。</div>
+    <div class="passage">光合成生物から放出された( ① )が大気中に広がり、上空に( ② )層が形成された。これにより、地上に届く( ③ )線が減少し、生物の陸上進出が可能になったと考えられている。オルドビス紀には( ④ )植物が上陸し、( ⑤ )紀にはクックソニアが現れた。( ⑥ )紀には、シダ植物のロボク、( ⑦ )、( ⑧ )が大森林を形成し、これらの遺がいが現在の( ⑨ )として利用されている。一方、脊椎動物の上陸は、( ⑩ )紀に魚類から( ⑪ )類が分かれたことに始まる。その後、( ⑫ )紀には、は虫類が出現し、完全に上陸をはたした。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 酸素　② オゾン　③ 紫外　④ コケ　⑤ シルル　⑥ 石炭　⑦ リンボク　⑧ フウインボク(⑦⑧は順不同)　⑨ 石炭　⑩ デボン　⑪ 両生　⑫ 石炭</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　次は古生代の化石である。A・Bの名前を書きなさい。</div>
+    <div class="ab-row"><div class="fig-real"><img src="img/t7_fusulina.jpg" alt="A" style="max-height:140px;"><div class="caption">A</div></div><div class="fig-real"><img src="img/t7_sanyou2.jpg" alt="B" style="max-height:140px;"><div class="caption">B</div></div></div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A フズリナ(紡錘虫)　B 三葉虫</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　①〜③を答えよ。</div>
+    <div class="passage">古生代の( ① )紀末には、( ② )濃度の著しい低下により、フズリナなどの海洋生物の( ③ )%以上の種が絶滅したと考えられている。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① ペルム　② 酸素　③ 90</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>生物が陸上に進出できるようになった原因はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:オゾン層が紫外線を吸収するようになった</button>
+        <button class="q4-c" data-v="b">イ:海がなくなった</button>
+        <button class="q4-c" data-v="c">ウ:全球凍結が起きた</button>
+        <button class="q4-c" data-v="d">エ:大気中の酸素がなくなった</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>石炭紀には、大型のシダ植物の大森林ができ、石炭のもとになった。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問3</span>魚類が栄え、両生類が現れたのは何紀か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:カンブリア紀</button>
+        <button class="q4-c" data-v="b">イ:シルル紀</button>
+        <button class="q4-c" data-v="c">ウ:デボン紀</button>
+        <button class="q4-c" data-v="d">エ:ペルム紀</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>地球の歴史上最大の大量絶滅は、中生代の白亜紀末に起こった。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 最大の大量絶滅は、古生代の<b>ペルム紀末</b>(約2.5億年前)です。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問5</span>古生代の示準化石はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:アンモナイト</button>
+        <button class="q4-c" data-v="b">イ:三葉虫</button>
+        <button class="q4-c" data-v="c">ウ:ビカリア</button>
+        <button class="q4-c" data-v="d">エ:カヘイ石</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs7-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs7-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">4</span>中生代</div>
+
+  <div class="stage challenge" data-ch-id="cs7-u4" data-target="#cs7-u4-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs7-u4-readbox">
+      <p>中生代は、約2.5億年前から約<span class="kw-blank" data-a="6600万">6600万</span>年前までで、全体に暖かい気候が続きました。三畳紀・ジュラ紀・白亜紀に分けられます。</p>
+      <div class="scroll-x">
+      <table class="tbl small tl-tbl">
+        <thead><tr><th>紀</th><th>できごと</th></tr></thead>
+        <tbody>
+          <tr><td>三畳紀<br>(トリアス紀)</td><td class="l">超大陸パンゲアが分かれ始めました。陸上では<span class="kw-blank" data-a="裸子植物">裸子植物</span>(ソテツ・イチョウなど)と<span class="kw-blank" data-a="は虫類">は虫類</span>が栄えました。後期には恐竜・翼竜・ワニのなかまが現れました。酸素が少ない時代で、空気を効率よく取りこむしくみ(気のう)をもつ<span class="kw-blank" data-a="恐竜">恐竜</span>が栄えていきます。は虫類から<span class="kw-blank" data-a="哺乳類">哺乳類</span>が現れました。海では<span class="kw-blank" data-a="アンモナイト">アンモナイト</span>や三角貝(トリゴニア)、モノチスが栄えました。</td></tr>
+          <tr><td>ジュラ紀</td><td class="l">大型の恐竜が栄えました。は虫類と鳥類の中間の特徴(羽毛と、歯やつめ)をもつ<span class="kw-blank" data-a="始祖鳥">始祖鳥</span>が現れ、<span class="kw-blank" data-a="鳥類">鳥類</span>が出現しました。パンゲアは南北2つの大陸(ローラシアとゴンドワナ)に分かれました。</td></tr>
+          <tr><td>白亜紀</td><td class="l">ティラノサウルスやトリケラトプスなどの恐竜が栄えました。<span class="kw-blank" data-a="被子植物">被子植物</span>が現れ、後期には裸子植物にかわって栄えました。海ではイノセラムスやアンモナイトが栄え、その遺がいが今の石油のもとになりました。約6600万年前、直径約10kmの巨大な<span class="kw-blank" data-a="隕石">隕石</span>がメキシコの<span class="kw-blank" data-a="ユカタン">ユカタン</span>半島に落ち、まき上げられたちりが太陽の光をさえぎって寒冷化し、恐竜やアンモナイトが絶滅しました(大量絶滅)。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="ab-row"><div class="fig-real"><img src="img/t7_ammo.png" alt="アンモナイト(復元模型)" style="max-height:130px;"><div class="caption">アンモナイト(復元模型)</div></div><div class="fig-real"><img src="img/t7_sankaku.png" alt="三角貝(トリゴニア)" style="max-height:130px;"><div class="caption">三角貝(トリゴニア)</div></div><div class="fig-real"><img src="img/t7_honyu.png" alt="初期の哺乳類(想像図)" style="max-height:130px;"><div class="caption">初期の哺乳類(想像図)</div></div><div class="fig-real"><img src="img/t7_shisocho.png" alt="始祖鳥の化石" style="max-height:130px;"><div class="caption">始祖鳥の化石</div></div><div class="fig-real"><img src="img/t7_tricera.png" alt="トリケラトプスの骨格" style="max-height:130px;"><div class="caption">トリケラトプスの骨格</div></div><div class="fig-real"><img src="img/t7_tyranno.png" alt="ティラノサウルスの骨格" style="max-height:130px;"><div class="caption">ティラノサウルスの骨格</div></div></div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>中生代の示準化石:<b>アンモナイト</b>・恐竜・三角貝。ジュラ紀に<b>始祖鳥</b>(鳥類の出現)。白亜紀に<b>被子植物</b>。約6600万年前、<b>隕石の衝突</b>で恐竜・アンモナイトが絶滅。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図4-1　イラスト準備中</div>
+        <div class="fig-ph-title">超大陸パンゲアの分裂</div>
+        <div class="fig-ph-desc">ここに、超大陸パンゲアが分かれて、今の大陸の形になっていくようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地球儀のような丸い図を左から右へ3つ並べ、間を矢印でつなぐ。
+左:すべての大陸が1つにまとまった大きな大陸。
+真ん中:大陸が北と南の2つに分かれ、間に海が入りこんでいる。
+右:今の大陸の配置に近い形。南の大陸から分かれた小さな大陸(インド)が北へ動いていく矢印をつける。大西洋ができ始めている。
+それぞれの図の下に時代を書く場所を作り、各大陸に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① パンゲア(古生代末〜三畳紀)　② ローラシア(北の大陸)　③ ゴンドワナ(南の大陸)　④ 大西洋　⑤ インド</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>中生代 = 温暖、<b>は虫類(恐竜)</b>と<b>裸子植物</b>の時代</li>
+        <li>三畳紀:哺乳類の出現・アンモナイト</li>
+        <li>ジュラ紀:<b>始祖鳥</b>(鳥類の出現)</li>
+        <li>白亜紀:<b>被子植物</b>の出現</li>
+        <li>約6600万年前:<b>隕石の衝突</b>(ユカタン半島)→ 恐竜・アンモナイトの絶滅</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　①〜⑤を答えよ。</div>
+    <div class="passage">中生代は比較的( ① )な気候で、大型の( ② )類が繁栄した時代である。中生代のはじめは酸素濃度が低く、酸素の吸収に優れた気のうをもつ( ③ )が出現した。③はさまざまな環境に適応して多様化し、やがてジュラ紀の( ④ )類の出現につながったと考えられている。また、中生代はソテツ類やイチョウ類などの( ⑤ )が繁栄した。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 温暖　② は虫　③ 恐竜　④ 鳥　⑤ 裸子植物</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　A・Bの中生代の化石の名前を答えよ。</div>
+    <div class="ab-row"><div class="fig-real"><img src="img/t7_r_ammo.jpg" alt="A" style="max-height:150px;"><div class="caption">A</div></div><div class="fig-real"><img src="img/t7_r_monotis.jpg" alt="B" style="max-height:150px;"><div class="caption">B</div></div></div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A アンモナイト　B モノチス(三畳紀の二枚貝)</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　①〜③を答えよ。</div>
+    <div class="passage">短期間に多くの生物が絶滅することを大量絶滅といい、古生代カンブリア紀以降、少なくとも5回起きたと考えられている。中生代末の大量絶滅は、( ① )の衝突により大規模な気候変動が起き、地球環境が急激に変化したためであるという説が有力である。最大規模の絶滅は古生代の( ② )に起きた。中生代末には、恐竜のほかにも、中生代の温暖な海で繁栄した軟体動物頭足類が絶滅している。この絶滅した生物の名は( ③ )である。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 隕石　② ペルム紀(末)　③ アンモナイト</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　①〜⑥を答えよ。</div>
+    <div class="passage">白亜紀前期には( ① )植物が出現し、白亜紀後期になると、それまで繁栄していた裸子植物にかわって( ② )植物が繁栄するようになった。短期間に多くの生物が絶滅することを( ③ )といい、古生代のカンブリア紀以降、少なくとも5回起きたと考えられている。最大規模の絶滅は、古生代の( ④ )紀末に起きている。恐竜やアンモナイトは、約6600万年前の( ⑤ )紀末には完全に絶滅した。この原因として、地表に( ⑥ )が衝突し、大規模な気候変動が起きたためであるという説も出されている。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 被子　② 被子　③ 大量絶滅　④ ペルム　⑤ 白亜　⑥ 隕石</span></details>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>始祖鳥が現れたのは何紀か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:三畳紀</button>
+        <button class="q4-c" data-v="b">イ:ジュラ紀</button>
+        <button class="q4-c" data-v="c">ウ:白亜紀</button>
+        <button class="q4-c" data-v="d">エ:石炭紀</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>中生代末の大量絶滅の原因として、巨大な隕石の衝突が有力である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>被子植物は、古生代に現れた。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 被子植物は、中生代の<b>白亜紀</b>に現れました。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問4</span>中生代の示準化石はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:三葉虫</button>
+        <button class="q4-c" data-v="b">イ:フズリナ</button>
+        <button class="q4-c" data-v="c">ウ:ビカリア</button>
+        <button class="q4-c" data-v="d">エ:アンモナイト</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs7-u4" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs7-u4')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">5</span>新生代と人類の進化</div>
+
+  <div class="stage challenge" data-ch-id="cs7-u5" data-target="#cs7-u5-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="cs7-u5-readbox">
+      <p>新生代は、約6600万年前から現在までです。恐竜がいなくなったあと、<span class="kw-blank" data-a="哺乳類">哺乳類</span>が栄え、植物では<span class="kw-blank" data-a="被子植物">被子植物</span>が栄えました。古第三紀・新第三紀・第四紀に分けられます。</p>
+      <div class="scroll-x">
+      <table class="tbl small tl-tbl">
+        <thead><tr><th>紀</th><th>できごと</th></tr></thead>
+        <tbody>
+          <tr><td>古第三紀</td><td class="l">哺乳類がさまざまな種類に分かれて栄えました。暖かい海では<span class="kw-blank" data-a="カヘイ石">カヘイ石</span>(ヌンムリテス)が広く分布しました。メタセコイアなどの被子植物・裸子植物の森が広がりました。</td></tr>
+          <tr><td>新第三紀</td><td class="l">巻貝の<span class="kw-blank" data-a="ビカリア">ビカリア</span>や、水辺にすむ哺乳類の<span class="kw-blank" data-a="デスモスチルス">デスモスチルス</span>が栄えました。気候はだんだん寒くなり、両極に氷床ができ始めました。アルプスやヒマラヤの造山運動が続きました。約700万年前、アフリカのチャドで最古の人類<span class="kw-blank" data-a="サヘラントロプス">サヘラントロプス</span>(猿人)が現れました。</td></tr>
+          <tr><td>第四紀</td><td class="l">寒い<span class="kw-blank" data-a="氷期">氷期</span>と暖かい間氷期をくり返す氷河時代になり、海面が上がったり下がったりしました。原人・旧人が現れ、約20万年前に私たちの直接の祖先である新人<span class="kw-blank" data-a="ホモ・サピエンス">ホモ・サピエンス</span>が現れました。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="ab-row"><div class="fig-real"><img src="img/t7_kahei.png" alt="カヘイ石(ヌンムリテス)" style="max-height:130px;"><div class="caption">カヘイ石(ヌンムリテス)</div></div><div class="fig-real"><img src="img/t7_vicarya.png" alt="ビカリア" style="max-height:130px;"><div class="caption">ビカリア</div></div><div class="fig-real"><img src="img/t7_desmo.png" alt="デスモスチルス(復元)" style="max-height:130px;"><div class="caption">デスモスチルス(復元)</div></div><div class="fig-real"><img src="img/t7_metasequoia.png" alt="メタセコイア" style="max-height:130px;"><div class="caption">メタセコイア</div></div></div>
+      <h4>▶ 人類の進化</h4>
+      <p>人類のいちばんの特徴は、2本の足で立って歩く<span class="kw-blank" data-a="直立二足歩行">直立二足歩行</span>です。手が自由になり、道具を使うようになって、脳の大きさ(容量)が大きくなっていきました。人類はアフリカで生まれ、世界に広がりました。</p>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>順番</th><th>なかま</th><th>例・特徴</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><span class="kw-blank" data-a="猿人">猿人</span></td><td class="l">サヘラントロプス(約700万年前)、アウストラロピテクス</td></tr>
+          <tr><td>2</td><td><span class="kw-blank" data-a="原人">原人</span></td><td class="l">ホモ・ハビリス、ホモ・エレクトス。石器や火を使い始めた。</td></tr>
+          <tr><td>3</td><td><span class="kw-blank" data-a="旧人">旧人</span></td><td class="l">ネアンデルタール人。石器づくりがうまく、死者をほうむる習慣があった。</td></tr>
+          <tr><td>4</td><td><span class="kw-blank" data-a="新人">新人</span></td><td class="l">ホモ・サピエンス(約20万年前、アフリカ)。現在の人類。</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>新生代の示準化石:<b>カヘイ石</b>(古第三紀)・<b>ビカリア</b>・<b>デスモスチルス</b>(新第三紀)。人類:<b>猿人 → 原人 → 旧人 → 新人</b>。最古の人類は約<b>700万年前</b>のアフリカ。第四紀は<b>氷期と間氷期</b>のくり返し。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図5-1　イラスト準備中</div>
+        <div class="fig-ph-title">人類の進化</div>
+        <div class="fig-ph-desc">ここに、猿人から新人までの人類の移り変わりを、左から右へ並べたイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左から右へ時間が流れる矢印を下に描き、その上に4人の人物を並べる。
+左から順に:やや前かがみで小柄、体毛が多い人物 → 背すじがのび、石の道具とたき火のそばにいる人物 → がっしりした体で、毛皮を着て石器を持つ人物 → 今の人と同じ姿の人物。
+人物の頭の大きさが右に行くほど大きくなるようにする。
+下の矢印に約700万年前と現在の目盛りを入れる。
+4人の人物の下に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 猿人(サヘラントロプス・アウストラロピテクス)　② 原人(ホモ・エレクトス)　③ 旧人(ネアンデルタール人)　④ 新人(ホモ・サピエンス)</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>新生代 = <b>哺乳類</b>と<b>被子植物</b>の時代</li>
+        <li>古第三紀:カヘイ石　/　新第三紀:ビカリア・デスモスチルス・最古の人類(700万年前)</li>
+        <li>第四紀:氷期と間氷期のくり返し・ホモ・サピエンス(約20万年前)</li>
+        <li>人類:猿人 → 原人 → 旧人 → 新人、特徴は<b>直立二足歩行</b></li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　空欄に適語を入れよ。</div>
+    <div class="gogun">【語群】新第三　第四　古第三　6600万　20万　700万　サヘラントロプス　被子　哺乳　カヘイ石　ビカリア　デスモスチルス　ホモ・サピエンス</div>
+    <div class="passage">新生代は、約( ① )年前から現代までである。古第三紀・( ② )紀・( ③ )紀の3つに区分される。<br>( ④ )紀 → 恐竜の絶滅後に( ⑤ )類が栄え、( ⑥ )植物が栄えた。海では( ⑦ )が広く分布した。<br>( ⑧ )紀 → 巻貝の( ⑨ )や哺乳類の( ⑩ )が栄えた。約( ⑪ )年前、アフリカのチャドで最古の人類( ⑫ )(猿人)が出現した。<br>( ⑬ )紀 → 氷期と間氷期がくり返す氷河時代になった。約( ⑭ )年前、新人( ⑮ )が現れた。</div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">① 6600万　② 新第三　③ 第四　④ 古第三　⑤ 哺乳　⑥ 被子　⑦ カヘイ石　⑧ 新第三　⑨ ビカリア　⑩ デスモスチルス　⑪ 700万　⑫ サヘラントロプス　⑬ 第四　⑭ 20万　⑮ ホモ・サピエンス</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習2　以下の問いに答えよ。</div>
+    <div class="rq">(1) 新生代に繁栄した植物は何植物か。<br><details class="ans"><summary>答えを見る</summary><span class="a">被子植物</span></details></div>
+    <div class="rq">(2) 新生代に繁栄した脊椎動物は何類か。<br><details class="ans"><summary>答えを見る</summary><span class="a">哺乳類</span></details></div>
+    <div class="rq">(3) (2)が出現したのは何代か。<br><details class="ans"><summary>答えを見る</summary><span class="a">中生代(三畳紀)</span></details></div>
+    <div class="rq">(4) 新生代新第三紀の示準化石として知られている大型の(2)で、水辺に生息していたと考えられているものは何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">デスモスチルス</span></details></div>
+    <div class="rq">(5) 新生代新第三紀の示準化石として知られている巻貝は何か。<br><details class="ans"><summary>答えを見る</summary><span class="a">ビカリア</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習3　次の新生代の化石A・Bの名前を答えよ。</div>
+    <div class="ab-row"><div class="fig-real"><img src="img/t7_r_kahei.jpg" alt="A" style="max-height:140px;"><div class="caption">A</div></div><div class="fig-real"><img src="img/t7_r_vicarya.png" alt="B" style="max-height:140px;"><div class="caption">B</div></div></div>
+    <details class="ans"><summary>答えを見る</summary><span class="a">A カヘイ石(ヌンムリテス)　B ビカリア</span></details>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習4　以下の問いに答えよ。</div>
+    <div class="rq">(1) サヘラントロプスという最古の人類の化石は、約何年前のものか。<br><details class="ans"><summary>答えを見る</summary><span class="a">約700万年前</span></details></div>
+    <div class="rq">(2) 「旧人・原人・新人・猿人」を古いものから順に書け。<br><details class="ans"><summary>答えを見る</summary><span class="a">猿人 → 原人 → 旧人 → 新人</span></details></div>
+    <div class="rq">(3) 人類の特徴的な歩き方を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">直立二足歩行</span></details></div>
+    <div class="rq">(4) (3)により、脳の容量がどうなったことが、進化へつながったと考えられているか。<br><details class="ans"><summary>答えを見る</summary><span class="a">大きくなった(増大した)</span></details></div>
+    <div class="rq">(5) 現在の人類(ホモ・サピエンス)が出現した時期は約何年前か。また、出現した場所はどこか。<br><details class="ans"><summary>答えを見る</summary><span class="a">約20万年前、アフリカ</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>新第三紀の示準化石はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:三葉虫</button>
+        <button class="q4-c" data-v="b">イ:アンモナイト</button>
+        <button class="q4-c" data-v="c">ウ:ビカリア</button>
+        <button class="q4-c" data-v="d">エ:フズリナ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>人類は、世界の各地でそれぞれ別々に誕生した。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 人類は<b>アフリカ</b>で誕生し、世界に広がりました。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問3</span>人類の進化の順番として正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:猿人→原人→旧人→新人</button>
+        <button class="q4-c" data-v="b">イ:原人→猿人→旧人→新人</button>
+        <button class="q4-c" data-v="c">ウ:猿人→旧人→原人→新人</button>
+        <button class="q4-c" data-v="d">エ:新人→旧人→原人→猿人</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問4</span>第四紀は、氷期と間氷期がくり返す氷河時代である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-cs7-u5" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('cs7-u5')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題(高卒認定試験)</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">選択肢をタップすると、すぐに正解と解説が出ます。</p>
+
+  <p style="font-size:14.5px;"><b>1.</b> 次の文と図を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">多くの種類の生物が短い期間に地球上から姿を消すことを大量絶滅という。図1は過去に起こったア〜オの5回の大量絶滅の時期と、生物の種類の数の変化を示している。図の縦軸の科は生物分類の単位の一つである(生物は界・門・綱・目・科・属・種の順に細分される)。</div>
+  <div class="fig-real"><img src="img/t7_j1.png" alt="図1 大量絶滅の時期と生物の種類の数の変化" style="max-height:320px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">1-(1)</span>図1のア〜ウの期間に起こったできごととして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① シダ植物の森林形成</button>
+        <button class="q4-c" data-v="b">② 鳥類の出現</button>
+        <button class="q4-c" data-v="c">③ 恐竜の巨大化</button>
+        <button class="q4-c" data-v="d">④ 被子植物の繁栄</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。ア〜ウは古生代です。②③④は中生代のできごとです。</div>
+    </div>
+  <div class="fig-real"><img src="img/t7_j1_fossil.png" alt="化石①〜④" style="max-height:260px;"></div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(2)</span>図1のウ〜オの期間に繁栄した生物の化石として最も適当なものを、上の写真①〜④から選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>(アンモナイト)。ウ〜オは中生代です。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">1-(3)</span>図1のオの時期の絶滅について述べた文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 生物の種類が急増したことにより食物連鎖が崩れ、生物の種類の多くが失われた。</button>
+        <button class="q4-c" data-v="b">② 全地球凍結(スノーボールアース)が起こり、生物の種類の多くが失われた。</button>
+        <button class="q4-c" data-v="c">③ 火山活動の活発化により温暖化が進み、生物の種類の多くが失われた。</button>
+        <button class="q4-c" data-v="d">④ 隕石の衝突による環境の激変で、生物の種類の多くが失われた。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。オは中生代末(約6600万年前)です。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">1-(4)</span>図1のオの時期より後に初めて繁栄した脊椎動物の特徴として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 水中に生息し、体の表面にうろこを持っている。</button>
+        <button class="q4-c" data-v="b">② 胎生で、母乳により子を育てる。</button>
+        <button class="q4-c" data-v="c">③ 硬い外骨格を持ち、体は節で分かれている。</button>
+        <button class="q4-c" data-v="d">④ 水辺に生息し、幼生期にえらを持っている。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。新生代に栄えた哺乳類の特徴です。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>2.</b> Lさんは夏休みに博物館で開催されていた「地球環境と生命の進化展」を訪れた。人類の歴史のコーナーには、最古の人類の資料や、タンザニアで発見された猿人(360万年前)の足跡の写真(図1)が展示されていた。</p>
+  <div class="ab-row"><div class="fig-real"><img src="img/t7_j2_ashiato.png" alt="図1 猿人の足跡" style="max-height:150px;"><div class="caption">図1</div></div><div class="fig-real"><img src="img/t7_j2_tbl.png" alt="地域と年代の表" style="max-height:150px;"><div class="caption">(1)の選択肢</div></div></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">2-(1)</span>最古の人類(サヘラントロプス)が誕生した地域と年代の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① アフリカ・700万年前</button>
+        <button class="q4-c" data-v="b">② アフリカ・400万年前</button>
+        <button class="q4-c" data-v="c">③ ヨーロッパ・700万年前</button>
+        <button class="q4-c" data-v="d">④ ヨーロッパ・400万年前</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">2-(2)</span>タンザニアで発見された猿人(360万年前)が生きていた地質時代の区分として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 白亜紀</button>
+        <button class="q4-c" data-v="b">② 古第三紀</button>
+        <button class="q4-c" data-v="c">③ 新第三紀</button>
+        <button class="q4-c" data-v="d">④ 第四紀</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。第四紀は約258万年前からです。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">2-(3)</span>人類の歴史について述べた文として<b>誤っているもの</b>を選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 直立二足歩行を始めたことが人類の大きな特徴である。</button>
+        <button class="q4-c" data-v="b">② 人類は、私たちホモ・サピエンスだけが現在まで生き残っている。</button>
+        <button class="q4-c" data-v="c">③ 人類は直立二足歩行し、その後、脳容量が増加した。</button>
+        <button class="q4-c" data-v="d">④ 人類は世界各地で誕生し、誕生した地域ごとに進化した。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。人類はアフリカで誕生しました。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">2-(4)</span>旧人(ネアンデルタール人)が生きていた地質時代の説明として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 温暖な気候のもと、恐竜や裸子植物が繁栄していた。</button>
+        <button class="q4-c" data-v="b">② リンボク、ロボク、フウインボクなどのシダ植物の森林が繁栄していた。</button>
+        <button class="q4-c" data-v="c">③ 温暖な気候のもと、海ではヌンムリテス(カヘイ石)が繁栄していた。</button>
+        <button class="q4-c" data-v="d">④ 氷期と間氷期を繰り返す気候変動が起きていた。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。旧人は第四紀の人類です。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>3.</b> 地球の歴史は、先カンブリア時代・古生代・中生代・新生代に大別される。これらは地質時代と呼ばれ、化石から推定される生物の絶滅や出現の時期で決められている。最古の化石は約35億年前のものが知られており、約5.4億年前に始まる古生代には生物が爆発的に多様化した。そして、<u>それぞれの地質時代ごとに特徴的な生物の繁栄</u>があった。</p>
+  <div class="fig-real"><img src="img/t7_j3_hi.png" alt="地質時代の長さの比①〜④" style="max-height:230px;"></div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3-(1)</span>先カンブリア時代・古生代・中生代・新生代の長さの比を正しく表しているのはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。先カンブリア時代は46億〜5.4億年前で、地球の歴史の約9割をしめます。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">3-(2)</span>先カンブリア時代にはどのような生物が現れたか。最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 硬い殻や歯をもつ生物が現れた</button>
+        <button class="q4-c" data-v="b">② 多細胞生物が現れた</button>
+        <button class="q4-c" data-v="c">③ 陸上に生息する生物が現れた</button>
+        <button class="q4-c" data-v="d">④ 脊椎動物が現れた</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">3-(3)</span>地球史上最大規模の大量絶滅は古生代末期に起こった。古生代末期の地質時代はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 古第三紀</button>
+        <button class="q4-c" data-v="b">② 三畳紀</button>
+        <button class="q4-c" data-v="c">③ ペルム紀</button>
+        <button class="q4-c" data-v="d">④ ジュラ紀</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">3-(4)</span>下線部について、新生代の特徴として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 哺乳類と人類の繁栄</button>
+        <button class="q4-c" data-v="b">② 大型爬虫類とアンモナイトの繁栄</button>
+        <button class="q4-c" data-v="c">③ 魚類・両生類の繁栄</button>
+        <button class="q4-c" data-v="d">④ 海に生息する無脊椎動物の繁栄</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>4.</b> 次の文を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">Kさんは、夏休みを利用して、博物館の野外研修に参加した。研修場所の海岸では、図1のような厚い地層が観察できる。図2は図1の□の部分を拡大したものである。Kさんは現地で、学芸員にいくつかの質問をした。<br>Kさん:この地層は、いつごろできたのですか?<br>学芸員:およそ<u>(a)1500万年前</u>、陸から運ばれた粒子が海の底に堆積してできたようです。<br>Kさん:この地層が「1500万年前に堆積した」ことは、何をもとに推定されているのですか?<br>学芸員:化石を用いることもありますが、他の方法としては火山灰のように[ A ]期間に[ B ]範囲に堆積した地層を手掛かりにして、堆積した時代がわかっている他の地域の地層と比較して推定します。<br>Kさん:ところで、手前にとび出ている地層と奥にへこんでいる地層があるのはなぜですか?<br>学芸員:この凹凸は<u>(b)波によってけずられて</u>できたと考えられますが、岩石にはけずられやすいものと、けずられにくいものがあるからです。<br>Kさん:地層の一部を見ると、<u>(c)級化層理(級化)</u>が確認できますね(図2のア)。<br>学芸員:そうです。よく気がつきましたね。</div>
+  <div class="fig-real"><img src="img/t7_j4_chisou.png" alt="図1 研修場所の地層　図2 地層の拡大" style="max-height:200px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">4-(1)</span>文中の A と B に入る語句の組合せとして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① A 長い　B 広い</button>
+        <button class="q4-c" data-v="b">② A 長い　B 狭い</button>
+        <button class="q4-c" data-v="c">③ A 短い　B 広い</button>
+        <button class="q4-c" data-v="d">④ A 短い　B 狭い</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。火山灰は、短い期間に広い範囲に積もるので、離れた地層を比べる「かぎ層」になります。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">4-(2)</span>下線部(a)1500万年前に生息していたと考えられる生物として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① アンモナイト</button>
+        <button class="q4-c" data-v="b">② ビカリア</button>
+        <button class="q4-c" data-v="c">③ サンヨウチュウ</button>
+        <button class="q4-c" data-v="d">④ フズリナ(紡錘虫)</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。1500万年前は新第三紀です。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">4-(3)</span>下線部(b)について、岩石や地層の表面がけずられる作用を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 侵食作用</button>
+        <button class="q4-c" data-v="b">② 堆積作用</button>
+        <button class="q4-c" data-v="c">③ 運搬作用</button>
+        <button class="q4-c" data-v="d">④ 変成作用</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">4-(4)</span>下線部(c)級化層理(級化)について説明した文として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① ところどころに、大きくて平たい粒子が含まれている。</button>
+        <button class="q4-c" data-v="b">② 下位から上位に向けて粗い粒子が徐々に細かい粒子にかわっている。</button>
+        <button class="q4-c" data-v="c">③ さまざまな大きさの粒子が均一に堆積している。</button>
+        <button class="q4-c" data-v="d">④ 同じ大きさの粒子が均一に堆積している。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+  <p style="font-size:14.5px;margin-top:18px;"><b>5.</b> 次の文を読み、各問いに答えよ。</p>
+  <div class="passage" style="background:#fff;border:1px solid #EDE7F6;border-radius:8px;padding:10px 12px;font-size:14.5px;line-height:1.9;">Mさんは夏休みに父の実家であるS市の祖父母の家に滞在した。祖父母の家は周囲を山に囲まれた静かな町だ。この町では父が小学生の頃、大昔のヒトの骨が発見されて、休日には大勢の観光客でにぎわったそうだ。Mさんが父の卒業した中学校の脇(図1)を通った時、歩道の敷石に見たことのない模様が目に止まり、大きさを比較するために10円玉を置いて写真に撮って帰った(図2)。祖父にこれについて聞いてみた。<br>Mさん:「中学校脇の歩道の敷石に見たこともない模様が入っていたよ。」<br>祖父:「これは向こうの石切り場(採石場)から切り出した石だ。山に行けばいくらでもある。」<br>Mさん:「どうしてこんな模様なの?」<br>祖父:「詳しいことは市立化石館に行くといい。」<br>翌日、市立化石館に行った。石の模様に見えた白い米粒の形のものは、フズリナ(紡錘虫)という炭酸カルシウム(CaCO₃)の殻を持つ、過去に生きていた生物であることがすぐに分かった。</div>
+  <div class="fig-real"><img src="img/t7_j5_photo.png" alt="図1 中学校脇の歩道　図2 敷石の模様" style="max-height:170px;"></div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">5-(1)</span>フズリナ(紡錘虫)が絶滅した時期に地球上で起きたこととして最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 被子植物の大草原が形成され酸素が増加した。</button>
+        <button class="q4-c" data-v="b">② 大陸が消滅して海洋だけになった。</button>
+        <button class="q4-c" data-v="c">③ 様々な環境の激変によって地球史上最大規模で生物が絶滅した。</button>
+        <button class="q4-c" data-v="d">④ 地球全体が氷に覆われ寒冷化した。</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。フズリナはペルム紀末の大量絶滅でいなくなりました。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">5-(2)</span>石切り場(採石場)から切り出されている岩石の名称として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 花こう岩</button>
+        <button class="q4-c" data-v="b">② 凝灰岩</button>
+        <button class="q4-c" data-v="c">③ 泥岩</button>
+        <button class="q4-c" data-v="d">④ 石灰岩</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。炭酸カルシウムの殻をもつ生物が積もってできた岩石です。</div>
+    </div>
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">5-(3)</span>フズリナとほぼ同時期に繁栄した生物として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① トリゴニア</button>
+        <button class="q4-c" data-v="b">② カヘイ石(ヌンムリテス)</button>
+        <button class="q4-c" data-v="c">③ ロボク</button>
+        <button class="q4-c" data-v="d">④ デスモスチルス</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。どちらも古生代(石炭紀〜ペルム紀)です。</div>
+    </div>
+  <div class="fig-real"><img src="img/t7_j5_jinrui.png" alt="人類の順番の選択肢" style="max-height:140px;"></div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">5-(4)</span>表の人類が地球上に登場した順番として最も適当なものを選べ。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">①</button>
+        <button class="q4-c" data-v="b">②</button>
+        <button class="q4-c" data-v="c">③</button>
+        <button class="q4-c" data-v="d">④</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。アウストラロピテクス(猿人)→ホモ・エレクトス(原人)→ホモ・ネアンデルターレンシス(旧人)→ホモ・サピエンス(新人)</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第7講、おつかれさま!</h3>
+  <p>地質時代の区分と化石、先カンブリア時代から新生代までの生物と地球環境の移り変わりを学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="jishin1.html">◀ 第6講 地球の活動と地震へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="jishin1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第6講 地球の活動と地震</span>
+  </a>
+  <a href="index.html" class="next">
+    <span class="label">単元表 ▶</span>
+    <span class="title">全単元一覧へ</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

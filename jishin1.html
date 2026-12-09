@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第6講 地球の活動と地震 | GAMBA地学基礎</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.info-note{background:#F0F9FF;border-left:4px solid #0284C7;border-radius:0 8px 8px 0;padding:12px 15px;margin:12px 0;font-size:14px;line-height:1.8;color:#0C4A6E;}
+.info-note .label{font-weight:bold;color:#0284C7;display:block;margin-bottom:4px;}
+/* 【重要】ボックス(公務員試験用の抜粋対象) */
+.juyo{background:#FFF1F0;border:2px solid #F44336;border-radius:10px;padding:10px 14px 10px 14px;margin:14px 0;font-size:15px;line-height:1.8;position:relative;}
+.juyo .juyo-tag{display:inline-block;background:#F44336;color:#fff;font-weight:bold;font-size:13px;padding:1px 10px;border-radius:12px;margin-right:8px;}
+/* 用語リスト */
+.term-list{margin:8px 0 12px;padding:0;list-style:none;}
+.term-list li{padding:8px 12px;margin:6px 0;background:#FFFBF5;border-left:4px solid #FFB74D;border-radius:0 8px 8px 0;}
+.term-list .t{font-weight:bold;color:#E67838;margin-right:6px;}
+.step-list{counter-reset:none;margin:8px 0 12px;padding-left:0;list-style:none;}
+.step-list li{padding:8px 12px 8px 12px;margin:6px 0;background:#F3FAFF;border-radius:8px;border:1px solid #B3E5FC;}
+.step-list .sn{display:inline-block;background:#29B6F6;color:#fff;font-weight:bold;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;margin-right:8px;font-size:13px;}
+/* 図の差し込み枠(イラスト準備中) */
+.fig-ph{border:2.5px dashed #FFB74D;background:#FFFDF7;border-radius:12px;padding:14px 16px;margin:16px 0;text-align:center;}
+.fig-ph .fig-ph-badge{display:inline-block;background:#FFE0B2;color:#E67838;font-weight:bold;font-size:12px;padding:2px 12px;border-radius:12px;}
+.fig-ph .fig-ph-title{font-weight:bold;font-size:16px;color:#2C3E50;margin:8px 0 4px;}
+.fig-ph .fig-ph-desc{font-size:13px;color:#795548;}
+.fig-prompt{display:none;text-align:left;margin-top:10px;background:#fff;border:1px solid #FFE0B2;border-radius:8px;padding:6px 10px;}
+body.edit .fig-prompt{display:block;}
+.fig-prompt summary{cursor:pointer;font-weight:bold;color:#E67838;font-size:13px;}
+.fig-prompt pre{white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;margin:8px 0 4px;color:#3E2723;}
+.edit-banner{display:none;background:#FFF3E0;border:2px solid #FF8C42;border-radius:10px;padding:10px 14px;margin:0 0 16px;font-size:13px;color:#5D4037;}
+body.edit .edit-banner{display:block;}
+/* 練習問題 */
+.renshu{background:#FAFAFF;border:2px solid #C5CAE9;border-radius:12px;padding:14px 18px;margin:18px 0;}
+.renshu-title{font-weight:bold;color:#3F51B5;font-size:16px;margin-bottom:8px;}
+.renshu .rq{margin:10px 0;padding-bottom:8px;border-bottom:1px dotted #C5CAE9;font-size:15px;}
+.renshu .rq:last-child{border-bottom:none;}
+.renshu .passage{background:#fff;border:1px solid #E8EAF6;border-radius:8px;padding:10px 12px;margin:8px 0;line-height:1.9;font-size:14.5px;}
+.renshu .gogun{background:#FFFDE7;border:1px solid #FFF59D;border-radius:8px;padding:6px 12px;margin:8px 0;font-size:14px;}
+details.ans{display:inline-block;margin:4px 0 0;vertical-align:top;}
+details.ans summary{cursor:pointer;display:inline-block;background:#fff;border:2px solid #7986CB;color:#3F51B5;font-size:12.5px;font-weight:bold;padding:2px 12px;border-radius:14px;list-style:none;}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans[open] summary{background:#7986CB;color:#fff;}
+details.ans .a{display:block;margin-top:6px;padding:6px 10px;background:#FFF;border-left:4px solid #F44336;color:#C62828;font-weight:bold;font-size:14.5px;line-height:1.8;}
+details.ans .a .k{color:#37474F;font-weight:normal;display:block;margin-top:4px;font-size:13.5px;}
+/* 実戦問題 */
+.jissen-head{background:linear-gradient(90deg,#7E57C2 0%,#9575CD 100%);color:#fff;font-weight:bold;font-size:18px;padding:10px 16px;border-radius:10px;margin:0 0 12px;}
+.src{display:inline-block;background:#EDE7F6;color:#5E35B1;font-size:12px;font-weight:bold;padding:1px 8px;border-radius:10px;margin-left:6px;vertical-align:middle;}
+.q4-exp .k{display:block;margin-top:4px;}
+.tbl.small th,.tbl.small td{font-size:13px;padding:5px 6px;}
+.tbl td.l{text-align:left;}
+.combo-tbl{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px;}
+.combo-tbl th,.combo-tbl td{border:1px solid #E0E0E0;padding:5px 8px;}
+.combo-tbl th{background:#EDE7F6;}
+.planet-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:12px 0;}
+.planet-card{background:#fff;border:2px solid #FFE0B2;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.8;}
+.planet-card h5{margin:0 0 6px;font-size:17px;color:#E67838;}
+.planet-card h5 small{font-size:12px;color:#795548;font-weight:normal;margin-left:6px;}
+.planet-card ul{margin:0;padding-left:18px;}
+.scroll-x{overflow-x:auto;}
+.fig-real{text-align:center;margin:10px 0;}
+.fig-real img{max-width:100%;max-height:320px;border:1px solid #eee;border-radius:6px;background:#fff;}
+.fig-real .caption{font-size:12.5px;color:#666;}
+.fig-ill{text-align:center;margin:16px 0;}
+.fig-ill img{max-width:100%;border-radius:10px;border:1px solid #FFE0B2;background:#fff;}
+.fig-ill .caption{font-size:13px;color:#666;margin-top:4px;}
+.fig-ill .fig-toggle{background:#fff;border:2px solid #FF8C42;color:#E67838;padding:4px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px;margin-top:6px;}
+.fig-ill .fig-toggle:hover{background:#FF8C42;color:#fff;}
+</style>
+<style>.ab-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:flex-end;}.ab-row .fig-real{flex:0 1 46%;max-width:46%;margin:4px 0;}.ab-row .fig-real img{max-width:100%;}.formula{text-align:center;font-size:17px;margin:8px 0;}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 4px;}.frac span:first-child{border-bottom:1.5px solid #333;padding:0 4px;}</style>
+</head>
+<body data-page="jishin1">
+
+<nav class="topnav">
+  <span class="brand">🌏 GAMBA 地学基礎 地球</span>
+  <span class="sep">|</span>
+  <a href="index.html">📊 単元表</a>
+</nav>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="crumb">地学基礎 / 地球の構造と活動 / 第6講</div>
+  <h1>地球の活動と地震 <span class="stars">★★★</span></h1>
+  <p class="sub">地球の表面は十数枚のプレートでおおわれ、少しずつ動いています。プレートの動きが、山脈や火山、そして地震を生み出します。地震の種類や、震源の求め方も学びましょう。赤い<b>【重要】</b>マークは公務員試験でもよく出るところです。</p>
+</header>
+
+<main>
+<div class="unit">
+  <div class="unit-title"><span class="num">1</span>プレートテクトニクス</div>
+
+  <div class="stage challenge" data-ch-id="js6-u1" data-target="#js6-u1-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="js6-u1-readbox">
+      <h4>▶ プレート</h4>
+      <p>地球の表面をおおう、硬い岩盤を<span class="kw-blank" data-a="プレート">プレート</span>といいます。地球の表面は、十数枚のプレートでおおわれています。プレートは、第5講で学んだ<span class="kw-blank" data-a="リソスフェア">リソスフェア</span>(地殻と上部マントルの上の部分)のことで、その下の軟らかい<span class="kw-blank" data-a="アセノスフェア">アセノスフェア</span>の上をゆっくり動いています。</p>
+      <p>地震や火山、海嶺、山脈などは、プレートの境目(境界)に集中しています。これらをプレートの動きで説明する考え方を<span class="kw-blank" data-a="プレートテクトニクス">プレートテクトニクス</span>といいます。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-1　イラスト準備中</div>
+        <div class="fig-ph-title">世界のおもなプレート</div>
+        <div class="fig-ph-desc">ここに、世界地図の上に、おもなプレートの境界と名前を示したイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+太平洋が中央に来る世界地図を描き、おもなプレートの境界を太い線で示す。プレートごとに、うすい色で色分けする。
+それぞれのプレートの上に四角を置く。日本列島の位置がわかるようにする。
+
+【四角に入れる語句(①から順に)】
+① ユーラシアプレート　② 北アメリカプレート　③ 太平洋プレート　④ フィリピン海プレート　⑤ インド・オーストラリアプレート　⑥ 南アメリカプレート　⑦ ナスカプレート　⑧ アフリカプレート　⑨ 南極プレート</pre></details>
+      </div>
+
+      <h4>▶ 日本列島のまわりのプレート</h4>
+      <p>日本列島のまわりには、<span class="kw-blank" data-a="ユーラシア">ユーラシア</span>プレート・<span class="kw-blank" data-a="北アメリカ">北アメリカ</span>プレート・<span class="kw-blank" data-a="太平洋">太平洋</span>プレート・<span class="kw-blank" data-a="フィリピン海">フィリピン海</span>プレートの4枚のプレートがあります。太平洋プレートは<span class="kw-blank" data-a="日本海溝">日本海溝</span>で、フィリピン海プレートは<span class="kw-blank" data-a="南海トラフ">南海トラフ</span>で、日本列島の下に沈み込んでいます。</p>
+      <div class="info-note"><span class="label">💡 トラフって?</span>海溝のうち、深さが6000mより浅いものを「トラフ」といいます。</div>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>日本列島のまわりのプレート:<b>ユーラシア・北アメリカ・太平洋・フィリピン海</b>の4枚</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-2　イラスト準備中</div>
+        <div class="fig-ph-title">日本列島のまわりのプレート</div>
+        <div class="fig-ph-desc">ここに、日本列島のまわりの4枚のプレートと、海溝・トラフを示したイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+日本列島を中心にした地図を描く。4枚のプレートを色分けし、境界を太い線で示す。
+太平洋側の海溝とトラフの線に、沈み込む向きを表すギザギザ(三角形の印)をつける。
+プレートが動く向きを矢印で示す(太平洋プレートは西北西へ、フィリピン海プレートは北西へ)。
+4枚のプレートと、海溝・トラフに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① ユーラシアプレート　② 北アメリカプレート　③ 太平洋プレート　④ フィリピン海プレート　⑤ 日本海溝　⑥ 南海トラフ</pre></details>
+      </div>
+
+      <h4>▶ プレートを動かすもの ― マントルの対流</h4>
+      <p>地球の中心部は約6000℃の高温です。その熱は、①46億年前に地球ができたとき、微惑星がぶつかり合ったエネルギーがたくわえられたもの、②岩石の中の放射性元素がこわれるときに出る熱、と考えられています。</p>
+      <ul class="term-list">
+        <li><span class="t">ホットプルーム</span>核の熱を受けて高温になり、密度が<span class="kw-blank" data-a="小さく">小さく</span>なって上昇するマントルの流れ。</li>
+        <li><span class="t">コールドプルーム</span>熱を失って低温になり、密度が<span class="kw-blank" data-a="大きく">大きく</span>なって下降するマントルの流れ。</li>
+      </ul>
+      <p>このように、マントルの中では<span class="kw-blank" data-a="対流">対流</span>が起こっていて、これがプレートを動かす原因と考えられています。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図1-3　イラスト準備中</div>
+        <div class="fig-ph-title">プルームとマントルの対流</div>
+        <div class="fig-ph-desc">ここに、地球の断面で、ホットプルームとコールドプルームによるマントルの動きを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地球の大きな断面図。中心から内核・外核・下部マントル・上部マントルを色分けする(下部と上部の境は深さ約660km、マントルと核の境は約2900km)。
+太平洋の下(南太平洋付近)とアフリカの下に、核から上に向かって立ちのぼる赤いきのこ雲のような流れを描く。
+アジア大陸の下に、地表付近から核に向かって沈んでいく青い流れを描く。
+地表付近に、海嶺からプレートが左右に広がる矢印と、海溝でプレートが沈み込む矢印を描く。ハワイの位置に火山を描く。
+赤い流れ、青い流れ、海嶺、海溝、ハワイ、各層に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① ホットプルーム(上昇)　② コールドプルーム(下降)　③ 海嶺　④ 海溝(沈み込み)　⑤ ハワイ(ホットスポット)　⑥ 上部マントル　⑦ 下部マントル　⑧ 外核　⑨ 内核</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>地球の表面は十数枚の<b>プレート</b>(リソスフェア)でおおわれている</li>
+        <li>日本のまわり:ユーラシア・北アメリカ・太平洋・フィリピン海の4枚</li>
+        <li>ホットプルーム = 高温・密度<b>小</b>・上昇　/　コールドプルーム = 低温・密度<b>大</b>・下降</li>
+        <li>マントルの<b>対流</b>がプレートを動かす</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>日本列島のまわりのプレートに<b>ふくまれないもの</b>はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:太平洋プレート</button>
+        <button class="q4-c" data-v="b">イ:ナスカプレート</button>
+        <button class="q4-c" data-v="c">ウ:フィリピン海プレート</button>
+        <button class="q4-c" data-v="d">エ:北アメリカプレート</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。ナスカプレートは南アメリカの西にあります。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>ホットプルームは、低温で密度が大きく、下降するマントルの流れである。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× それは<b>コールドプルーム</b>です。ホットプルームは高温で密度が小さく、上昇します。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>太平洋プレートは、日本海溝で日本列島の下に沈み込んでいる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問4</span>プレートの下にある、軟らかく流れやすい層はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:リソスフェア</button>
+        <button class="q4-c" data-v="b">イ:地殻</button>
+        <button class="q4-c" data-v="c">ウ:アセノスフェア</button>
+        <button class="q4-c" data-v="d">エ:内核</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-js6-u1" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('js6-u1')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">2</span>プレートの境界</div>
+
+  <div class="stage challenge" data-ch-id="js6-u2" data-target="#js6-u2-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="js6-u2-readbox">
+      <p>プレートどうしの境界には、次の3つの種類があります。</p>
+      <h4>▶ ① 発散する境界(はなれていく)</h4>
+      <p>プレートがたがいにはなれていく境界です。海底の大山脈である<span class="kw-blank" data-a="海嶺">海嶺</span>ができ、ここで新しい海洋プレートがつくられます。地下から熱が多く出ていて(地殻熱流量が高い)、震源の<span class="kw-blank" data-a="浅い">浅い</span>地震が起こります。例:大西洋中央海嶺、東太平洋海嶺</p>
+      <h4>▶ ② 収束する境界(近づく)</h4>
+      <ul class="term-list">
+        <li><span class="t">沈み込み型</span>密度の大きい<span class="kw-blank" data-a="海洋">海洋</span>プレートが、大陸プレートの下に沈み込みます。深い溝である<span class="kw-blank" data-a="海溝">海溝</span>ができます。浅い地震も深い地震も起こります。例:日本海溝</li>
+        <li><span class="t">衝突型</span>大陸プレートどうしがぶつかり、大山脈ができます。例:<span class="kw-blank" data-a="ヒマラヤ">ヒマラヤ</span>山脈、アルプス山脈</li>
+      </ul>
+      <h4>▶ ③ すれちがう境界(平行に動く)</h4>
+      <p>プレートが横にすれちがう境界で、<span class="kw-blank" data-a="トランスフォーム断層">トランスフォーム断層</span>ができます。横ずれ断層の一種で、海嶺と直角の向きにできます。浅い地震が起こります。例:アメリカ・カリフォルニアの<span class="kw-blank" data-a="サンアンドレアス">サンアンドレアス</span>断層</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>プレート境界は3種類:<b>発散</b>(海嶺)・<b>収束</b>(海溝/衝突でできる大山脈)・<b>すれちがい</b>(トランスフォーム断層)</div>
+      <div class="scroll-x">
+      <table class="tbl small">
+        <thead><tr><th>境界</th><th>できる地形</th><th>地震</th><th>例</th></tr></thead>
+        <tbody>
+          <tr><td>発散</td><td>海嶺</td><td>浅発</td><td>大西洋中央海嶺</td></tr>
+          <tr><td>収束(沈み込み)</td><td>海溝・島弧</td><td>浅発・深発</td><td>日本海溝</td></tr>
+          <tr><td>収束(衝突)</td><td>大山脈</td><td>浅発</td><td>ヒマラヤ山脈</td></tr>
+          <tr><td>すれちがい</td><td>トランスフォーム断層</td><td>浅発</td><td>サンアンドレアス断層</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-1　イラスト準備中</div>
+        <div class="fig-ph-title">プレート境界の3つの種類</div>
+        <div class="fig-ph-desc">ここに、発散・収束(沈み込み)・すれちがいの3つのプレート境界を、立体の断面図で表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+横長の立体ブロック(地下の断面が見える)で描く。上に海、その下にプレート(灰色の板)、さらに下にアセノスフェア(オレンジ)。
+左側:海底の山脈(中央が割れている)から、2枚のプレートが左右にはなれていく矢印。下からマグマが上がっている。
+右側:海洋プレートが大陸の下に斜めに沈み込み、そこに深い溝ができている。大陸側に弓なりの島と火山を描く。
+手前の真ん中あたりに、山脈を横切る割れ目で、プレートが左右逆向きに水平にすれちがっている矢印を描く。
+海底の山脈、深い溝、すれちがう割れ目、プレート、アセノスフェア、弓なりの島に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 海嶺(発散する境界)　② 海溝(沈み込む境界)　③ トランスフォーム断層(すれちがう境界)　④ プレート(リソスフェア)　⑤ アセノスフェア　⑥ 島弧</pre></details>
+      </div>
+      <div class="ab-row"><div class="fig-real"><img src="img/t6_sanandreas.png" alt="サンアンドレアス断層の位置" style="max-height:220px;"><div class="caption">サンアンドレアス断層(カリフォルニア)</div></div><div class="fig-real"><img src="img/t6_sanandreas_photo.png" alt="サンアンドレアス断層の写真" style="max-height:220px;"><div class="caption">上空から見たサンアンドレアス断層</div></div></div>
+
+      <h4>▶ 島弧-海溝系と付加体</h4>
+      <p>日本列島のように、海溝にそって弓なりに並ぶ島々を<span class="kw-blank" data-a="島弧">島弧</span>といい、海溝と島弧が平行に並ぶ地域を<span class="kw-blank" data-a="島弧-海溝系">島弧-海溝系</span>といいます。なお、アンデス山脈のように、大陸のふちにそって山脈がつくられることもあります。</p>
+      <p>海洋プレートが沈み込むとき、プレートの上の堆積物や岩石がはぎとられ、陸側にはりつきます。これを<span class="kw-blank" data-a="付加体">付加体</span>といいます。日本列島の大部分は、付加体によってできています。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-2　イラスト準備中</div>
+        <div class="fig-ph-title">島弧-海溝系と付加体</div>
+        <div class="fig-ph-desc">ここに、海洋プレートが沈み込むときに堆積物がはぎ取られて陸側に付加体ができるようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地下の断面図。右から海洋プレート(灰色の板、上に堆積物の層がのっている)が左の大陸プレートの下に沈み込んでいる。
+境目に深い溝(海溝)がある。
+溝の左側(陸側)に、はぎ取られた堆積物がくさび形に何枚も重なってはりついているようすを描く。
+さらに左に弓なりの島(島弧)と火山を描く。
+海洋プレート、大陸プレート、海溝、はりついた堆積物、島弧、プレートの動く向きの矢印に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 海洋プレート　② 大陸プレート　③ 海溝　④ 付加体　⑤ 島弧(日本列島)　⑥ プレートの動き</pre></details>
+      </div>
+
+      <h4>▶ ホットスポットと海山列</h4>
+      <p>火山は、ふつうプレートの境界にできます。ところが、ハワイ諸島のように、境界からはなれたところに火山ができることがあります。このような、プレートの下からマグマが上がってくる場所を<span class="kw-blank" data-a="ホットスポット">ホットスポット</span>といいます。</p>
+      <p>ホットスポットの位置は動きませんが、その上のプレートは動いていきます。そのため、ホットスポットの上で火山ができ、プレートに乗って移動し、また新しい火山ができる…をくり返して、火山の島や海山が一列に並びます(海山列)。ハワイ島から北西へ、雄略海山・推古海山・明治海山と並び、ハワイ島から遠いほど<span class="kw-blank" data-a="古い">古い</span>海山です。</p>
+      <div class="fig-real"><img src="img/t6_kaizan.png" alt="ハワイ諸島から天皇海山列" style="max-height:260px;"><div class="caption">ハワイ島から北へ続く海山列(数字はできた年代)</div></div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図2-3　イラスト準備中</div>
+        <div class="fig-ph-title">ホットスポットと海山列</div>
+        <div class="fig-ph-desc">ここに、動かないホットスポットの上をプレートが動くことで、火山の島が一列に並んでいくようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地下の断面図。海の下にプレート(灰色の板)があり、左向きに動いている(左向きの大きな矢印)。
+プレートの下に、動かないマグマの源(赤いしずく形)を描き、その真上に今噴火している火山の島を描く。
+その島から左へ向かって、だんだん小さくなり、古くなって海の中にしずんだ海山を3つ並べる。
+マグマの源、噴火中の火山の島、いちばん古い海山、プレートの動きに四角を置く。
+
+【四角に入れる語句(①から順に)】
+① ホットスポット　② ハワイ島(今、火山活動中)　③ 古い海山(明治海山など)　④ プレートの動き</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>発散する境界 = <b>海嶺</b>(プレートが生まれる・浅発地震)</li>
+        <li>収束する境界 = <b>海溝</b>(沈み込み・浅発と深発)/<b>大山脈</b>(衝突:ヒマラヤ)</li>
+        <li>すれちがう境界 = <b>トランスフォーム断層</b>(サンアンドレアス断層)</li>
+        <li>日本列島 = <b>島弧</b>、大部分は<b>付加体</b></li>
+        <li><b>ホットスポット</b>(ハワイ)から遠い海山ほど古い</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えよ。</div>
+    <div class="rq">【例題】ハワイ島から約770km離れたニホア島は、約720万年前には現在のハワイ島の位置にあり、プレートとともに現在の位置まで移動した。プレートは1年間に平均何cm移動したか。四捨五入して整数で答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">約11cm/年<span class="k">770km = 77000000cm。77000000cm ÷ 7200000年 ≒ 10.7cm/年 → 11cm/年</span></span></details></div>
+    <div class="rq">(2) プレートがたがいにはなれていく境界にできる海底の大山脈を何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">海嶺</span></details></div>
+    <div class="rq">(3) 大陸プレートどうしが衝突してできた山脈の例を1つ答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">ヒマラヤ山脈(アルプス山脈)</span></details></div>
+    <div class="rq">(4) 横ずれ断層の一種で、海嶺に直交して発達する断層を何というか。また、その例を答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">トランスフォーム断層。例:サンアンドレアス断層</span></details></div>
+    <div class="rq">(5) 海洋プレートが沈み込むとき、はぎ取られた堆積物などが大陸側にはりついたものを何というか。<br><details class="ans"><summary>答えを見る</summary><span class="a">付加体</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全5問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>海嶺ができるのはどの境界か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:発散する境界</button>
+        <button class="q4-c" data-v="b">イ:沈み込む境界</button>
+        <button class="q4-c" data-v="c">ウ:衝突する境界</button>
+        <button class="q4-c" data-v="d">エ:すれちがう境界</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問2</span>大陸プレートどうしの衝突でできたものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:日本海溝</button>
+        <button class="q4-c" data-v="b">イ:大西洋中央海嶺</button>
+        <button class="q4-c" data-v="c">ウ:サンアンドレアス断層</button>
+        <button class="q4-c" data-v="d">エ:ヒマラヤ山脈</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>深発地震は、プレートが沈み込む境界の近くで起こる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>ハワイの海山列では、ハワイ島から遠い海山ほど新しい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× ハワイ島はホットスポットの上にあり、そこから<b>遠いほど古い</b>海山です。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問5</span>日本列島の大部分をつくっているものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:海嶺</button>
+        <button class="q4-c" data-v="b">イ:付加体</button>
+        <button class="q4-c" data-v="c">ウ:トランスフォーム断層</button>
+        <button class="q4-c" data-v="d">エ:ホットスポット</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-js6-u2" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('js6-u2')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">3</span>断層と地震の種類</div>
+
+  <div class="stage challenge" data-ch-id="js6-u3" data-target="#js6-u3-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="js6-u3-readbox">
+      <h4>▶ 断層</h4>
+      <p>地層に力がはたらいて、地層が割れてずれたものを断層といいます。力の向きと、ずれ方によって、次のように分けられます。</p>
+      <ul class="term-list">
+        <li><span class="t">正断層</span><span class="kw-blank" data-a="引っぱる">引っぱる</span>力(張力)がはたらき、断層の上側(上盤)がずり<span class="kw-blank" data-a="下がった">下がった</span>断層。</li>
+        <li><span class="t">逆断層</span><span class="kw-blank" data-a="おす">おす</span>力(圧縮力)がはたらき、上盤がずり<span class="kw-blank" data-a="上がった">上がった</span>断層。</li>
+        <li><span class="t">横ずれ断層</span>水平方向にずれた断層。断層の向こう側が右にずれたものを<span class="kw-blank" data-a="右横ずれ">右横ずれ</span>断層、左にずれたものを<span class="kw-blank" data-a="左横ずれ">左横ずれ</span>断層といいます。</li>
+      </ul>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-1　イラスト準備中</div>
+        <div class="fig-ph-title">断層の種類</div>
+        <div class="fig-ph-desc">ここに、正断層・逆断層・右横ずれ断層・左横ずれ断層の4つをブロックで表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+地層のしま模様が見える立体ブロックを4つ並べる(左上、右上、左下、右下)。
+左上:両側から外向きに引っぱる矢印。斜めの割れ目で、右側のブロック(上盤)が下にずれている。
+右上:両側から内向きに押す矢印。斜めの割れ目で、右側のブロック(上盤)が上にずれている。
+左下:縦の割れ目で、手前から見て向こう側のブロックが右に水平にずれている(上から見た矢印つき)。
+右下:縦の割れ目で、向こう側のブロックが左に水平にずれている。
+4つのブロックの下と、引っぱる力・押す力の矢印に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 正断層　② 逆断層　③ 右横ずれ断層　④ 左横ずれ断層　⑤ 引っぱる力(張力)　⑥ 押す力(圧縮力)</pre></details>
+      </div>
+      <p>最近の数十万年の間にくり返し活動し、これからも活動する可能性がある断層を<span class="kw-blank" data-a="活断層">活断層</span>といいます。日本列島には、特に多くの活断層があります。</p>
+      <div class="info-note"><span class="label">💡 日本列島の横ずれ断層</span>日本列島の中央部には、東西方向から押す力がはたらいています。そのため、北東−南西方向の横ずれ断層は<b>右横ずれ</b>、北西−南東方向の横ずれ断層は<b>左横ずれ</b>になります。</div>
+      <div class="fig-real"><img src="img/t6_reidai_dansou.png" alt="日本列島中央部のおもな横ずれ断層の向き" style="max-height:200px;"><div class="caption">日本列島中央部のおもな横ずれ断層の向き</div></div>
+
+      <h4>▶ 地震の種類</h4>
+      <ul class="term-list">
+        <li><span class="t">海溝型地震</span>海洋プレートが沈み込むとき、大陸プレートのはしが引きずりこまれ、ひずみがたまります。限界をこえると大陸プレートが一気にはね上がり、地震が起こります(<span class="kw-blank" data-a="逆断層">逆断層</span>型)。巨大地震が多く、くり返し起こります。海底が急に盛り上がって海水を持ち上げるので、<span class="kw-blank" data-a="津波">津波</span>が起こることがあります。例:2011年3月11日 東北地方太平洋沖地震(M9.0)</li>
+        <li><span class="t">内陸型地震(大陸プレート内の地震)</span>大陸プレートの中の活断層で起こる、震源の<span class="kw-blank" data-a="浅い">浅い</span>地震です(横ずれ断層・逆断層型)。都市の真下で起こる<span class="kw-blank" data-a="直下型">直下型</span>地震では、マグニチュードが小さくても大きな被害が出ることがあります。例:1995年1月17日 兵庫県南部地震(阪神・淡路大震災、M7.3)</li>
+        <li><span class="t">深発地震</span>震源の深さが100kmより深い地震です。沈み込むプレートにそって、深さ約100〜700kmで起こります。この震源が並ぶ面を<span class="kw-blank" data-a="和達-ベニオフ面">和達-ベニオフ面</span>といいます。日本では、海溝から大陸側に行くほど震源が深くなります。</li>
+      </ul>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>海溝型地震</b>:逆断層型・巨大地震・<b>津波</b>(例:東北地方太平洋沖地震)。<b>内陸型(直下型)地震</b>:活断層・浅い(例:兵庫県南部地震)。深発地震は<b>和達-ベニオフ面</b>にそって起こる。</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図3-2　イラスト準備中</div>
+        <div class="fig-ph-title">地震が起こる場所</div>
+        <div class="fig-ph-desc">ここに、日本列島の断面で、海溝型地震・内陸型地震・深発地震の起こる場所を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+日本列島を横切る東西の断面図(右が太平洋、左が日本海)。
+右から海洋プレートが斜めに沈み込み、陸側には大陸プレートがある。海洋プレートと大陸プレートの境目の浅いところ(海溝の近く)に大きな星マーク。
+陸の地下の浅いところに、活断層と小さな星マーク。
+沈み込む海洋プレートにそって、深いところまで点々と並ぶ震源の点を描く(陸側ほど深い)。
+海の表面に、盛り上がった波を描く。
+大きな星マーク、陸の浅い星マーク、点々と並ぶ震源の面、盛り上がった波、海溝に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 海溝型地震　② 内陸型地震(直下型)　③ 和達-ベニオフ面(深発地震)　④ 津波　⑤ 海溝</pre></details>
+      </div>
+      <p>地震の分布を見ると、浅い地震はプレートの境界全体にそって分布し、深い地震はプレートが沈み込む境界の近くだけに分布しています。</p>
+      <div class="fig-real"><img src="img/t6_senpatsu_sekai.png" alt="深さ100km以内の浅発地震の分布"><div class="caption">深さ100km以内の浅い地震の分布</div></div>
+      <div class="fig-real"><img src="img/t6_shinpatsu_sekai.png" alt="深さ100km以上の深発地震の分布"><div class="caption">深さ100kmより深い地震の分布</div></div>
+      <div class="fig-real"><img src="img/t6_shinpatsu.png" alt="日本付近の深発地震の震源の深さ" style="max-height:300px;"><div class="caption">日本付近の深い地震の震源の深さ(数字はkm)。海溝から大陸側に向かって深くなる</div></div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>正断層 = 引っぱる力・上盤が下がる　/　逆断層 = 押す力・上盤が上がる</li>
+        <li><b>活断層</b>:最近数十万年にくり返し活動した断層</li>
+        <li>海溝型地震 = 逆断層型・巨大地震・津波</li>
+        <li>内陸型(直下型)地震 = 活断層・浅い</li>
+        <li>深発地震(100〜700km)は<b>和達-ベニオフ面</b>にそって起こる</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問1</span>押す力(圧縮力)がはたらいてできる、上盤がずり上がった断層はどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:正断層</button>
+        <button class="q4-c" data-v="b">イ:逆断層</button>
+        <button class="q4-c" data-v="c">ウ:右横ずれ断層</button>
+        <button class="q4-c" data-v="d">エ:トランスフォーム断層</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>海溝型地震では、津波が起こることがある。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>深発地震は、海嶺の近くで多く起こる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 深発地震は、プレートが<b>沈み込む</b>海溝の近く(和達-ベニオフ面)で起こります。</div>
+    </div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問4</span>1995年の兵庫県南部地震はどの種類の地震か。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:海溝型地震</button>
+        <button class="q4-c" data-v="b">イ:深発地震</button>
+        <button class="q4-c" data-v="c">ウ:内陸型(直下型)地震</button>
+        <button class="q4-c" data-v="d">エ:火山性地震</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-js6-u3" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('js6-u3')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">4</span>震度とマグニチュード</div>
+
+  <div class="stage challenge" data-ch-id="js6-u4" data-target="#js6-u4-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="js6-u4-readbox">
+      <ul class="term-list">
+        <li><span class="t">震度</span>それぞれの観測地点でのゆれの強さを表したもの。各地の震度計で測ります。震度0〜7まで、5と6にそれぞれ弱・強があるので、全部で<span class="kw-blank" data-a="10">10</span>段階です。</li>
+        <li><span class="t">マグニチュード</span>地震そのものの規模(地震で出たエネルギーの大きさ)を表したもの。記号は<span class="kw-blank" data-a="M">M</span>です。地震計の記録の最大のゆれ幅(振幅)から計算します。</li>
+      </ul>
+      <p>1つの地震で、マグニチュードは1つですが、震度は場所によってちがいます。</p>
+      <div class="fig-real"><img src="img/t6_shindo.png" alt="震度階級ごとのゆれのようす" style="max-height:260px;"><div class="caption">震度0〜7のゆれのようす</div></div>
+      <p>マグニチュードが1大きいと、エネルギーは約<span class="kw-blank" data-a="32">32</span>倍、2大きいと約<span class="kw-blank" data-a="1000">1000</span>倍(32×32)になります。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span>マグニチュードが<b>1</b>大きい → エネルギー約<b>32倍</b>、<b>2</b>大きい → 約<b>1000倍</b>。震度は<b>10段階</b>(0〜7、5・6に弱と強)。</div>
+      <h4>▶ 異常震域</h4>
+      <p>深い地震が起きたとき、震央の近くよりも、遠くはなれた地域のほうが大きくゆれることがあります。このような地域を<span class="kw-blank" data-a="異常震域">異常震域</span>といいます。沈み込んだ海洋プレートは硬く、地震波を弱めずに遠くまで伝えやすいので、プレートにそった太平洋側の地域が強くゆれるのです。</p>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>震度 = その場所のゆれの強さ(10段階)</li>
+        <li>マグニチュード(M) = 地震の規模(エネルギー)</li>
+        <li>M1大きい → 約32倍、M2大きい → 約1000倍</li>
+        <li>異常震域:深い地震で、震央から遠い地域が強くゆれる(沈み込むプレートが地震波を伝えやすい)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　以下の問いに答えよ。</div>
+    <div class="rq">【例題】M5の地震のエネルギーは、M2の地震のエネルギーの何倍か。<br><details class="ans"><summary>答えを見る</summary><span class="a">約32000倍<span class="k">Mが3大きい → 32×32×32 = 1000×32 = 32000倍</span></span></details></div>
+    <div class="rq">(2) M7の地震は、M6の地震の約何倍のエネルギーか。<br><details class="ans"><summary>答えを見る</summary><span class="a">約32倍</span></details></div>
+    <div class="rq">(3) 震度とマグニチュードのちがいを説明せよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">震度は観測地点ごとのゆれの強さ、マグニチュードは地震そのものの規模(エネルギー)を表す。</span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">問1</span>マグニチュードが2大きくなると、地震のエネルギーは約何倍になるか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:2倍</button>
+        <button class="q4-c" data-v="b">イ:32倍</button>
+        <button class="q4-c" data-v="c">ウ:1000倍</button>
+        <button class="q4-c" data-v="d">エ:64倍</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ウ</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問2</span>震度は0〜7の8段階である。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 5と6に弱・強があるので<b>10段階</b>です。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問3</span>1つの地震でマグニチュードは1つだが、震度は場所によってちがう。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問4</span>深い地震で、震央から遠い地域が強くゆれる地域を何というか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:異常震域</button>
+        <button class="q4-c" data-v="b">イ:震央</button>
+        <button class="q4-c" data-v="c">ウ:シャドーゾーン</button>
+        <button class="q4-c" data-v="d">エ:ホットスポット</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-js6-u4" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('js6-u4')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">5</span>大森公式と震源の求め方</div>
+
+  <div class="stage challenge" data-ch-id="js6-u5" data-target="#js6-u5-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="js6-u5-readbox">
+      <h4>▶ 大森公式</h4>
+      <p>P波が届いてからS波が届くまでの時間を<span class="kw-blank" data-a="初期微動継続時間">初期微動継続時間</span>といいます。震源から遠いほど、P波とS波の差が開くので、初期微動継続時間は長くなります。</p>
+      <p>震源距離を d(km)、P波の速さを Vp、S波の速さを Vs、初期微動継続時間を t(秒)とすると、</p>
+      <div class="formula">t = <span class="frac"><span>d</span><span>Vs</span></span> − <span class="frac"><span>d</span><span>Vp</span></span>　→　d = <span class="frac"><span>Vp × Vs</span><span>Vp − Vs</span></span> × t = kt</div>
+      <p>この d = kt を<span class="kw-blank" data-a="大森公式">大森公式</span>といいます(日本の地震学者・大森房吉が発表)。k は大森定数といい、約6〜8km/sです。震源距離は、初期微動継続時間に<span class="kw-blank" data-a="比例">比例</span>します。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>大森公式 d = kt</b>(震源距離は初期微動継続時間に比例。k は約6〜8km/s)</div>
+      <h4>▶ 三点法(震央と震源の求め方)</h4>
+      <p>一直線上にない3つの観測地A・B・Cで、それぞれの震源距離を半径とする円をかきます。円Aと円Bの共通弦をpq、円Bと円Cの共通弦をrs、円Cと円Aの共通弦をtuとすると、pq・rs・tuの3本の線が交わる点Oが<span class="kw-blank" data-a="震央">震央</span>です。</p>
+      <p>震源の深さは、三平方の定理を使って求めます。震源距離を d、震央距離(観測地から震央までの距離)を s とすると、</p>
+      <div class="formula">震源の深さ = √(d² − s²)</div>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図5-1　イラスト準備中</div>
+        <div class="fig-ph-title">三点法</div>
+        <div class="fig-ph-desc">ここに、3つの観測地を中心とした円から震央を求める方法と、震源の深さを求める三角形を表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+左側:地図の上に3つの観測地A、B、Cを三角形の形に置き、それぞれを中心に大きさのちがう円を描く(3つの円はたがいに重なる)。
+2つの円が交わる2点を結ぶ線(共通弦)を3本描き、その3本が1点で交わるところに印をつける。
+右側:地下の断面図。地表に観測地と震央、地下に震源(星マーク)を置き、観測地・震央・震源を結んだ直角三角形を描く。
+観測地から震源までの斜めの辺、観測地から震央までの横の辺、震央から震源までの縦の辺を示す。
+左側の交わる点、共通弦、右側の3つの辺、震源に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 震央　② 共通弦　③ 震源　④ 震源距離 d　⑤ 震央距離 s　⑥ 震源の深さ</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>初期微動継続時間 = S波が届く時刻 − P波が届く時刻</li>
+        <li><b>大森公式 d = kt</b>(k ≒ 6〜8km/s)</li>
+        <li>三点法:3つの円の共通弦の交点 = 震央</li>
+        <li>震源の深さ = √(震源距離² − 震央距離²)</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="renshu">
+    <div class="renshu-title">✍️ 練習1　【例題】ある観測点で、初期微動継続時間 t が12.5秒であった。P波の速さ Vp = 8km/s、S波の速さ Vs = 4km/s として、以下の問いに答えよ。観測地から震源までの距離を d とする。</div>
+    <div class="rq">(1) t を Vp、Vs、d を使って表せ。<br><details class="ans"><summary>答えを見る</summary><span class="a">t = d/Vs − d/Vp</span></details></div>
+    <div class="rq">(2) (1)を変形して d を求める式にしなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">d = (Vp×Vs)/(Vp−Vs) × t</span></details></div>
+    <div class="rq">(3) この観測地から震源までの震源距離を計算しなさい。<br><details class="ans"><summary>答えを見る</summary><span class="a">100km<span class="k">d = (8×4)/(8−4) × 12.5 = 8 × 12.5 = 100km</span></span></details></div>
+    <div class="rq">(4) この観測地から震央までの震央距離が80kmのとき、この地震の震源の深さ x km はいくらか。<br><details class="ans"><summary>答えを見る</summary><span class="a">60km<span class="k">100² = 80² + x² より x² = 3600、x = 60km</span></span></details></div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全4問)</div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問1</span>震源距離は、初期微動継続時間に比例する。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。大森公式 d = kt です。</div>
+    </div>
+
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">問2</span>大森定数 k が7km/s、初期微動継続時間が10秒のとき、震源距離はいくらか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:17km</button>
+        <button class="q4-c" data-v="b">イ:70km</button>
+        <button class="q4-c" data-v="c">ウ:700km</button>
+        <button class="q4-c" data-v="d">エ:0.7km</button>
+      </div>
+      <div class="q4-exp">正解は<strong>イ</strong>。d = 7×10 = 70km</div>
+    </div>
+
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">問3</span>震源距離が50km、震央距離が40kmのとき、震源の深さはいくらか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:10km</button>
+        <button class="q4-c" data-v="b">イ:90km</button>
+        <button class="q4-c" data-v="c">ウ:45km</button>
+        <button class="q4-c" data-v="d">エ:30km</button>
+      </div>
+      <div class="q4-exp">正解は<strong>エ</strong>。√(50²−40²) = √900 = 30km</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問4</span>三点法では、震央を求めるのに観測地が1つあればよい。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× <b>一直線上にない3つ</b>の観測地が必要です。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-js6-u5" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('js6-u5')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit">
+  <div class="unit-title"><span class="num">6</span>P波の初動 ― 押しと引き</div>
+
+  <div class="stage challenge" data-ch-id="js6-u6" data-target="#js6-u6-readbox">
+    <div class="stage-head">
+      <span class="stage-label read">📖 説明</span>
+      <div class="stage-actions">
+        <span class="challenge-timer" style="display:none;">0:00.0</span>
+        <button class="ch-btn start">🎯 チャレンジ開始</button>
+        <button class="ch-btn judge" style="display:none;">✓ 判定</button>
+        <button class="ch-btn example" style="display:none;">📖 手本</button>
+        <button class="ch-btn reset" style="display:none;">↻ リセット</button>
+        <button class="ch-btn cancel" style="display:none;">⏹ 中断</button>
+      </div>
+    </div>
+
+    <div class="read-box" id="js6-u6-readbox">
+      <p>断層がずれて地震が起こると、P波の最初のゆれ(初動)には、震源から外へ押し出される<span class="kw-blank" data-a="押し">押し</span>と、震源に向かって引きこまれる<span class="kw-blank" data-a="引き">引き</span>の2種類があります。</p>
+      <p>地震波は地下から地表へ向かって伝わってきます。そのため、押しの波は地面を下から押し上げるので初動は<span class="kw-blank" data-a="上">上</span>向き、引きの波は地面を引き下げるので初動は<span class="kw-blank" data-a="下">下</span>向きになります。</p>
+      <div class="juyo" data-juyo="true"><span class="juyo-tag">【重要】</span><b>押し波 → 初動は上</b>、<b>引き波 → 初動は下</b></div>
+      <p>押しと引きの地域は、震央を中心に4つに分かれ、交互に並びます。この分布から、断層の向きとずれ方がわかります。また、押しの波は震源から遠ざかる向きにゆれるので、水平方向の初動の向きから、震源のある方向もわかります(押しなら初動と逆の向き、引きなら初動と同じ向きに震源があります)。</p>
+      <div class="fig-ph">
+        <div class="fig-ph-badge">🎨 図6-1　イラスト準備中</div>
+        <div class="fig-ph-title">押し・引きの分布</div>
+        <div class="fig-ph-desc">ここに、横ずれ断層のまわりで、P波の初動の押しと引きの地域が4つに分かれるようすを表すイラストが入ります。</div>
+        <details class="fig-prompt"><summary>ChatGPTへの指示メモ(先生用)</summary><pre>1.比較的明るい色調の内容がわかるイラスト(高校生対象)を描いてください。
+2.左上からわかりやすい順に四角の中の語句の代わりに①②③……の番号に置き換えること。図形、線矢印の到達点、語句変更禁止
+
+【描く内容】
+上から見た地図のような図。中央に震央の点を置き、そこを通る斜めの太い線(断層)を描く。断層の両側に、逆向きにずれる矢印を描く(右横ずれ)。
+震央を通り、断層と直角に交わる点線をもう1本描き、まわりを4つの区画に分ける。
+4つの区画を、交互に2色(押し=赤、引き=青)でぬり分ける。
+赤い区画には外向きの矢印、青い区画には震央に向かう内向きの矢印を描く。
+断層、震央、赤い区画、青い区画に四角を置く。
+
+【四角に入れる語句(①から順に)】
+① 断層　② 震央　③ 押し(初動は上)　④ 引き(初動は下)</pre></details>
+      </div>
+    </div>
+
+    <div class="point-box">
+      <span class="label">★ 覚えよう!</span>
+      <ul>
+        <li>押し波 = 震源から外向き → 初動は<b>上</b></li>
+        <li>引き波 = 震源に向かう → 初動は<b>下</b></li>
+        <li>押し・引きの分布は4つに分かれ、断層の向きとずれ方がわかる</li>
+      </ul>
+    </div>
+
+    <div class="word-bank-inline">
+      <div class="wb-title">📚 語群 ― タップして選び、説明文の空欄をタップ!</div>
+      <div class="wb-words"></div>
+    </div>
+  </div>
+
+  <div class="minitest-block">
+    <div class="mt-block-title">✏️ ミニテスト(全3問)</div>
+
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">問1</span>P波の初動が「押し」のとき、上下動の初動の向きはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">ア:上</button>
+        <button class="q4-c" data-v="b">イ:下</button>
+        <button class="q4-c" data-v="c">ウ:動かない</button>
+        <button class="q4-c" data-v="d">エ:決まらない</button>
+      </div>
+      <div class="q4-exp">正解は<strong>ア</strong>。</div>
+    </div>
+
+    <div class="minitest" data-correct="o">
+      <div class="mt-stem"><span class="mt-num">問2</span>押し・引きの分布は、震央を中心に4つの区画に分かれる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">○ 正解です。</div>
+    </div>
+
+    <div class="minitest" data-correct="x">
+      <div class="mt-stem"><span class="mt-num">問3</span>引き波では、地面は震源から遠ざかる向きにゆれる。</div>
+      <div class="mt-choices"><button class="mt-c" data-v="o">○</button><button class="mt-c" data-v="x">×</button></div>
+      <div class="mt-exp">× 引き波では、地面は<b>震源に向かって</b>引きこまれます。</div>
+    </div>
+
+    <div class="mt-block-result"></div>
+    <div style="text-align:center;"><button class="mt-block-reset">↻ もう一度</button></div>
+  </div>
+
+  <div class="ranking">
+    <h3>🏆 ベストタイム</h3>
+    <ul id="ranking-js6-u6" class="ranking-list"></ul>
+    <button class="btn outline" onclick="clearRanking('js6-u6')" style="margin-top:6px;font-size:12px;padding:4px 12px;">記録をリセット</button>
+  </div>
+</div>
+<div class="unit" id="jissen">
+  <div class="jissen-head">🎓 実戦問題</div>
+  <p style="font-size:14px;color:#555;margin-top:0;">【実戦問題1】は選択肢をタップすると、すぐに正解と解説が出ます。【実戦問題2】は「答えを見る」で確認しましょう。</p>
+
+  <h4>【実戦問題1】</h4>
+
+    <div class="q4" data-correct="c">
+      <div class="q4-stem"><span class="q4-num">1</span>プレートの境界と、そこで起こるできごとの組合せとして正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 発散する境界 ― 深発地震が多い</button>
+        <button class="q4-c" data-v="b">② すれちがう境界 ― 海溝ができる</button>
+        <button class="q4-c" data-v="c">③ 沈み込む境界 ― 浅発地震と深発地震が起こる</button>
+        <button class="q4-c" data-v="d">④ 衝突する境界 ― 海嶺ができる</button>
+      </div>
+      <div class="q4-exp">正解は<strong>③</strong>。</div>
+    </div>
+    <div class="q4" data-correct="b">
+      <div class="q4-stem"><span class="q4-num">2</span>日本列島中央部には東西方向の圧縮力がはたらいている。北東−南西方向と北西−南東方向の横ずれ断層のずれの向きの組合せとして正しいものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 北東−南西:左横ずれ　北西−南東:右横ずれ</button>
+        <button class="q4-c" data-v="b">② 北東−南西:右横ずれ　北西−南東:左横ずれ</button>
+        <button class="q4-c" data-v="c">③ どちらも右横ずれ</button>
+        <button class="q4-c" data-v="d">④ どちらも左横ずれ</button>
+      </div>
+      <div class="q4-exp">正解は<strong>②</strong>。</div>
+    </div>
+    <div class="q4" data-correct="d">
+      <div class="q4-stem"><span class="q4-num">3</span>異常震域ができる理由として最も適当なものはどれか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 震源から遠い地域の地盤が弱いから</button>
+        <button class="q4-c" data-v="b">② 震源の真上は地震波が届かないから</button>
+        <button class="q4-c" data-v="c">③ 海水が地震波を強めるから</button>
+        <button class="q4-c" data-v="d">④ 沈み込んだ海洋プレートが、地震波を弱めずに伝えやすいから</button>
+      </div>
+      <div class="q4-exp">正解は<strong>④</strong>。</div>
+    </div>
+    <div class="q4" data-correct="a">
+      <div class="q4-stem"><span class="q4-num">4</span>ある地震で初期微動継続時間が8秒であった。大森定数を7km/sとすると、震源距離はいくらか。</div>
+      <div class="q4-choices">
+        <button class="q4-c" data-v="a">① 56km</button>
+        <button class="q4-c" data-v="b">② 15km</button>
+        <button class="q4-c" data-v="c">③ 1km</button>
+        <button class="q4-c" data-v="d">④ 560km</button>
+      </div>
+      <div class="q4-exp">正解は<strong>①</strong>。d = 7×8 = 56km</div>
+    </div>
+  <div id="quiz-result" class="mt-block-result" style="display:none;"></div>
+
+  <h4 style="margin-top:26px;">【実戦問題2】</h4>
+  <div class="renshu">
+    <div class="renshu-title">1. 次の図は、ある地震の観測地Aの地震計の記録(南北・東西・上下)と、この地震の余震の震源の分布(点)を示したものである。</div>
+    <div class="ab-row"><div class="fig-real"><img src="img/t6_r1_kiroku.png" alt="観測地Aの地震計の記録" style="max-height:170px;"><div class="caption">観測地Aの記録</div></div><div class="fig-real"><img src="img/t6_r1_map.png" alt="観測地A〜Dと余震の震源の分布" style="max-height:230px;"><div class="caption">観測地A〜Dと余震の分布</div></div></div>
+    <div class="rq">(1) Aにおける初動の南北・東西・上下成分の向きを答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">南北:南　東西:東　上下:下</span></details></div>
+    <div class="rq">(2) 観測地Aの地震波は押し波か引き波か。<br><details class="ans"><summary>答えを見る</summary><span class="a">引き波<span class="k">上下動の初動が下向きなので引き波です。</span></span></details></div>
+    <div class="rq">(3) 観測地Dの地震波の初動の南北・東西・上下成分の向きを答えよ。<br><details class="ans"><summary>答えを見る</summary><span class="a">南北:北　東西:東　上下:上</span></details></div>
+    <div class="rq">(4) B点・C点は押し波か引き波か。<br><details class="ans"><summary>答えを見る</summary><span class="a">B点:押し波　C点:引き波</span></details></div>
+    <div class="fig-real"><img src="img/t6_r1_model.png" alt="断層モデル(ア)〜(エ)" style="max-height:140px;"></div>
+    <div class="rq">(5) 地下の断層モデルはア〜エのどれか。<br><details class="ans"><summary>答えを見る</summary><span class="a">エ</span></details></div>
+  </div>
+  <div class="renshu">
+    <div class="renshu-title">2. 次の問いに答えよ。</div>
+    <div class="fig-real"><img src="img/t6_r2_oshihiki.png" alt="初動の押し・引きの分布" style="max-height:200px;"></div>
+    <div class="rq">(1) ある地震の初動の押し波・引き波の分布は図のようになった。この断層は、右横ずれ断層・左横ずれ断層のどちらか。(断層の向こう側が右に動けば右横ずれ、左に動けば左横ずれ)<br><details class="ans"><summary>答えを見る</summary><span class="a">左横ずれ断層</span></details></div>
+    <div class="fig-real"><img src="img/t6_r2_kiroku.png" alt="地震波の記録例" style="max-height:110px;"></div>
+    <div class="rq">(2) 次の文の空欄に適切な語句や数を記入せよ。<br>地震波には2種類あり、初めに観測点に到着する波を( ア )波といい、次に到着する波を( イ )波という。( イ )波の後に地球表面を伝わって到着する周期が長い波を( ウ )という。図は実際の地震波の記録例である。図の t の長さが10秒で、この地域での大森公式の比例定数が7km/sとすると、観測点からの震源距離は( エ )kmである。<br><details class="ans"><summary>答えを見る</summary><span class="a">ア P　イ S　ウ 表面波　エ 70<span class="k">d = kt = 7×10 = 70km</span></span></details></div>
+  </div>
+</div>
+
+<div class="next-actions">
+  <h3>🎉 第6講、おつかれさま!</h3>
+  <p>プレートの動きと境界、断層と地震の種類、震度とマグニチュード、震源の求め方を学びました。【重要】マークのところは、もう一度見直しておきましょう。</p>
+  <div class="links">
+    <a href="#jissen">🎓 実戦問題へ</a>
+    <a href="chikyu1.html">◀ 第5講 地球の構造へ</a>
+    <a href="index.html">📊 単元表へ戻る</a>
+  </div>
+</div>
+
+<nav class="pagenav">
+  <a href="chikyu1.html">
+    <span class="label">◀ PREV</span>
+    <span class="title">第5講 地球の構造</span>
+  </a>
+  <a href="chishitsu1.html" class="next">
+    <span class="label">NEXT ▶</span>
+    <span class="title">第7講 地質年代</span>
+  </a>
+</nav>
+
+</main>
+</div>
+
+<!-- 共通モーダル類 -->
+<div class="example-modal" id="example-modal" onclick="if(event.target===this) this.classList.remove('show')">
+  <div class="example-content" id="example-content"></div>
+</div>
+
+<div class="pass-overlay" id="pass-overlay">
+  <div class="pass-dialog">
+    <div class="pass-emoji">🎉</div>
+    <h2>合 格!</h2>
+    <p>すべて正解!よくできました!</p>
+    <div class="pass-time" id="pass-time-display">0:00.0</div>
+    <p style="font-size:13px;color:#666;margin-top:6px;">ランキングに記録されました</p>
+    <div class="pass-actions">
+      <button class="btn outline" onclick="document.getElementById('pass-overlay').classList.remove('show')">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div class="fail-toast" id="fail-toast"></div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+// URLに ?edit を付けると、図の「ChatGPTへの指示メモ」を表示(先生用)
+if (/[?&]edit\b/.test(location.search)) document.body.classList.add('edit');
+</script>
+<script>
+function toggleFigAnswer(btn){
+  var img=btn.parentNode.querySelector('img');
+  var showAns=img.getAttribute('src')===img.dataset.num;
+  img.src=showAns?img.dataset.ans:img.dataset.num;
+  btn.textContent=showAns?'🔢 番号の図にもどす':'👀 ①②③…の答えを見る';
+}
+</script>
+<script src="app.js"></script>
+</body>
+</html>
