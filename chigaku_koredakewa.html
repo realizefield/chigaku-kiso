@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>地学基礎これだけは ─ 共通テスト対策 重要知識4択</title>
+<style>
+:root{--ink:#0f1923;--paper:#f2f0eb;--card:#fffefb;--gold:#c8972a;--gold2:#f0c040;--red:#c0392b;--blue:#1a3a6b;--green:#1a6b3a;--muted:#6b7a99;--border:#d8d3c8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'BIZ UDPGothic','Hiragino Kaku Gothic ProN','Meiryo',sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.85;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hdr{background:var(--ink);color:#fff;padding:10px 16px;position:sticky;top:0;z-index:50;box-shadow:0 3px 14px rgba(0,0,0,.45)}
+.hdr-sub{font-size:.7em;opacity:.6;letter-spacing:.1em}
+.hdr-title{font-size:1.1em;font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 60px}
+h2{font-size:1.1em;color:var(--blue);border-left:6px solid var(--gold);padding-left:10px;margin:18px 0 10px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.btn{display:inline-block;border:none;border-radius:10px;padding:12px 18px;font-size:1em;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;text-align:center;line-height:1.4}
+.btn-main{background:var(--blue);color:#fff}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-red{background:var(--red);color:#fff}
+.btn-sub{background:#fff;color:var(--ink);border:2px solid var(--border)}
+.btn-block{display:block;width:100%;margin-bottom:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.row .btn{flex:1 1 200px}
+.unit{display:flex;align-items:center;gap:12px;cursor:pointer}
+.unit:hover{border-color:var(--gold)}
+.unit-no{font-size:1.5em;font-weight:700;color:var(--gold);min-width:2em;text-align:center}
+.unit-body{flex:1}
+.unit-t{font-weight:700}
+.unit-s{font-size:.8em;color:var(--muted);line-height:1.5}
+.badge{font-size:.75em;border-radius:20px;padding:2px 10px;font-weight:700;white-space:nowrap}
+.b-ok{background:#e3f4e8;color:var(--green)}
+.b-ng{background:#fde8e5;color:var(--red)}
+.b-no{background:#eee;color:var(--muted)}
+.pts li{margin:0 0 10px 1.3em}
+.jtag{display:inline-block;background:#F44336;color:#fff;font-weight:700;font-size:.72em;padding:0 8px;border-radius:10px;margin-right:4px;vertical-align:1px;line-height:1.7}
+.secs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.secs a{font-size:.85em;background:#fff;border:2px solid var(--border);border-radius:20px;padding:3px 12px;color:var(--blue);text-decoration:none;font-weight:700}
+.secs a:hover{border-color:var(--gold)}
+/* 赤シート */
+.rs{color:var(--red);font-weight:700;border-radius:3px;padding:0 2px}
+.sheetbox.closed .rs{color:transparent;background:#e2746a;user-select:none;-webkit-user-select:none}
+.sheetbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 12px;position:sticky;top:58px;z-index:40;background:var(--paper);padding:6px 0}
+.q-card.collapsed .q-text,.q-card.collapsed .choice,.q-card.collapsed .fb{display:none}
+.okline{display:none;color:var(--green);font-weight:700;cursor:pointer}
+.q-card.collapsed .okline{display:inline}
+.petal{position:fixed;top:-30px;z-index:200;pointer-events:none;will-change:transform;border-radius:100% 0 100% 0;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),115vh,0) rotate(var(--rot))}}
+.sheetbar .small{flex:1 1 200px}
+.q-card .q-no{font-weight:700;color:var(--gold);font-size:.9em}
+.q-unit{font-size:.75em;color:var(--muted)}
+.q-text{font-size:1.05em;font-weight:700;margin:2px 0 10px;line-height:1.7}
+.choice{display:flex;gap:10px;width:100%;text-align:left;background:#fff;border:2px solid var(--border);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:1em;font-family:inherit;cursor:pointer;line-height:1.6}
+.choice:hover:not(:disabled){border-color:var(--blue)}
+.choice .mk{font-weight:700;color:var(--blue);min-width:1.5em}
+.choice.sel{border-color:var(--blue);background:#e8eefb}
+.choice.right{border-color:var(--green);background:#e9f7ee}
+.choice.wrong{border-color:var(--red);background:#fdecea}
+.choice:disabled{cursor:default}
+.q-card.ok{border-left:6px solid var(--green)}
+.q-card.ng{border-left:6px solid var(--red)}
+.explain{background:#fffbe6;border-left:5px solid var(--gold);padding:10px 14px;border-radius:6px;margin:10px 0 4px}
+.verdict{font-weight:700;font-size:1.1em;margin-bottom:4px}
+.verdict.ok{color:var(--green)}.verdict.ng{color:var(--red)}
+.score{font-size:2.2em;font-weight:700;color:var(--blue);text-align:center}
+.small{font-size:.85em;color:var(--muted)}
+.note{font-size:.8em;color:var(--muted);margin-top:8px}
+.warn{color:var(--red);font-weight:700;text-align:center;margin-bottom:8px}
+@media print{
+  .hdr,.btn,.noprint{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .card{break-inside:avoid;border:1px solid #999}
+}
+</style>
+</head>
+<body>
+<div class="hdr"><div class="hdr-sub">江原予備校 GAMBA ／ 共通テスト対策</div><div class="hdr-title">🪐 地学基礎これだけは</div></div>
+<div class="wrap" id="app"></div>
+
+<script>
+// 各講: f=本編ファイル, secs=本編の小単元（#u1, #u2…へリンク）
+// pts=まとめ文（{{ }} が赤シートで隠れる語句。先頭の【重要】は公務員試験でもよく出るところ）
+// qs: q=問題, c=選択肢（先頭が正解。表示時にシャッフル）, e=解説, s=本編の小単元番号
+const UNITS = [
+{n:1,ch:1,t:'太陽系',f:'taiyoukei1.html',sub:'太陽系の誕生・地球の誕生・地球型惑星と木星型惑星・小さな天体',
+ secs:['太陽系の誕生','地球の誕生','地球型惑星','木星型惑星','太陽系の構造と小さな天体'],
+ pts:[
+  '自分で光を出す天体を{{恒星}}、恒星のまわりを回る天体を{{惑星}}、惑星のまわりを回る天体を{{衛星}}という。太陽系は約{{46億年前}}にできた。',
+  '太陽系ができる順番：{{星間雲}} → {{原始太陽}} → {{微惑星}}（直径10kmほど）→ {{原始惑星}} → 惑星。',
+  '【重要】微惑星がぶつかったときに出たガスが{{原始大気}}になった。原始大気が熱を閉じこめて地表がとけ、{{マグマオーシャン}}になった。冷えると水蒸気が雨になり、約40億年前に{{原始海洋}}ができた。',
+  '太陽に近い{{地球型惑星}}（水星・金星・地球・火星）は岩石と金属でできていて、半径が小さく密度が{{大きい}}。太陽から遠い{{木星型惑星}}（木星・土星・天王星・海王星）は水素・ヘリウムが主成分で、半径が大きく密度が{{小さい}}。',
+  '{{金星}}は二酸化炭素の厚い大気の温室効果で約460℃。{{火星}}にはうすい二酸化炭素の大気と極冠がある。{{木星}}は太陽系最大で大赤斑がある。{{土星}}は密度が最小で、水に浮くほど軽い。{{天王星}}は自転軸が横倒し。',
+  '{{小惑星}}の大部分は火星と木星の間にある。海王星より外側には冥王星などの{{太陽系外縁天体}}がある。{{彗星}}は氷のかたまりで、太陽と反対側に尾をのばす。短周期彗星のふるさとは{{エッジワース・カイパーベルト}}、長周期彗星のふるさとは{{オールトの雲}}。'],
+ qs:[
+  {q:'太陽系ができたのは、今から約何年前か。',c:['約46億年前','約138億年前','約4.6億年前','約460万年前'],e:'太陽系は約46億年前にできました。138億年前は宇宙が生まれたころです。',s:1},
+  {q:'原始太陽のまわりのガスやチリからできた、直径10kmほどの小さな天体を何というか。',c:['微惑星','小惑星','彗星','衛星'],e:'微惑星がぶつかって合体をくり返し、原始惑星になりました。',s:1},
+  {q:'【重要】原始大気のもとになったものはどれか。',c:['微惑星がぶつかったときに出たガス','太陽から吹き出した太陽風','植物が光合成でつくった酸素','宇宙から降ってきた氷'],e:'微惑星の衝突のときに放出されたガスが原始大気になりました。',s:1},
+  {q:'原始大気が熱を閉じこめ、地球の表面がどろどろにとけた状態を何というか。',c:['マグマオーシャン','原始海洋','全球凍結','ホットスポット'],e:'地表がマグマの海になった状態をマグマオーシャンといいます。冷えて雨が降り、原始海洋ができました。',s:2},
+  {q:'地球型惑星の組み合わせとして正しいものはどれか。',c:['水星・金星・地球・火星','木星・土星・天王星・海王星','水星・金星・木星・土星','地球・火星・木星・土星'],e:'太陽に近い4つ（水星・金星・地球・火星）が地球型惑星です。',s:3},
+  {q:'二酸化炭素の厚い大気の温室効果で、表面が約460℃にもなる惑星はどれか。',c:['金星','水星','火星','地球'],e:'金星です。約90気圧の二酸化炭素の大気が熱を閉じこめています。',s:3},
+  {q:'木星型惑星の特徴として正しいものはどれか。',c:['半径が大きく、密度が小さい','半径が小さく、密度が大きい','かたい岩石の表面がある','衛星をもたない'],e:'木星型惑星は水素・ヘリウムが主成分なので、大きいのに軽い（密度が小さい）惑星です。',s:4},
+  {q:'密度が最も小さく、水に浮くほど軽い惑星はどれか。',c:['土星','木星','天王星','海王星'],e:'土星の密度は約0.69g/cm³で、水（1g/cm³）より小さいです。',s:4},
+  {q:'小惑星の大部分がある場所はどこか。',c:['火星と木星の間','地球と火星の間','木星と土星の間','海王星の外側'],e:'小惑星の大部分は火星と木星の間（小惑星帯）にあります。',s:5},
+  {q:'長周期彗星のふるさとと考えられている、太陽系を球状にとりまく領域はどれか。',c:['オールトの雲','エッジワース・カイパーベルト','小惑星帯','天の川'],e:'長周期彗星はオールトの雲（球状）から、短周期彗星はエッジワース・カイパーベルト（円盤状）からやってきます。',s:5}
+ ]},
+{n:2,ch:1,t:'太陽',f:'taiyou1.html',sub:'太陽のエネルギー・天文単位・光球と黒点・コロナ・太陽風とオーロラ',
+ secs:['太陽のエネルギーと大きさ','太陽の表面と大気・内部のつくり','太陽の活動と地球への影響'],
+ pts:[
+  '太陽のエネルギーは、中心部で水素4個が{{ヘリウム}}1個になる{{核融合反応}}で生まれる。',
+  '【重要】地球から太陽までの距離を{{1天文単位}}（AU）といい、約{{1億5000万km}}。太陽の光は約{{8分}}（約500秒）で地球に届く。太陽の直径は地球の約{{109倍}}。',
+  '太陽の表面を{{光球}}（約6000K）という。その外側に赤い{{彩層}}、いちばん外側に{{コロナ}}（100万K以上）がある。コロナは{{皆既日食}}のときに見える。',
+  '{{黒点}}は約4500Kで、まわりより温度が低いので黒く見える。強い{{磁場}}が対流をさまたげている。黒点が東から西へ動くことから、太陽が{{自転}}していることがわかる（約27日）。',
+  '磁力線にそって吹き上がるガスが{{プロミネンス}}（紅炎）、黒点付近の大爆発が{{フレア}}。温度の高い順は{{コロナ}} ＞ 光球 ＞ 黒点。',
+  '太陽から吹き出す電気をおびた粒子の流れを{{太陽風}}という。フレアが起こると、地磁気が乱れる{{磁気嵐}}、短波通信ができなくなる{{デリンジャー現象}}、極地方の{{オーロラ}}が起こりやすくなる。'],
+ qs:[
+  {q:'太陽のエネルギーを生み出しているのは何か。',c:['中心部の核融合反応','中心部での石炭の燃焼','表面での化学反応','地球からの反射光'],e:'中心部で水素4個がヘリウム1個になる核融合反応でエネルギーが生まれています。',s:1},
+  {q:'【重要】1天文単位（地球から太陽までの距離）は約何kmか。',c:['約1億5000万km','約38万km','約1500万km','約15億km'],e:'1天文単位＝約1億5000万km。約38万kmは地球から月までの距離です。',s:1},
+  {q:'太陽の直径は、地球の直径の約何倍か。',c:['約109倍','約11倍','約33万倍','約1000倍'],e:'直径は約109倍です。33万倍は質量のちがいです。',s:1},
+  {q:'約6000Kの太陽の表面を何というか。',c:['光球','彩層','コロナ','白斑'],e:'ふだん見えている太陽の表面が光球です。',s:2},
+  {q:'黒点が黒く見えるのはなぜか。',c:['まわりより温度が低いから','まわりより温度が高いから','太陽に穴があいているから','月のかげが映っているから'],e:'黒点は約4500Kで、光球（約6000K）より温度が低いので黒く見えます。',s:2},
+  {q:'黒点の位置が毎日、東から西へ動いていくことからわかることはどれか。',c:['太陽が自転している','太陽がふくらんでいる','地球が自転している','太陽が冷えてきている'],e:'黒点の移動から、太陽が約27日で自転していることがわかります。',s:2},
+  {q:'温度の高い順に正しく並んでいるものはどれか。',c:['コロナ ＞ 光球 ＞ 黒点','光球 ＞ コロナ ＞ 黒点','黒点 ＞ 光球 ＞ コロナ','光球 ＞ 黒点 ＞ コロナ'],e:'コロナ（100万K以上）＞光球（約6000K）＞黒点（約4500K）の順です。',s:2},
+  {q:'フレアのあと、電離層が乱れて短波通信ができなくなる現象を何というか。',c:['デリンジャー現象','磁気嵐','エルニーニョ現象','温室効果'],e:'デリンジャー現象です。磁気嵐は地磁気の乱れのことです。',s:3},
+  {q:'オーロラが見られるのは、主にどこか。',c:['極地方（緯度の高い地域）','赤道付近','中緯度の砂漠','深い海の中'],e:'太陽風の粒子が極地方で大気の酸素や窒素とぶつかって光るのがオーロラです。',s:3}
+ ]},
+{n:3,ch:1,t:'恒星の明るさと一生',f:'ginga1.html',sub:'等級・恒星の色と温度・スペクトル型・恒星の一生・HR図',
+ secs:['恒星の明るさ（等級）','恒星の色とスペクトル','恒星の誕生から終わりまで','HR図'],
+ pts:[
+  '星の明るさは{{等級}}であらわし、数字が{{小さい}}ほど明るい。【重要】5等級の差で明るさは{{100倍}}、1等級の差で約{{2.5倍}}ちがう。',
+  '地球から見た明るさを{{見かけの等級}}、{{32.6光年}}（10パーセク）の距離に置いたときの明るさを{{絶対等級}}という。',
+  '【重要】星の色は表面温度で決まる。{{青白}}い星ほど高温、{{赤}}い星ほど低温。目安は赤が約3500℃、黄が約6000℃、青白が約15000℃。',
+  'スペクトルの暗い線（{{暗線}}）から、星にある元素がわかる。スペクトル型は高温から{{O B A F G K M}}の順で、太陽は{{G型}}。',
+  '恒星は{{分子雲}}から生まれ、{{原始星}} → {{主系列星}}（今の太陽）→ {{赤色巨星}} → 惑星状星雲と{{白色矮星}}になる。太陽の8倍以上の重い星は{{超新星爆発}}をおこし、{{中性子星}}や{{ブラックホール}}になる。',
+  '{{HR図}}は横軸がスペクトル型（表面温度）、縦軸が{{絶対等級}}。主系列星は左上から右下の帯、赤色巨星は{{右上}}、白色矮星は{{左下}}。重い星ほど寿命が{{短い}}。太陽の寿命は約{{100億年}}。'],
+ qs:[
+  {q:'【重要】1等星は6等星の約何倍明るいか。',c:['約100倍','約5倍','約6倍','約2.5倍'],e:'1等星と6等星は5等級の差なので、明るさは100倍ちがいます。',s:1},
+  {q:'1等級の差で、明るさは約何倍ちがうか。',c:['約2.5倍','約10倍','約100倍','約5倍'],e:'2.5を5回かけると約100になります（2.5⁵≒100）。',s:1},
+  {q:'絶対等級は、星を何光年の距離に置いたときの明るさか。',c:['32.6光年','1光年','10光年','100光年'],e:'32.6光年（10パーセク）に置いたときの明るさが絶対等級です。',s:1},
+  {q:'表面温度が最も高い星は、何色に見えるか。',c:['青白色','黄色','だいだい色','赤色'],e:'青白い星ほど高温（約15000℃）、赤い星ほど低温（約3500℃）です。',s:2},
+  {q:'太陽のスペクトル型はどれか。',c:['G型','O型','A型','M型'],e:'O B A F G K M の順に温度が低くなり、太陽はG型（黄色・約6000℃）です。',s:2},
+  {q:'今の太陽のように、中心で水素の核融合をしている星を何というか。',c:['主系列星','原始星','赤色巨星','白色矮星'],e:'星は一生の大部分を主系列星としてすごします。',s:3},
+  {q:'太陽くらいの重さの星が、一生の最後になるものはどれか。',c:['白色矮星','ブラックホール','中性子星','原始星'],e:'赤色巨星のあと、外側のガスが惑星状星雲になり、中心が白色矮星になります。',s:3},
+  {q:'太陽の8倍以上の重い星が、一生の終わりにおこす大爆発を何というか。',c:['超新星爆発','フレア','ビッグバン','プロミネンス'],e:'超新星爆発のあと、中性子星やブラックホールが残ります。',s:3},
+  {q:'HR図の縦軸は何をあらわしているか。',c:['絶対等級','見かけの等級','地球からの距離','星の年齢'],e:'HR図は横軸がスペクトル型（表面温度）、縦軸が絶対等級です。',s:4},
+  {q:'HR図で、白色矮星が集まっているのはどこか。',c:['左下','右上','左上','右下'],e:'白色矮星は高温だけど暗いので左下、赤色巨星は低温だけど明るいので右上です。',s:4}
+ ]},
+{n:4,ch:1,t:'宇宙の誕生と銀河',f:'uchu1.html',sub:'ビッグバン・宇宙の晴れ上がり・銀河系の構造・銀河の集団・宇宙の膨張',
+ secs:['宇宙のはじまり','銀河系の構造','宇宙の階層構造と宇宙の膨張'],
+ pts:[
+  '【重要】宇宙は約{{138億年前}}の{{ビッグバン}}で始まった。',
+  '約3分後にヘリウムの原子核ができた。約{{38万年}}後に原子ができて、光がまっすぐ進めるようになった。これを{{宇宙の晴れ上がり}}という。最初の恒星は約1〜3億年後に生まれた。',
+  '【重要】わたしたちの{{銀河系}}（天の川銀河）には恒星が約{{2000億個}}あり、円盤部の直径は約{{10万光年}}。太陽系は中心から約{{2万8千光年}}のところにある。',
+  '銀河系は、中心のふくらみの{{バルジ}}、{{円盤部}}、それを球のように包む{{ハロー}}からなる。若い星の集まりの{{散開星団}}は円盤部に、古い星の集まりの{{球状星団}}はハローに多い。',
+  '銀河が集まって{{銀河群}}・{{銀河団}}・超銀河団をつくり、全体は泡のような{{宇宙の大規模構造}}になっている。銀河系をふくむ銀河群は{{局部銀河群}}。アンドロメダ銀河までは約{{250万光年}}。',
+  '{{ハッブル}}は、遠い銀河ほど速く遠ざかっていることを発見した。このことから宇宙は{{膨張}}していることがわかる。'],
+ qs:[
+  {q:'【重要】宇宙が誕生したのは、今から約何年前か。',c:['約138億年前','約46億年前','約38万年前','約1億5000万年前'],e:'宇宙は約138億年前のビッグバンで始まりました。46億年前は太陽系の誕生です。',s:1},
+  {q:'宇宙誕生から約38万年後、原子ができて光がまっすぐ進めるようになったことを何というか。',c:['宇宙の晴れ上がり','ビッグバン','超新星爆発','全球凍結'],e:'電子が原子核に捕まり、光が電子にじゃまされずに進めるようになりました。',s:1},
+  {q:'【重要】銀河系にある恒星の数は約いくつか。',c:['約2000億個','約2000個','約200万個','約20兆個'],e:'銀河系には約2000億個の恒星があります。',s:2},
+  {q:'銀河系の円盤部の直径は約どれくらいか。',c:['約10万光年','約1万光年','約100光年','約250万光年'],e:'円盤部の直径は約10万光年。250万光年はアンドロメダ銀河までの距離です。',s:2},
+  {q:'古い星が数十万個集まり、銀河系のハローに多く分布するものはどれか。',c:['球状星団','散開星団','銀河団','分子雲'],e:'球状星団＝古い星・ハロー、散開星団＝若い星・円盤部です。',s:2},
+  {q:'銀河系をふくむ数十個の銀河の集まりを何というか。',c:['局部銀河群','おとめ座銀河団','大マゼラン銀河','宇宙の大規模構造'],e:'銀河系やアンドロメダ銀河などの集まりを局部銀河群といいます。',s:3},
+  {q:'ハッブルの発見（遠い銀河ほど速く遠ざかる）からわかることはどれか。',c:['宇宙は膨張している','宇宙は縮んでいる','地球が宇宙の中心にある','銀河は止まっている'],e:'すべての銀河がたがいに遠ざかっていることから、宇宙は膨張していると考えられます。',s:3}
+ ]},
+{n:5,ch:2,t:'地球の構造',f:'chikyu1.html',sub:'地球の形・重力・地震波と地殻・地球をつくる物質・マントルと核',
+ secs:['地球の形と大きさ','地球の重力','地震波と地殻','地球をつくる物質とアイソスタシー','マントルと核'],
+ pts:[
+  '{{エラトステネス}}は2地点の緯度差と距離から地球の大きさを求めた。地球は自転の{{遠心力}}で赤道方向にふくらんだ{{地球楕円体}}。【重要】偏平率は約{{300分の1}}。',
+  '【重要】{{重力}}は{{万有引力}}と{{遠心力}}を合わせた力。遠心力は赤道で最大なので、重力は{{極}}で最大、{{赤道}}で最小。',
+  '【重要】{{P波}}は縦波で速く、固体・液体・気体を伝わる。{{S波}}は横波で遅く、{{固体}}しか伝わらない。',
+  '【重要】地殻とマントルの境目は{{モホロビチッチ不連続面}}。{{大陸地殻}}は厚く（30〜60km）、{{海洋地殻}}は薄い（5〜10km）。',
+  '【重要】地殻に多い元素は{{酸素}} ＞ {{ケイ素}} ＞ アルミニウム ＞ 鉄。核は{{鉄}}とニッケルが主成分。地殻がマントルに浮いてつり合っているという考え方を{{アイソスタシー}}という。',
+  '【重要】地球の内部は、地殻（固体）・マントル（固体）・{{外核}}（{{液体}}）・{{内核}}（固体）。マントルと核の境目は深さ約2900kmの{{グーテンベルク不連続面}}、外核と内核の境目は約5100kmの{{レーマン不連続面}}。S波が震央角距離{{103°}}より遠くに届かないことから、外核は液体とわかる。'],
+ qs:[
+  {q:'【重要】地球の偏平率はおよそどれくらいか。',c:['約300分の1','約3分の1','約30分の1','約3000分の1'],e:'赤道半径と極半径の差は約21kmしかなく、偏平率は約300分の1です。',s:1},
+  {q:'地球が赤道方向に少しふくらんでいる原因はどれか。',c:['自転による遠心力','月の引力','地球の公転','地震のゆれ'],e:'自転による遠心力で、赤道方向にふくらんでいます。',s:1},
+  {q:'【重要】重力が最も大きいのはどこか。',c:['極','赤道','北緯45度','どこでも同じ'],e:'遠心力は赤道で最大・極で0なので、重力（万有引力＋遠心力）は極で最大になります。',s:2},
+  {q:'【重要】固体しか伝わらない地震波はどれか。',c:['S波','P波','表面波','電波'],e:'S波（横波）は固体だけ、P波（縦波）は固体・液体・気体すべてを伝わります。',s:3},
+  {q:'【重要】地殻とマントルの境目を何というか。',c:['モホロビチッチ不連続面','グーテンベルク不連続面','レーマン不連続面','和達-ベニオフ面'],e:'地殻とマントルの境目はモホロビチッチ不連続面（モホ面）です。',s:3},
+  {q:'【重要】地殻に最も多くふくまれる元素はどれか。',c:['酸素','鉄','ケイ素','アルミニウム'],e:'地殻は O ＞ Si ＞ Al ＞ Fe の順。「おっしゃられて貸そうかナマグカップ」で覚えましょう。',s:4},
+  {q:'核の主成分はどれか。',c:['鉄とニッケル','酸素とケイ素','水素とヘリウム','アルミニウムとカルシウム'],e:'核は鉄（Fe）とニッケル（Ni）でできています。',s:4},
+  {q:'【重要】地球の内部で、液体でできている層はどれか。',c:['外核','内核','マントル','地殻'],e:'外核だけが液体です。内核・マントル・地殻は固体です。',s:5},
+  {q:'外核が液体だとわかる理由はどれか。',c:['S波が震央角距離103°より遠くに届かないから','P波がどこにでも届くから','地表があたたかいから','火山があるから'],e:'S波は液体を伝わらないので、液体の外核を通りぬけられません。',s:5}
+ ]},
+{n:6,ch:2,t:'地球の活動と地震',f:'jishin1.html',sub:'プレート・プレートの境界・断層・震度とマグニチュード・大森公式・押し引き',
+ secs:['プレートテクトニクス','プレートの境界','断層と地震の種類','震度とマグニチュード','大森公式と震源の求め方','P波の初動 ― 押しと引き'],
+ pts:[
+  '地球の表面は十数枚の{{プレート}}でおおわれている。【重要】日本列島のまわりには{{ユーラシア}}・{{北アメリカ}}・{{太平洋}}・{{フィリピン海}}の4枚のプレートがある。',
+  '【重要】プレートの境界は3種類。広がる境界の{{海嶺}}、沈みこむ境界の{{海溝}}（大陸どうしがぶつかると{{ヒマラヤ}}のような大山脈）、すれちがう境界の{{トランスフォーム断層}}。',
+  '引っぱる力で上盤が下がるのが{{正断層}}、押す力で上盤が上がるのが{{逆断層}}。最近数十万年にくり返し動いた断層を{{活断層}}という。',
+  '【重要】{{海溝型地震}}は逆断層型の巨大地震で{{津波}}をともなうことがある（例：東北地方太平洋沖地震）。{{内陸型（直下型）地震}}は活断層で起こる浅い地震（例：兵庫県南部地震）。深発地震は{{和達-ベニオフ面}}にそって起こる。',
+  '【重要】{{震度}}はその場所のゆれの強さで{{10段階}}（0〜7、5と6は弱・強）。{{マグニチュード}}は地震の規模で、1大きいとエネルギーは約{{32倍}}、2大きいと約{{1000倍}}。',
+  '【重要】P波が着いてからS波が着くまでの時間を{{初期微動継続時間}}という。震源距離はこれに比例する（{{大森公式}} d＝kt）。【重要】P波の初動が上なら{{押し}}、下なら{{引き}}。'],
+ qs:[
+  {q:'【重要】日本列島のまわりにあるプレートではないものはどれか。',c:['南アメリカプレート','ユーラシアプレート','フィリピン海プレート','北アメリカプレート'],e:'日本のまわりはユーラシア・北アメリカ・太平洋・フィリピン海の4枚です。',s:1},
+  {q:'【重要】プレートが生まれる、広がる境界を何というか。',c:['海嶺','海溝','トランスフォーム断層','ホットスポット'],e:'海嶺でプレートが生まれ、海溝で沈みこみます。',s:2},
+  {q:'サンアンドレアス断層のように、プレートがすれちがう境界を何というか。',c:['トランスフォーム断層','海嶺','海溝','活断層'],e:'すれちがう境界はトランスフォーム断層です。',s:2},
+  {q:'押す力がはたらいて、上盤がずり上がる断層を何というか。',c:['逆断層','正断層','横ずれ断層','トランスフォーム断層'],e:'押す力＝逆断層（上盤が上がる）、引っぱる力＝正断層（上盤が下がる）です。',s:3},
+  {q:'【重要】海溝型地震の特徴として正しいものはどれか。',c:['逆断層型の巨大地震で、津波をともなうことがある','活断層で起こる、震源の浅い小さな地震だけである','海嶺でだけ起こる','ゆれはほとんど感じない'],e:'海溝型地震は巨大地震になりやすく、津波をともなうことがあります（東北地方太平洋沖地震など）。',s:3},
+  {q:'【重要】マグニチュードが2大きくなると、エネルギーは約何倍になるか。',c:['約1000倍','約32倍','約2倍','約100倍'],e:'1大きいと約32倍、2大きいと32×32＝約1000倍です。',s:4},
+  {q:'【重要】日本の震度は何段階か。',c:['10段階','7段階','8段階','12段階'],e:'0〜7で、5と6に弱・強があるので10段階です。',s:4},
+  {q:'【重要】大森公式で、震源距離に比例するものはどれか。',c:['初期微動継続時間','主要動の大きさ','マグニチュード','震度'],e:'震源距離 d ＝ k × 初期微動継続時間 t（k は約6〜8km/s）です。',s:5},
+  {q:'【重要】P波の初動が上向きだった。この地点の初動は何か。',c:['押し','引き','横ずれ','わからない'],e:'押し波なら初動は上、引き波なら初動は下です。',s:6}
+ ]},
+{n:7,ch:2,t:'地質年代',f:'chishitsu1.html',sub:'地質時代の区分・示準化石と示相化石・先カンブリア時代〜新生代・人類',
+ secs:['地質時代の区分と化石','先カンブリア時代','古生代','中生代','新生代と人類の進化'],
+ pts:[
+  '【重要】地質時代は古い順に{{先カンブリア時代}} → {{古生代}} → {{中生代}} → {{新生代}}。',
+  '当時の環境がわかる化石を{{示相化石}}（例：サンゴ＝あたたかく浅い海）、時代を決める化石を{{示準化石}}（例：三葉虫・アンモナイト）という。',
+  '【重要】約27億年前に{{シアノバクテリア}}が光合成で酸素をつくり、{{ストロマトライト}}を残した。海の鉄が酸素と結びついて{{縞状鉄鉱層}}ができた。地球全体がこおる{{全球凍結}}もあった。約6億年前に{{エディアカラ生物群}}が現れた。',
+  '【重要】古生代の示準化石は{{三葉虫}}・{{フズリナ}}。{{オゾン層}}ができて生物が陸に上がった。{{石炭紀}}のシダ植物の大森林が石炭になった。{{ペルム紀}}の終わりに最大の大量絶滅が起こった。',
+  '【重要】中生代の示準化石は{{アンモナイト}}・{{恐竜}}。ジュラ紀に{{始祖鳥}}、白亜紀に{{被子植物}}が現れた。約{{6600万年前}}の{{隕石}}の衝突で、恐竜とアンモナイトが絶滅した。',
+  '【重要】新生代の示準化石は{{カヘイ石}}（古第三紀）、{{ビカリア}}・デスモスチルス（新第三紀）。人類は約{{700万年前}}のアフリカで生まれ、{{猿人}} → {{原人}} → {{旧人}} → {{新人}}と進化した。第四紀は{{氷期}}と間氷期のくり返し。'],
+ qs:[
+  {q:'【重要】地質時代を古い順に正しく並べたものはどれか。',c:['先カンブリア時代→古生代→中生代→新生代','古生代→先カンブリア時代→中生代→新生代','先カンブリア時代→中生代→古生代→新生代','新生代→中生代→古生代→先カンブリア時代'],e:'「古→中→新」と覚えましょう。その前がいちばん長い先カンブリア時代です。',s:1},
+  {q:'地層ができた時代を決めるのに役立つ化石を何というか。',c:['示準化石','示相化石','生きている化石','微化石'],e:'時代を示すのが示準化石、環境を示すのが示相化石です。',s:1},
+  {q:'【重要】光合成で酸素をつくり、ストロマトライトを残した生物はどれか。',c:['シアノバクテリア','三葉虫','フズリナ','アンモナイト'],e:'約27億年前に現れたシアノバクテリアが、大気に酸素をふやしました。',s:2},
+  {q:'【重要】古生代の示準化石はどれか。',c:['三葉虫','アンモナイト','ビカリア','カヘイ石'],e:'古生代＝三葉虫・フズリナ、中生代＝アンモナイト・恐竜、新生代＝カヘイ石・ビカリアです。',s:3},
+  {q:'【重要】生物が陸上に進出できるようになった理由はどれか。',c:['オゾン層ができて、有害な紫外線が弱まったから','隕石が衝突したから','地球全体がこおったから','海がなくなったから'],e:'オルドビス紀ごろにオゾン層ができ、紫外線が弱まって生物が上陸できました。',s:3},
+  {q:'【重要】中生代の示準化石はどれか。',c:['アンモナイト','フズリナ','カヘイ石','三葉虫'],e:'アンモナイトと恐竜が中生代の代表です。',s:4},
+  {q:'【重要】恐竜やアンモナイトが絶滅したのは、今から約何年前か。',c:['約6600万年前','約2億5千万年前','約700万年前','約46億年前'],e:'約6600万年前、隕石の衝突で絶滅したと考えられています。',s:4},
+  {q:'【重要】新第三紀の示準化石はどれか。',c:['ビカリア','三葉虫','フズリナ','アンモナイト'],e:'ビカリア（巻き貝）やデスモスチルスが新第三紀の示準化石です。',s:5},
+  {q:'【重要】人類の進化の順として正しいものはどれか。',c:['猿人→原人→旧人→新人','原人→猿人→新人→旧人','新人→旧人→原人→猿人','猿人→旧人→原人→新人'],e:'猿人→原人→旧人→新人。わたしたちホモ・サピエンスは新人です。',s:5}
+ ]},
+{n:8,ch:3,t:'大気の構造',f:'taiki1.html',sub:'大気の成分・気圧・対流圏・成層圏とオゾン層・中間圏・熱圏',
+ secs:['大気の組成と気圧','大気の層構造'],
+ pts:[
+  '【重要】大気は{{窒素}}が約78%、{{酸素}}が約21%、アルゴンが約0.9%、二酸化炭素が約0.04%。この割合は上空約80kmまでほぼ一定。',
+  '【重要】地上の気圧は約{{1013hPa}}（水の柱 約10m分の重さ）。上空約{{5.5km}}で気圧はおよそ半分になる。',
+  '【重要】大気の層は下から{{対流圏}}（0〜約11km）→ {{成層圏}}（〜約50km）→ {{中間圏}}（〜約80km）→ {{熱圏}}。',
+  '【重要】対流圏では雲ができて{{天気}}の変化が起こる。高さ100mごとに気温が約{{0.65℃}}下がる。',
+  '【重要】成層圏には{{オゾン層}}があり、{{紫外線}}を吸収するので上ほど暖かい。{{フロン}}がオゾン層をこわした。',
+  '【重要】熱圏は上ほど高温で、{{オーロラ}}が現れ、電波を反射する{{電離層}}がある。中間圏は上ほど寒く、流星が光る。'],
+ qs:[
+  {q:'【重要】大気の成分で最も多い気体はどれか。',c:['窒素','酸素','二酸化炭素','アルゴン'],e:'窒素が約78%、酸素が約21%です。',s:1},
+  {q:'【重要】地上の平均的な気圧はどれくらいか。',c:['約1013hPa','約100hPa','約500hPa','約10000hPa'],e:'地上の気圧は約1013hPa（1気圧）です。',s:1},
+  {q:'【重要】気圧が地上の約半分になるのは、上空約何kmか。',c:['約5.5km','約55m','約55km','約550km'],e:'上空約5.5kmで約半分になります。富士山（3776m）の山頂より少し高いところです。',s:1},
+  {q:'【重要】雲ができて、天気の変化が起こる層はどれか。',c:['対流圏','成層圏','中間圏','熱圏'],e:'天気の変化は、いちばん下の対流圏で起こります。',s:2},
+  {q:'【重要】対流圏で、高さとともに気温が下がる割合（気温減率）はどれか。',c:['100mにつき約0.65℃','100mにつき約6.5℃','1kmにつき約0.65℃','高さが変わっても下がらない'],e:'100m上がるごとに約0.65℃下がります（1kmで約6.5℃）。',s:2},
+  {q:'【重要】オゾン層があるのはどの層か。',c:['成層圏','対流圏','中間圏','熱圏'],e:'オゾン層は成層圏にあり、紫外線を吸収しています。',s:2},
+  {q:'成層圏で、上にいくほど気温が高くなる理由はどれか。',c:['オゾンが紫外線を吸収するから','地面に近いから','雲が多いから','太陽風が直接あたるから'],e:'オゾンが太陽の紫外線を吸収してあたたまるからです。',s:2},
+  {q:'【重要】オーロラが現れ、電波を反射する電離層がある層はどれか。',c:['熱圏','成層圏','対流圏','中間圏'],e:'いちばん上の熱圏です。上ほど高温（1000℃以上）になります。',s:2}
+ ]},
+{n:9,ch:3,t:'海洋の運動',f:'kaiyou1.html',sub:'塩分・海の層構造・海流と西岸強化・黒潮と親潮・深層循環・エルニーニョ',
+ secs:['海水の成分','海洋の層構造','海流','深層循環とエルニーニョ現象','地球上の水と熱の輸送'],
+ pts:[
+  '【重要】海水の{{塩分}}は平均約35g（3.5%）。塩類で最も多いのは{{塩化ナトリウム}}、次が{{塩化マグネシウム}}。塩類の割合はどの海でも{{ほぼ一定}}。',
+  '【重要】海は上から{{表層混合層}}（水温がほぼ一定）→ {{水温躍層}}（水温が急に下がる）→ {{深層}}（どこでも0〜2℃）。',
+  '【重要】風によって生じる海流を{{吹送流}}という。北太平洋の{{亜熱帯環流}}は{{時計回り}}（南半球は反時計回り）。海の西側で流れが強くなる{{西岸強化}}で、黒潮やメキシコ湾流は流れが速い。',
+  '【重要】暖流の{{黒潮}}と寒流の{{親潮}}が出会う{{潮目}}は、よい漁場になる。',
+  '【重要】グリーンランド沖や南極大陸沖で、冷たくて塩分の高い重い海水がしずみこみ、ゆっくり世界をめぐる。これを{{深層循環}}といい、1周に約{{1000〜2000年}}かかる。',
+  '貿易風が弱まってペルー沖の水温が上がるのが{{エルニーニョ現象}}（日本は冷夏・暖冬になりやすい）、逆に水温が下がるのが{{ラニーニャ現象}}。',
+  '【重要】地球上の水は{{海水}}が約97%、{{氷河}}が約1.8%、地下水が約0.7%。大気と海洋は、熱を{{低緯度}}から{{高緯度}}へ運んでいる。'],
+ qs:[
+  {q:'【重要】海水の平均の塩分はどれくらいか。',c:['約3.5%（海水1kgに約35g）','約35%','約0.35%','約10%'],e:'海水1kgに塩類が約35gふくまれます（約3.5%）。',s:1},
+  {q:'【重要】海水にとけている塩類で、最も多いものはどれか。',c:['塩化ナトリウム','塩化マグネシウム','硫酸カルシウム','炭酸カルシウム'],e:'いちばん多いのは塩化ナトリウム、次が塩化マグネシウムです。',s:1},
+  {q:'【重要】深さとともに水温が急に下がる層を何というか。',c:['水温躍層','表層混合層','深層','成層圏'],e:'表層混合層の下にあるのが水温躍層です。',s:2},
+  {q:'【重要】北太平洋の亜熱帯環流は、どちら向きに回っているか。',c:['時計回り','反時計回り','北から南へまっすぐ','決まっていない'],e:'北半球は時計回り、南半球は反時計回りです。',s:3},
+  {q:'【重要】黒潮やメキシコ湾流の流れが強いのは何によるか。',c:['西岸強化','エルニーニョ現象','深層循環','潮目'],e:'地球の自転の影響（転向力）で、海の西側の流れが強くなります。これを西岸強化といいます。',s:3},
+  {q:'【重要】黒潮と親潮が出会う、よい漁場になるところを何というか。',c:['潮目','海溝','海嶺','水温躍層'],e:'暖流と寒流がぶつかる潮目には、プランクトンや魚が集まります。',s:3},
+  {q:'【重要】深層循環で、海水がしずみこむのはどこか。',c:['グリーンランド沖や南極大陸沖','赤道付近','日本海','ペルー沖'],e:'海がこおるときに残った、冷たく塩分の高い重い海水がしずみこみます。',s:4},
+  {q:'エルニーニョ現象の説明として正しいものはどれか。',c:['ペルー沖の海面水温が平年より高くなる','ペルー沖の海面水温が平年より低くなる','黒潮の流れが止まる','北極の氷がふえる'],e:'貿易風が弱まり、ペルー沖の水温が上がります。低くなるのはラニーニャ現象です。',s:4},
+  {q:'【重要】地球上の水で、最も多いものはどれか。',c:['海水','氷河','地下水','水蒸気'],e:'海水が約97%をしめています。',s:5}
+ ]},
+{n:10,ch:3,t:'日本の天気',f:'kishou1.html',sub:'温帯低気圧と前線・台風・日本のまわりの高気圧と四季',
+ secs:['温帯低気圧と前線','熱帯低気圧と台風','日本の天気と四季'],
+ pts:[
+  '【重要】{{温帯低気圧}}は{{偏西風}}の蛇行で発生し、南西に{{寒冷前線}}、南東に{{温暖前線}}をともなう。',
+  '【重要】寒冷前線は{{積乱雲}}でせまい範囲に激しい雨、通過後は気温が{{下がる}}。温暖前線は{{乱層雲}}で広い範囲におだやかな雨、通過後は気温が{{上がる}}。寒冷前線が追いつくと{{閉塞前線}}、ほとんど動かないのが{{停滞前線}}。',
+  '【重要】{{台風}}は最大風速{{17.2m/秒}}以上の熱帯低気圧。エネルギー源は水蒸気の{{潜熱}}で、前線はない。中心は{{台風の目}}。',
+  '【重要】台風は{{太平洋高気圧}}のふちを進み、{{偏西風}}にのって北東へ向きを変える。進む方向の{{右側}}が危険半円。気圧が1hPa下がると海面が約1cm上がり、{{高潮}}が起こる。',
+  '【重要】冬は{{シベリア高気圧}}が発達して{{西高東低}}の気圧配置になり、北西の季節風で{{日本海側}}に雪が降る。春は{{移動性高気圧}}で天気が変わりやすい。',
+  '【重要】梅雨は{{オホーツク海高気圧}}と{{北太平洋高気圧}}の間に停滞前線ができる。夏は北太平洋高気圧におおわれ{{南高北低}}。{{やませ}}はオホーツク海高気圧からの冷たい北東風で、東北地方に冷夏をもたらす。'],
+ qs:[
+  {q:'【重要】温帯低気圧の中心から南西にのびる前線はどれか。',c:['寒冷前線','温暖前線','停滞前線','閉塞前線'],e:'南西に寒冷前線、南東に温暖前線がのびます。',s:1},
+  {q:'【重要】寒冷前線が通過したあと、気温はどうなるか。',c:['下がる','上がる','変わらない','雨が何日も続く'],e:'寒冷前線の後ろには冷たい空気があるので、通過後は気温が下がります。',s:1},
+  {q:'【重要】温暖前線の付近にできて、広い範囲におだやかな雨を降らせる雲はどれか。',c:['乱層雲','積乱雲','積雲','雲はできない'],e:'温暖前線＝乱層雲・おだやかな雨、寒冷前線＝積乱雲・激しい雨です。',s:1},
+  {q:'【重要】梅雨前線や秋雨前線は、どの前線か。',c:['停滞前線','寒冷前線','温暖前線','閉塞前線'],e:'ほとんど動かない停滞前線です。',s:1},
+  {q:'【重要】台風とは、最大風速が何m/秒以上の熱帯低気圧か。',c:['17.2m/秒','10m/秒','32.6m/秒','50m/秒'],e:'最大風速17.2m/秒以上の熱帯低気圧を台風といいます。',s:2},
+  {q:'【重要】台風のエネルギー源はどれか。',c:['水蒸気の潜熱','偏西風','太陽風','地球内部の熱'],e:'あたたかい海から蒸発した水蒸気が雲になるときに出す熱（潜熱）がエネルギー源です。',s:2},
+  {q:'【重要】台風で特に風が強い「危険半円」は、どちら側か。',c:['進む方向の右側','進む方向の左側','中心の台風の目','進む方向の後ろ側'],e:'右側は、台風の風と台風が進む向きが重なるので、風が強くなります。',s:2},
+  {q:'【重要】冬の日本の代表的な気圧配置はどれか。',c:['西高東低','南高北低','東高西低','北高南低'],e:'冬はシベリア高気圧が発達して西高東低。夏は南高北低です。',s:3},
+  {q:'【重要】「やませ」の説明として正しいものはどれか。',c:['オホーツク海高気圧から吹く冷たい北東風','シベリア高気圧から吹く北西の季節風','台風が運ぶあたたかい南風','北太平洋高気圧から吹く南東の風'],e:'やませは東北地方の太平洋側に冷夏をもたらします。',s:3}
+ ]}
+];
+</script>
+<script>
+(function(){
+var BASE='';
+var KEY='koredake_chigaku_v1';
+var app=document.getElementById('app');
+var save={wrong:{},best:{}};
+try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);if(o&&o.wrong&&o.best)save=o;}}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(save));}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
+function jt(h){return h.replace(/【重要】/g,'<span class="jtag">【重要】</span>');}
+function hl(s){return jt(esc(s).replace(/\{\{(.+?)\}\}/g,'<span class="rs">$1</span>'));}
+function pad(n){return (n<10?'0':'')+n;}
+function gambaUrl(n,s){var u=unitByN(n);return BASE+u.f+(s?'#u'+s:'');}
+function secName(u,s){return s?(s+' '+u.secs[s-1]):'';}
+function wrongOf(n){var r=[];UNITS.forEach(function(u){if(n&&u.n!==n)return;u.qs.forEach(function(q,i){if(save.wrong[u.n+'-'+i])r.push({u:u,i:i,q:q});});});return r;}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function unitByN(n){return UNITS.filter(function(u){return u.n===n})[0];}
+function go(h){if((location.hash||'#home')==='#'+h||(!location.hash&&h==='home')){route();}else{location.hash=h;}}
+
+var S=null; // 4択セッション
+
+/* ---------- 赤シート ---------- */
+function sheetHtml(u){
+  var h='<div class="sheetbar noprint"><button class="btn btn-red" id="sheetbtn">🔴 赤シートを開く</button><span class="small">重要語句がすべて隠れています。ボタンで全部まとめて見えます／隠れます。</span></div>';
+  h+='<div class="sheetbox closed" id="sheetbox"><ul class="pts">';
+  u.forEach(function(p){h+='<li>'+hl(p)+'</li>';});
+  return h+'</ul></div>';
+}
+function bindSheet(){
+  var box=document.getElementById('sheetbox'),btn=document.getElementById('sheetbtn');
+  if(!box||!btn)return;
+  btn.onclick=function(){
+    var closed=box.classList.contains('closed');
+    if(closed){box.classList.remove('closed');btn.textContent='🔴 赤シートを閉じる';}
+    else{box.classList.add('closed');btn.textContent='🔴 赤シートを開く';}
+  };
+}
+/* ---------- 花吹雪 ---------- */
+function hanafubuki(n){
+  try{if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;}catch(e){}
+  var cols=['#ffb7c5','#ff9bb3','#ffd1dc','#f8a5c2','#fff0f5'];
+  for(var i=0;i<n;i++){(function(){
+    var p=document.createElement('span');p.className='petal';
+    var w=10+Math.random()*10;
+    p.style.left=(Math.random()*100)+'vw';
+    p.style.width=w+'px';p.style.height=(w*0.75)+'px';
+    p.style.background=cols[Math.floor(Math.random()*cols.length)];
+    p.style.setProperty('--dx',(Math.random()*300-150)+'px');
+    p.style.setProperty('--rot',(360+Math.random()*540)+'deg');
+    p.style.animationDuration=(3+Math.random()*3)+'s';
+    p.style.animationDelay=(Math.random()*1.5)+'s';
+    document.body.appendChild(p);
+    setTimeout(function(){if(p.parentNode)p.parentNode.removeChild(p);},7500);
+  })();}
+}
+
+/* ---------- 画面 ---------- */
+function home(){
+  S=null;
+  var allW=wrongOf(0).length;
+  var h='<div class="card"><b>地学基礎　第1講〜第10講</b><div class="small">各講の大事なところを赤シートで覚えて、4択で確かめましょう。まちがえた問題は自動で記録され、あとで「まちがいだけ」復習できます。<span class="jtag">【重要】</span>は公務員試験でもよく出るところです。</div></div>';
+  if(allW>0){h+='<button class="btn btn-red btn-block" id="allw">❌ まちがえた問題だけ復習する（全部の講 '+allW+'問）</button>';}
+  var CH={1:'🪐 宇宙の構成（第1〜4講）',2:'🌏 地球の構造と活動（第5〜7講）',3:'☁️ 大気と海洋（第8〜10講）'};
+  var lastCh=0;
+  UNITS.forEach(function(u){
+    if(u.ch!==lastCh){h+='<h2>'+CH[u.ch]+'</h2>';lastCh=u.ch;}
+    var b=save.best[u.n],w=wrongOf(u.n).length,bd;
+    if(!b){bd='<span class="badge b-no">未挑戦</span>';}
+    else{bd='<span class="badge '+(w===0?'b-ok':'b-ng')+'">'+(w===0?'✔ 全問正解':'❌ まちがい'+w)+'</span>';}
+    h+='<div class="card unit" data-u="'+u.n+'"><div class="unit-no">'+u.n+'</div><div class="unit-body"><div class="unit-t">第'+u.n+'講　'+esc(u.t)+'</div><div class="unit-s">'+esc(u.sub)+'</div></div>'+bd+'</div>';
+  });
+  h+='<div class="row"><button class="btn btn-sub" id="txt">📄 重要知識まとめ（赤シート・印刷用）</button><a class="btn btn-gold" href="index.html" target="_blank" rel="noopener">📘 地学基礎（本編）の単元表へ</a></div>';
+  app.innerHTML=h;
+  var a=document.getElementById('allw');if(a)a.onclick=function(){startQuiz(0,true);};
+  document.getElementById('txt').onclick=function(){go('text');};
+  Array.prototype.forEach.call(app.querySelectorAll('.unit'),function(el){el.onclick=function(){go('unit/'+el.getAttribute('data-u'));};});
+  window.scrollTo(0,0);
+}
+
+function unitView(n){
+  S=null;
+  var u=unitByN(n);if(!u){home();return;}
+  var w=wrongOf(n).length;
+  var h='<button class="btn btn-sub" id="back">← 戻る（講の一覧へ）</button>';
+  h+='<h2>第'+u.n+'講　'+esc(u.t)+'</h2><div class="small">'+esc(u.sub)+'</div>';
+  h+='<div class="card" style="margin-top:10px"><b>🔑 この講の大事なところ</b>'+sheetHtml(u.pts)+'</div>';
+  h+='<button class="btn btn-main btn-block" id="go">✏️ 4択ミニテストに挑戦（'+u.qs.length+'問）</button>';
+  if(w>0)h+='<button class="btn btn-red btn-block" id="gow">❌ この講のまちがいだけ復習（'+w+'問）</button>';
+  h+='<a class="btn btn-gold btn-block" target="_blank" rel="noopener" href="'+gambaUrl(u.n)+'">📘 復習：本編 第'+u.n+'講「'+esc(u.t)+'」へ</a>';
+  h+='<div class="small">小単元にちょくせつ飛ぶ：</div><div class="secs">';u.secs.forEach(function(s,i){h+='<a target="_blank" rel="noopener" href="'+gambaUrl(u.n,i+1)+'">'+(i+1)+' '+esc(s)+'</a>';});h+='</div>';
+  h+='<div class="note">※本編は新しいタブで開きます。学習が終わったらタブを閉じると、ここに戻れます。</div>';
+  app.innerHTML=h;
+  bindSheet();
+  document.getElementById('back').onclick=function(){go('home');};
+  document.getElementById('go').onclick=function(){startQuiz(n,false);};
+  var g=document.getElementById('gow');if(g)g.onclick=function(){startQuiz(n,true);};
+  window.scrollTo(0,0);
+}
+
+/* ---------- 4択（全問を一度に表示） ---------- */
+function startQuiz(n,onlyWrong){
+  var items=[];
+  if(onlyWrong){wrongOf(n).forEach(function(x){items.push({u:x.u,i:x.i,q:x.q});});}
+  else{var u=unitByN(n);u.qs.forEach(function(q,i){items.push({u:u,i:i,q:q});});}
+  if(!items.length){go(n?('unit/'+n):'home');return;}
+  items=shuffle(items);
+  items.forEach(function(it){it.opts=shuffle(it.q.c.map(function(t,k){return{t:t,ok:k===0};}));it.sel=-1;});
+  S={n:n,only:onlyWrong,items:items,graded:false,warned:false};
+  quizPage();
+}
+
+function quizPage(){
+  var h='<button class="btn btn-sub" id="back">← 戻る（'+(S.n?'この講へ':'講の一覧へ')+'）</button>';
+  h+='<h2>'+(S.only?'【まちがい復習】':'')+(S.n?('第'+S.n+'講　'+esc(unitByN(S.n).t)):'全部の講')+'　4択（'+S.items.length+'問）</h2>';
+  h+='<div id="sum"></div>';
+  S.items.forEach(function(it,idx){
+    h+='<div class="card q-card" id="qc'+idx+'"><div class="q-no">問'+(idx+1)+(S.n?'':' <span class="q-unit">（第'+it.u.n+'講 '+esc(it.u.t)+'）</span>')+'</div><div class="q-text">'+jt(esc(it.q.q))+'</div>';
+    it.opts.forEach(function(o,k){h+='<button class="choice" data-i="'+idx+'" data-k="'+k+'"><span class="mk">'+['①','②','③','④'][k]+'</span><span>'+esc(o.t)+'</span></button>';});
+    h+='<div class="fb" id="fb'+idx+'"></div></div>';
+  });
+  h+='<div id="gradebox"><div class="small" id="cnt" style="text-align:center;margin-bottom:6px"></div><button class="btn btn-main btn-block" id="grade">✔ 採点する</button></div>';
+  h+='<div id="after"></div>';
+  app.innerHTML=h;
+  document.getElementById('back').onclick=function(){go(S.n?('unit/'+S.n):'home');};
+  Array.prototype.forEach.call(app.querySelectorAll('.choice'),function(b){b.onclick=function(){pick(parseInt(b.getAttribute('data-i'),10),parseInt(b.getAttribute('data-k'),10));};});
+  document.getElementById('grade').onclick=grade;
+  updateCount();
+  window.scrollTo(0,0);
+}
+
+function answered(){return S.items.filter(function(it){return it.sel>=0;}).length;}
+function updateCount(){
+  var el=document.getElementById('cnt');if(el)el.textContent='回答済み '+answered()+' / '+S.items.length+'問';
+}
+function pick(i,k){
+  if(S.graded)return;
+  S.items[i].sel=k;S.warned=false;
+  var g=document.getElementById('grade');if(g)g.textContent='✔ 採点する';
+  var w=document.getElementById('warnmsg');if(w)w.remove();
+  Array.prototype.forEach.call(document.querySelectorAll('#qc'+i+' .choice'),function(b){b.classList.toggle('sel',parseInt(b.getAttribute('data-k'),10)===k);});
+  updateCount();
+}
+
+function grade(){
+  if(S.graded)return;
+  var un=S.items.length-answered();
+  if(un>0&&!S.warned){
+    S.warned=true;
+    document.getElementById('grade').textContent='このまま採点する（未回答は不正解になります）';
+    var gb=document.getElementById('gradebox');
+    if(!document.getElementById('warnmsg')){var d=document.createElement('div');d.id='warnmsg';d.className='warn';d.textContent='未回答が '+un+'問あります。';gb.insertBefore(d,gb.firstChild);}
+    return;
+  }
+  S.graded=true;
+  var okc=0,ng=[];
+  S.items.forEach(function(it,idx){
+    var ok=it.sel>=0&&it.opts[it.sel].ok,key=it.u.n+'-'+it.i;
+    if(ok){okc++;delete save.wrong[key];}else{ng.push(it);save.wrong[key]=true;}
+    var card=document.getElementById('qc'+idx);card.classList.add(ok?'ok':'ng');
+    Array.prototype.forEach.call(card.querySelectorAll('.choice'),function(b,k){b.disabled=true;b.classList.remove('sel');if(it.opts[k].ok)b.classList.add('right');else if(k===it.sel)b.classList.add('wrong');});
+    var fb='<div class="explain"><div class="verdict '+(ok?'ok':'ng')+'">'+(ok?'⭕ 正解！':(it.sel<0?'❌ 未回答':'❌ 不正解'))+'</div>'+esc(it.q.e)+'</div>';
+    if(!ok)fb+='<a class="btn btn-gold" style="padding:8px 12px;font-size:.9em;margin-top:6px" target="_blank" rel="noopener" href="'+gambaUrl(it.u.n,it.q.s)+'">📘 復習：本編 第'+it.u.n+'講 '+esc(it.u.t)+'／'+esc(secName(it.u,it.q.s))+'</a>';
+    document.getElementById('fb'+idx).innerHTML=fb;
+    if(ok){
+      card.classList.add('collapsed');
+      var ol=document.createElement('span');ol.className='okline';ol.textContent='⭕ 正解（タップで問題と解説を見る）';
+      ol.onclick=function(){card.classList.remove('collapsed');};
+      card.querySelector('.q-no').appendChild(document.createTextNode('　'));
+      card.querySelector('.q-no').appendChild(ol);
+    }
+  });
+  if(!S.only&&S.n){save.best[S.n]={c:okc,t:S.items.length};}
+  persist();
+  document.getElementById('gradebox').remove();
+  var total=S.items.length;
+  var sum='<div class="card"><div class="small" style="text-align:center">'+(S.only?'まちがい復習の結果':'採点結果')+'</div><div class="score">'+okc+' / '+total+'</div><div style="text-align:center;font-weight:700;color:'+(ng.length?'var(--red)':'var(--green)')+'">'+(ng.length?'まちがえた問題は '+ng.length+'問。正解した問題はたたんであります。まちがえたところは「本編」のボタンで復習しよう。':'🌸 全問正解！おめでとうございます 🌸')+'</div></div>';
+  document.getElementById('sum').innerHTML=sum;
+  if(okc>0)hanafubuki(ng.length?Math.min(okc*10,60):150);
+  var remain=wrongOf(S.n).length;
+  var a='<div class="row">';
+  if(remain>0)a+='<button class="btn btn-red" id="rt">🔁 まちがいだけやり直す（'+remain+'問）</button>';
+  if(S.n&&ng.length)a+='<a class="btn btn-gold" target="_blank" rel="noopener" href="'+gambaUrl(S.n)+'">📘 復習：本編 第'+S.n+'講へ</a>';
+  a+='<button class="btn btn-sub" id="bk">← 戻る（'+(S.n?'この講へ':'講の一覧へ')+'）</button></div>';
+  if(S.n)a+='<div class="row"><button class="btn btn-sub" id="hm">講の一覧へ</button></div>';
+  document.getElementById('after').innerHTML=a;
+  var rt=document.getElementById('rt');if(rt)rt.onclick=function(){startQuiz(S.n,true);};
+  document.getElementById('bk').onclick=function(){go(S.n?('unit/'+S.n):'home');};
+  var hm=document.getElementById('hm');if(hm)hm.onclick=function(){go('home');};
+  window.scrollTo(0,0);
+}
+
+function textView(){
+  S=null;
+  var h='<div class="noprint"><button class="btn btn-sub" id="back">← 戻る（講の一覧へ）</button> <button class="btn btn-main" id="pr">🖨 印刷する</button></div>';
+  h+='<h2>地学基礎これだけは ─ 重要知識まとめ（第1〜10講）</h2>';
+  h+='<div class="sheetbar noprint"><button class="btn btn-red" id="sheetbtn">🔴 赤シートを開く</button><span class="small">全部の講の重要語句をまとめて隠せます。印刷は、いまの表示（隠れた状態／見える状態）のまま出ます。</span></div>';
+  h+='<div class="sheetbox closed" id="sheetbox">';
+  UNITS.forEach(function(u){
+    h+='<div class="card"><b>第'+u.n+'講　'+esc(u.t)+'</b><div class="small">'+esc(u.sub)+'</div><ul class="pts" style="margin-top:8px">';
+    u.pts.forEach(function(p){h+='<li>'+hl(p)+'</li>';});
+    h+='</ul></div>';
+  });
+  h+='</div>';
+  app.innerHTML=h;
+  bindSheet();
+  document.getElementById('back').onclick=function(){go('home');};
+  document.getElementById('pr').onclick=function(){window.print();};
+  window.scrollTo(0,0);
+}
+
+function route(){
+  var h=(location.hash||'#home').replace(/^#/,'');
+  if(h==='text')return textView();
+  var m=h.match(/^unit\/(\d+)$/);
+  if(m)return unitView(parseInt(m[1],10));
+  home();
+}
+window.addEventListener('hashchange',route);
+route();
+})();
+</script>
+</body>
+</html>
