@@ -1,0 +1,33 @@
+<svg aria-label="HR図(ヘルツシュプルング・ラッセル図)" id="hr-svg" role="img" viewBox="0 0 640 470" xmlns="http://www.w3.org/2000/svg"><style>text{font-family:sans-serif}.hr-rlabel{font-size:15px;font-weight:bold}</style>
+<defs>
+<linearGradient id="hr-tg" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#9BB0FF"/><stop offset="0.17" stop-color="#AABFFF"/>
+<stop offset="0.33" stop-color="#CAD7FF"/><stop offset="0.5" stop-color="#F8F7FF"/>
+<stop offset="0.67" stop-color="#FFF4D6"/><stop offset="0.83" stop-color="#FFD2A1"/>
+<stop offset="1" stop-color="#FFA060"/>
+</linearGradient>
+<radialGradient id="hr-glow"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect fill="#0F1530" height="390" rx="8" width="540" x="70" y="20"/>
+<rect fill="url(#hr-tg)" height="10" width="540" x="70" y="412"/>
+<g id="hr-grid" stroke="#2A335A" stroke-width="1"><line x1="95" x2="95" y1="20" y2="410"/><line x1="175" x2="175" y1="20" y2="410"/><line x1="255" x2="255" y1="20" y2="410"/><line x1="335" x2="335" y1="20" y2="410"/><line x1="415" x2="415" y1="20" y2="410"/><line x1="495" x2="495" y1="20" y2="410"/><line x1="575" x2="575" y1="20" y2="410"/><line x1="70" x2="610" y1="92" y2="92"/><line x1="70" x2="610" y1="169.5" y2="169.5"/><line x1="70" x2="610" y1="247" y2="247"/><line x1="70" x2="610" y1="324.5" y2="324.5"/><line x1="70" x2="610" y1="402" y2="402"/></g>
+<!-- 領域 -->
+<path class="hr-region" d="M88,72 C190,135 320,212 415,230 C495,246 545,300 595,338 L588,374 C530,335 480,280 415,258 C320,240 180,170 78,100 Z" data-region="ms" fill="#4FC3F7" fill-opacity="0.22" id="hr-ms" stroke="#4FC3F7" stroke-opacity="0.6"/>
+<ellipse class="hr-region" cx="525" cy="165" data-region="rg" fill="#FF8A65" fill-opacity="0.22" rx="85" ry="38" stroke="#FF8A65" stroke-opacity="0.7"/>
+<ellipse class="hr-region" cx="400" cy="52" data-region="sg" fill="#FFB74D" fill-opacity="0.18" rx="200" ry="20" stroke="#FFB74D" stroke-opacity="0.6"/>
+<ellipse class="hr-region" cx="235" cy="350" data-region="wd" fill="#E0E0E0" fill-opacity="0.2" rx="95" ry="26" stroke="#E0E0E0" stroke-opacity="0.7"/>
+<text class="hr-rlabel" fill="#81D4FA" transform="rotate(28 250 215)" x="250" y="215">主系列星</text>
+<text class="hr-rlabel" fill="#FFAB91" text-anchor="middle" x="525" y="150">赤色巨星</text>
+<text class="hr-rlabel" fill="#FFCC80" text-anchor="middle" x="400" y="57">超巨星</text>
+<text class="hr-rlabel" fill="#EEEEEE" text-anchor="middle" x="215" y="380">白色矮星</text>
+<!-- 太陽(現在) -->
+<circle cx="407" cy="244" fill="#FFF176" r="5" stroke="#fff"/>
+<text fill="#FFF59D" font-size="12" x="420" y="270">現在の太陽</text>
+
+
+
+<!-- 軸 -->
+<g fill="#37474F" font-size="13" id="hr-axis"><text x="95" y="438" text-anchor="middle" font-weight="bold">O</text><text x="95" y="451" text-anchor="middle" font-size="10" fill="#78909C">30000K</text><text x="175" y="438" text-anchor="middle" font-weight="bold">B</text><text x="175" y="451" text-anchor="middle" font-size="10" fill="#78909C">20000K</text><text x="255" y="438" text-anchor="middle" font-weight="bold">A</text><text x="255" y="451" text-anchor="middle" font-size="10" fill="#78909C">10000K</text><text x="335" y="438" text-anchor="middle" font-weight="bold">F</text><text x="335" y="451" text-anchor="middle" font-size="10" fill="#78909C">7000K</text><text x="415" y="438" text-anchor="middle" font-weight="bold">G</text><text x="415" y="451" text-anchor="middle" font-size="10" fill="#78909C">6000K</text><text x="495" y="438" text-anchor="middle" font-weight="bold">K</text><text x="495" y="451" text-anchor="middle" font-size="10" fill="#78909C">4500K</text><text x="575" y="438" text-anchor="middle" font-weight="bold">M</text><text x="575" y="451" text-anchor="middle" font-size="10" fill="#78909C">3000K</text><text x="62" y="96" text-anchor="end">-5</text><text x="62" y="173.5" text-anchor="end">0</text><text x="62" y="251" text-anchor="end">+5</text><text x="62" y="328.5" text-anchor="end">+10</text><text x="62" y="406" text-anchor="end">+15</text></g>
+<text fill="#37474F" font-size="13" text-anchor="middle" x="340" y="462">スペクトル型(表面温度)　高い ← → 低い</text>
+<text fill="#37474F" font-size="13" text-anchor="middle" transform="rotate(-90 22 215)" x="22" y="215">絶対等級(本当の明るさ)　暗い ← → 明るい</text>
+</svg>

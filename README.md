@@ -4,6 +4,11 @@
 
 公開ページ: https://realizefield.github.io/chigaku-kiso/
 
+新版（暗記マスター形式・四国めたんの声・動く説明）: https://realizefield.github.io/chigaku-kiso/shin/
+- `python3 shin/tools_make_data.py` … 下の各講のHTMLと台本から `shin/data.js` を作り直す
+- `python3 shin/koe/tools/build_koe.py` … 台本（shin/koe/tools/daihon）から声を作り直す（VOICEVOX が必要）
+- 音声：VOICEVOX 四国めたん
+
 - 第1講 太陽系の誕生としくみ（taiyoukei1.html）
 - 第2講 太陽のすがたと活動（taiyou1.html）
 - 第3講 恒星の明るさ・色と一生（ginga1.html）HR図はインタラクティブ
