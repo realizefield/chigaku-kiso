@@ -4,7 +4,13 @@
 
 公開ページ: https://realizefield.github.io/chigaku-kiso/
 
-新版（暗記マスター形式・四国めたんの声・動く説明）: https://realizefield.github.io/chigaku-kiso/shin/
+音声解説版（生物基礎と同じ画面・高認メニューの入口）: https://realizefield.github.io/chigaku-kiso/nagare/
+- `nagare/units/uNN.js` … 各講の説明・用語・4択。`nagare/bangou/uNN.js` … 番号のある図・練習・ミニテスト・実戦問題（下の各講のページからそのまま移したもの。文と順番は変えない）
+- `node nagare/build.js` … `nagare/index.html` を作り直す（用語・画像・選択肢の点検つき）
+- `node nagare/tools/gen-audio.js` … 変わった文だけ音声を作り直す（VOICEVOX が必要）。そのあと build.js をもう一度
+- 図は `img/`、動く図と声は `shin/anim.js`・`shin/koe/audio/x_*.mp3` を使っているので、消さない
+
+暗記マスター版（四国めたんの声・動く説明）: https://realizefield.github.io/chigaku-kiso/shin/
 - `python3 shin/tools_make_data.py` … 下の各講のHTMLと台本から `shin/data.js` を作り直す
 - `python3 shin/koe/tools/build_koe.py` … 台本（shin/koe/tools/daihon）から声を作り直す（VOICEVOX が必要）
 - 音声：VOICEVOX 四国めたん

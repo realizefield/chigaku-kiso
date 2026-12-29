@@ -1,0 +1,11 @@
+{
+ "title": "地学基礎",
+ "subject": "地学基礎",
+ "green": "light-dark(#1f7a5a,#7fd6ad)",
+ "greenbg": "light-dark(#e6f4ec,#1b3127)",
+ "hd": "light-dark(#a34a1c,#b3561f)",
+ "pdfKakunin": "",
+ "pdfEnsyu": "",
+ "store": "chigaku",
+ "abcKey": "gamba_chigaku_status_v1"
+}
