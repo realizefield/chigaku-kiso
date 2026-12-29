@@ -10,6 +10,13 @@
 - `node nagare/tools/gen-audio.js` … 変わった文だけ音声を作り直す（VOICEVOX が必要）。そのあと build.js をもう一度
 - 図は `img/`、動く図と声は `shin/anim.js`・`shin/koe/audio/x_*.mp3` を使っているので、消さない
 
+地学GAMBA版（GAMBA物理と同じ見た目・四国めたんの動くポップ解説・さわれる図）: https://realizefield.github.io/chigaku-kiso/gamba/
+- `gamba/u01.html`〜`u10.html` … 下の各講のページから `python3 -I gamba/tools/build.py` で作る（①②③の図・練習・ミニテスト・実戦問題は、もとのページの文をそのまま使う。直すときは、もとのページを直してから作り直す。要 beautifulsoup4）
+- `python3 -I gamba/tools/check.py` … 問題が、もとのページと同じかを確かめる
+- `gamba/vxp/les-uNN.js` … 動くポップ解説の字幕と絵。文を直したら `node gamba/vxp/tools/build.js uNN`（VOICEVOX が必要。変わった文だけ声を作り直す）→ build.py
+- `gamba/sims.js` … さわれる図（前からある図は `nagare/sims/` を使っているので、消さない）。`node gamba/tools/thumb.js` … 目次の絵
+- 音声：VOICEVOX 四国めたん。`gamba/vxp/katex/` は KaTeX（MIT ライセンス）
+
 暗記マスター版（四国めたんの声・動く説明）: https://realizefield.github.io/chigaku-kiso/shin/
 - `python3 shin/tools_make_data.py` … 下の各講のHTMLと台本から `shin/data.js` を作り直す
 - `python3 shin/koe/tools/build_koe.py` … 台本（shin/koe/tools/daihon）から声を作り直す（VOICEVOX が必要）
