@@ -65,6 +65,11 @@ LEC = [
   ('W3', '日本の四季は、4つの大きな高気圧が、入れかわることで生まれます。', ['u10_kidan'], '気団・西高東低・梅雨')]),
 ]
 esc = html.escape
+def pbtn(code):
+    """印刷できるPDF（print/src/gen.js で作る）を開くボタン"""
+    q = lambda f, t: f'<a href="{ver(f"print/{code}{f}.pdf")}" target="_blank" rel="noopener">{t}</a>'
+    return '<div class="pr">' + q('-text', '📄 テキスト') + q('-test', '✏️ 確認テスト') + q('', '🖨️ 両面で印刷') + '</div>'
+
 def prefix_css(css, pre='.kyu'):
     """もとの CSS の前に .kyu を付けて、新しいページのほかの部分に効かないようにする。"""
     css = re.sub(r'/\*.*?\*/', '', css, flags=re.S); out = []; i = 0
@@ -142,7 +147,7 @@ def main():
             fix_img(x); t = x.select_one('.unit-title'); t.select_one('.num').extract(); name = t.get_text(' ', strip=True)
             ch = x.select_one('.stage.challenge'); pt = ch.select_one('.point-box').extract(); figs = [q.extract() for q in ch.select('.fig-ill')]
             lis = ''.join(f'<li>{q.decode_contents()}</li>' for q in pt.select('li'))
-            h = f'<section class="ch" id="{code}">\n<h2>{code}　{esc(name)}</h2>\n<div class="key">{esc(key)}</div>\n<div class="method"><b class="ml">★ 覚えよう!</b><ul>{lis}</ul></div>\n'
+            h = f'<section class="ch" id="{code}">\n<h2>{code}　{esc(name)}</h2>\n{pbtn(code)}\n<div class="key">{esc(key)}</div>\n<div class="method"><b class="ml">★ 覚えよう!</b><ul>{lis}</ul></div>\n'
             for k in sims: h += f'<div class="wd sim" data-sim="{k}"></div>\n'
             if figs: h += '<h3 class="fg">図でたしかめよう</h3>\n<p class="hint">①②③に入る言葉を考えてから、ボタンで答えを見ましょう。</p>\n' + kyu(*figs) + '\n'
             h += '<details class="yomu"><summary>📖 くわしい説明を読む（穴うめチャレンジもできます）</summary>' + kyu(ch) + '</details>\n'
@@ -182,7 +187,8 @@ def main():
     wr(f'{R}/index.html', head('地学GAMBA｜江原予備校') + f'''<body>
 <header><div class="sub">江原予備校 GAMBAシステム</div><h1>地学GAMBA　地学基礎</h1><p>宇宙・地球・天気のしくみを、四国めたんの声と動く絵で学びます。全10講・41単元です。はじめてでも、ひさしぶりの勉強でも、だいじょうぶ。気になる所から始めましょう。</p></header>
 <main>
-{g}<section class="ch"><h2>ほかの教材</h2><div class="lead"><a href="../shin/index.html">暗記マスター</a>（くり返して覚える）　／　<a href="../nagare/index.html">音声で学ぶ版</a>　／　<a href="../index.html">もとの講義ページ</a></div></section>
+{g}<section class="ch" id="print"><h2>🖨️ 印刷できるテキストと確認テスト</h2><div class="lead">全41単元、1単元がA4の紙1枚です。表がテキスト、裏が確認テスト8問と答えです。各単元のページのボタンから、1枚ずつ開くこともできます。</div><div class="pr"><a href="{ver('print/all.pdf')}" target="_blank" rel="noopener">🖨️ 全41単元をまとめて開く（82ページ）</a></div></section>
+<section class="ch"><h2>ほかの教材</h2><div class="lead"><a href="../shin/index.html">暗記マスター</a>（くり返して覚える）　／　<a href="../nagare/index.html">音声で学ぶ版</a>　／　<a href="../index.html">もとの講義ページ</a></div></section>
 </main>
 <footer>© 江原予備校　GAMBAシステム<br>音声：VOICEVOX:四国めたん</footer>
 <script src="{ver('page.js')}"></script>
