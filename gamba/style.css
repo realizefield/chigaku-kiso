@@ -1,0 +1,56 @@
+/* 地学GAMBA の見た目（GAMBA物理のページにそろえる） */
+:root{--navy:#1f3a68;--ink:#222a3a;--accent:#f08a24;--soft:#f4f7fc;--line:#d5deee;--ok:#1b9e5a;--ng:#d6455d;--green:#1f3a68;--paper:#fff;--bg:#f4f7fc;--sub:#55617a;--red:#d6455d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"BIZ UDPGothic","BIZ UDGothic","Hiragino Kaku Gothic ProN","Meiryo","Noto Sans CJK JP",sans-serif;color:var(--ink);background:#eef2f9;line-height:1.85;font-size:17px}
+header{background:linear-gradient(135deg,#1f3a68,#2e5aa8);color:#fff;padding:26px 16px 22px;text-align:center}
+header .sub{font-size:14px;opacity:.9;letter-spacing:.08em}header h1{margin:6px 0 4px;font-size:30px;letter-spacing:.04em}header p{margin:6px auto 0;max-width:780px;font-size:15px}
+nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid var(--line);padding:6px 8px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+nav a{font-size:14px;text-decoration:none;color:var(--navy);background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:5px 13px;white-space:nowrap}nav a:hover{background:#e3ecff}nav a b{color:#b85c00}nav a.done{background:#e5f6ec;border-color:var(--ok)}nav a.done::after{content:" ✓";color:var(--ok);font-weight:700}
+#prog{position:absolute;left:0;bottom:-2px;height:4px;background:var(--accent);width:0;transition:width .4s}
+main{max-width:1000px;margin:0 auto;padding:14px 12px 80px}
+section.ch{background:#fff;border-radius:16px;margin:22px 0;padding:18px 18px 26px;box-shadow:0 3px 14px rgba(30,60,120,.1);scroll-margin-top:56px}
+h2{margin:0 0 4px;font-size:24px;line-height:1.5;color:var(--navy);border-left:8px solid var(--accent);padding-left:12px}
+.ch>h3{margin:26px 0 8px;font-size:19px;color:#fff;background:var(--navy);display:table;padding:2px 14px;border-radius:8px}.ch>h3.pr{background:#2e8b57}.ch>h3.ck{background:#7a4ea8}
+.lead{background:var(--soft);border-radius:12px;padding:10px 14px;margin:10px 0}.hint{margin:0 0 4px;font-size:15px;color:var(--sub)}
+.key{background:#fff3d6;border:2px solid var(--accent);border-radius:12px;padding:8px 14px;font-weight:700;margin:12px 0;font-size:19px}
+.method{background:#eaf7ef;border:2px dashed #2e9d62;border-radius:12px;padding:8px 14px;margin:12px 0;font-size:16px}.method ul{margin:2px 0 0;padding-left:22px}.method li{margin:2px 0}.ml{color:#1d7a48}
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-top:10px}.toc.big{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.tc{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:6px 8px 8px;background:#fff;transition:.15s}.tc:hover,.tc:focus-visible{border-color:var(--accent);box-shadow:0 3px 10px rgba(240,138,36,.25);transform:translateY(-2px)}
+.tc .ti{display:block}.tc img{display:block;width:100%;height:auto;aspect-ratio:8/5;border-radius:8px;background:var(--soft)}.tc .tt{display:block;font-size:16px;line-height:1.5;color:var(--navy);margin-top:6px}.tc .td{display:block;font-size:13px;color:var(--sub);line-height:1.5}.tc .pg{display:block;font-size:13px;color:var(--ok);font-weight:700}
+.yomu{margin:18px 0 0;border:1px solid var(--line);border-radius:12px;background:#fff}.yomu>summary{cursor:pointer;font-weight:700;color:var(--navy);padding:10px 14px;background:var(--soft);border-radius:12px}.yomu>.kyu{padding:0 10px 10px}
+.pn{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.pn a{background:var(--navy);color:#fff;text-decoration:none;border-radius:12px;padding:10px 18px;font-weight:700}
+footer{text-align:center;color:#5c667a;font-size:13px;padding:20px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* さわれる図 */
+.wd{background:#f3f8ff;border:2px solid #b9d0f5;border-radius:14px;padding:10px 14px;margin:14px 0}
+.sim h5{margin:0 0 6px;font-size:17px;line-height:1.5;color:var(--navy)}.sim h5::before{content:"👆 さわってみよう";display:inline-block;background:var(--accent);color:#3a1d00;border-radius:6px;font-size:13px;padding:0 9px;margin-right:8px}
+.sim svg{display:block;width:100%;height:auto;max-height:360px;margin:0 auto}.sim text{font-family:inherit;font-weight:700}
+.simctl{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:8px}.simctl button{font-family:inherit;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:4px 14px;font-weight:700;font-size:15px;min-height:42px;cursor:pointer}.simctl button.on{background:var(--navy);color:#fff}
+.simmsg{text-align:center;font-weight:700;font-size:16px;line-height:1.6;margin:6px 0 0;min-height:3.2em}.bigv{font-size:21px;font-weight:700;color:var(--red);text-align:center;margin:4px 0;line-height:1.4}.howto{margin:6px 0 0;text-align:center;font-size:15px;color:var(--sub)}
+.sim input[type=range]{display:block;width:min(100%,440px);margin:0 auto;accent-color:var(--accent);min-height:40px}
+.sbins{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.sbins.n3{grid-template-columns:repeat(3,1fr)}.sbins div{border:2px dashed #b9d0f5;background:#fff;border-radius:12px;padding:8px;min-height:84px;text-align:center;font-weight:700;font-size:15px}.sbins span{display:inline-block;background:#e3ecff;border-radius:8px;padding:0 8px;margin:2px}
+/* もとの問題（.kyu）を、このページの色にそろえる。文は変えない */
+.kyu{font-size:17px}
+.kyu .stage.challenge{background:none;border:0;padding:0;margin:10px 0}.kyu .read-box{background:#fff;border-left:0;padding:6px 4px}.kyu .read-box.challenge-mode{background:#fffbe6;border:2px solid var(--accent);padding:14px}
+.kyu h4{color:var(--navy);font-size:18px;margin:18px 0 6px}.kyu .stage-label.read{background:var(--soft);color:var(--navy);border-color:var(--line)}
+.kyu .kw-blank{background:#fff1c9;color:inherit;border-bottom:2px solid var(--accent)}
+.kyu .ch-btn{min-height:38px;border-color:#2e8b57}.kyu .ch-btn.start{background:#2e8b57}
+.kyu .tbl{font-size:15px}.kyu .tbl thead th{background:var(--navy);border-color:#33507f}.kyu .tbl tbody tr:first-child td:first-child,.kyu .tbl tbody tr td:first-child{background:var(--soft);color:var(--navy)}
+.kyu .term-list li{background:var(--soft);border-left-color:var(--navy)}.kyu .term-list .t{color:var(--navy)}
+.kyu .fig-ill{border:1px solid var(--line);border-radius:14px;padding:10px;margin:12px 0;background:#fbfcff}.kyu .fig-ill img{border:0}.kyu .fig-ill .caption{color:var(--ink);font-size:15px}
+.kyu .fig-ill .fig-toggle{font-family:inherit;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:8px 18px;font-size:16px;min-height:42px}.kyu .fig-ill .fig-toggle:hover{background:#2e5aa8}
+.kyu .renshu{background:#fff;border:1px solid var(--line);border-radius:12px}.kyu .renshu-title{color:#1f6e43}.kyu .renshu .rq{font-size:16px;border-bottom-color:var(--line)}.kyu .renshu .passage,.kyu .passage{font-size:16px;border-color:var(--line)}.kyu .renshu .gogun{background:#fffbe6;border-color:#f0c94a;font-size:15px}
+.kyu details.ans summary{border:0;background:#2e8b57;color:#fff;border-radius:10px;font-size:14px;padding:4px 14px}.kyu details.ans[open] summary{background:#1f6e43}.kyu details.ans .a{background:#e5f6ec;border-left-color:var(--ok);color:#0b5a32;border-radius:8px;font-size:16px}
+.kyu .minitest-block{background:none;border:0;padding:0;margin:0}.kyu .mt-block-title{display:none}
+.kyu .minitest-block .minitest,.kyu .q4{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}.kyu .minitest[data-answered],.kyu .q4[data-answered]{border-color:#a9b8d4}
+.kyu .mt-num,.kyu .q4-num{background:#7a4ea8;color:#fff}.kyu .mt-stem,.kyu .q4-stem{font-size:17px;line-height:1.8}
+.kyu .q4-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px}.kyu .q4-c,.kyu .mt-c{font-family:inherit;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:10px;font-size:16.5px;line-height:1.6;padding:9px 12px;min-height:46px;margin:0}.kyu .q4-c:hover,.kyu .mt-c:hover{border-color:var(--navy);background:#eef3ff}.kyu .mt-c{min-width:84px;font-size:22px}
+.kyu .q4-c.correct,.kyu .mt-c.correct{background:#d9f5e5;border-color:var(--ok);color:#0b5a32;font-weight:700}.kyu .q4-c.wrong,.kyu .mt-c.wrong{background:#fde2e7;border-color:var(--ng);color:#9a1f35}
+.kyu .mt-exp,.kyu .q4-exp{background:#fff7e0;border-left:5px solid var(--accent);border-radius:8px;font-size:16px;color:var(--ink)}
+.kyu .mt-block-reset{font-family:inherit;background:#7a4ea8;color:#fff;border:0;border-radius:10px;font-size:16px;padding:8px 18px}
+.kyu img{height:auto}.kyu .fig-real img{max-height:none;width:auto;max-width:min(100%,680px)}.kyu .scroll-x{overflow-x:auto}
+.vxb{flex-wrap:wrap}
+@media(max-width:700px){nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}}
+@media(max-width:600px){body{font-size:16px}header h1{font-size:24px}h2{font-size:21px}section.ch{padding:16px 12px 22px}.key{font-size:17.5px}.toc,.toc.big{grid-template-columns:1fr 1fr}.kyu .renshu{padding:12px 10px}.wd{padding:10px 8px}}
+@media print{nav,.vxb,.sim,.pn{display:none}}
